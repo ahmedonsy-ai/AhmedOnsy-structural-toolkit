@@ -1,8 +1,11 @@
 # Structural Toolkit for Revit
 
-A library of 23 tools for structural engineers, for Revit 2024, 2025, 2026 and 2027. The **Toolkit Hub** inside Revit installs only the tools you choose and tells you when an update is available.
+A library of 35 tools for structural engineers, for Revit 2024, 2025, 2026 and 2027. The **Toolkit Hub** inside Revit installs only the tools you choose and tells you when an update is available.
 
-**Status:** first release. Try it on a detached copy of your model first.
+**Status:** first release. The 12 rebar, bar schedule and shop drawing tools were tried inside Revit 2026; the other versions are built but not yet tried. Try it on a detached copy of your model first.
+
+## Rebar and shop drawing tools
+Rebar Setup, Rebar Audit, Rebar Clashes, BBS Sync, Element Views, Bar Tags, Bar Breakdown, Rebar Dimensions, Clean Rebar Views, Bar Schedules, Pack Sheets and Sheet Audit. Start with **Rebar Setup**, which adds the parameters that the others need.
 
 ## Install
 1. Press **Code**, then **Download ZIP**, and extract the ZIP.

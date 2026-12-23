@@ -833,6 +833,426 @@
           "sha256": "6BE569F4C65C04812D874DDF2A2FC379CB7F59F9B32850C7DE9967F3A924C68C"
         }
       ]
+    },
+    {
+      "id": "RebarSetup",
+      "name": "Rebar Setup",
+      "panel": "Rebar",
+      "icon": "RS",
+      "color": "#A52A3A",
+      "description": "Parameters, bar types with unit weights, hooks and shape pictures for rebar detailing.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.RebarSetupTool",
+      "art": "w:M4 5 H22 A4 4 0 0 1 22 13 H17|t:M4 20 H28 M4 27 H28|Y:M8.2 20 A2.8 2.8 0 1 1 13.8 20 A2.8 2.8 0 1 1 8.2 20 Z M18.2 27 A2.8 2.8 0 1 1 23.8 27 A2.8 2.8 0 1 1 18.2 27 Z",
+      "source": "D2FA4677733F92D519CF0329D14654BF553F8DBEA04A5FB984421135F1466E5B",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/RebarSetup/1.2.0/2024/StructuralToolkit.RebarSetup.dll",
+          "sha256": "74FEAFA37ABB6EB61C95788632EA4E9C4710ECF79CE9B7B08763A7C59B0BDDEA"
+        },
+        {
+          "revit": "2025",
+          "path": "files/RebarSetup/1.2.0/2025/StructuralToolkit.RebarSetup.dll",
+          "sha256": "AB8C2DB5FF129A36BB8F2D2712EE100C2E0F3E18C94401CEE1A50A6AF8382570"
+        },
+        {
+          "revit": "2026",
+          "path": "files/RebarSetup/1.2.0/2026/StructuralToolkit.RebarSetup.dll",
+          "sha256": "938B83F565C3367AD8B86B73E7C632B743BA02A521788696BBD7AC89B086498A"
+        },
+        {
+          "revit": "2027",
+          "path": "files/RebarSetup/1.2.0/2027/StructuralToolkit.RebarSetup.dll",
+          "sha256": "87655EF6F068DDC121168450E83A22BD1F0C3BEAD4D220B8CB149BE5C36446BF"
+        }
+      ]
+    },
+    {
+      "id": "RebarAudit",
+      "name": "Rebar Audit",
+      "panel": "Rebar Check",
+      "icon": "RA",
+      "color": "#9B2D73",
+      "description": "Concrete without rebar, bars outside the concrete, cover, spacing, long and duplicate bars. Read-only.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.RebarAuditTool",
+      "art": "w:M4 13 A9 9 0 1 1 22 13 A9 9 0 1 1 4 13 Z|w:M20 20 L28 28|y:M8.5 13.5 L12 17 L18 9.5",
+      "source": "9D162CD5067DBC6E4147C1C939428A0DBADEF5D20F11A759BAAC9FC0309D71C7",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/RebarAudit/1.2.0/2024/StructuralToolkit.RebarAudit.dll",
+          "sha256": "4BD36D4D8FF5027BF78962BB7AB6B1E6EF6F52167CD493E464598DA94DC410B5"
+        },
+        {
+          "revit": "2025",
+          "path": "files/RebarAudit/1.2.0/2025/StructuralToolkit.RebarAudit.dll",
+          "sha256": "78E57B06E7F80C0A4B2DF661D54F79135F1EA6530C2D4C5B2242EEE410037065"
+        },
+        {
+          "revit": "2026",
+          "path": "files/RebarAudit/1.2.0/2026/StructuralToolkit.RebarAudit.dll",
+          "sha256": "F68C73ED85C11CDF43D099826E2ACFE0047C389035E066D9B6B8D2512DB2C409"
+        },
+        {
+          "revit": "2027",
+          "path": "files/RebarAudit/1.2.0/2027/StructuralToolkit.RebarAudit.dll",
+          "sha256": "12CCB6EEEF0910E5BDF851177AC070D8E7B0399313487FEEA8587176453B9AAC"
+        }
+      ]
+    },
+    {
+      "id": "RebarClashes",
+      "name": "Rebar Clashes",
+      "panel": "Rebar Check",
+      "icon": "RC",
+      "color": "#9B2D73",
+      "description": "Bars that go through each other, worst first. Read-only.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.RebarClashesTool",
+      "art": "w:M3 11 H29 M11 3 V29|Y:M11.00 3.50 L12.38 7.67 L16.30 5.70 L14.33 9.62 L18.50 11.00 L14.33 12.38 L16.30 16.30 L12.38 14.33 L11.00 18.50 L9.62 14.33 L5.70 16.30 L7.67 12.38 L3.50 11.00 L7.67 9.62 L5.70 5.70 L9.62 7.67 Z|t:M21 17 V29 M17 21 H29",
+      "source": "FD3A4BE01BD56E7A4251338C13835DA7A6F4EC838FD6B676574E529CD87CCFAB",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/RebarClashes/1.2.0/2024/StructuralToolkit.RebarClashes.dll",
+          "sha256": "F0CDED1988FD3F773AE4842DD570367A1B008C09F38046DD9E309EE2614D7B35"
+        },
+        {
+          "revit": "2025",
+          "path": "files/RebarClashes/1.2.0/2025/StructuralToolkit.RebarClashes.dll",
+          "sha256": "EA3C61A046B362024C9E6436554F137F308796C4E9A831B0252A6C01CFE23B4C"
+        },
+        {
+          "revit": "2026",
+          "path": "files/RebarClashes/1.2.0/2026/StructuralToolkit.RebarClashes.dll",
+          "sha256": "67CDA804630A7BC1B858D8B201692FCB84A4CA54B106F6B3549FDFE6BED8E751"
+        },
+        {
+          "revit": "2027",
+          "path": "files/RebarClashes/1.2.0/2027/StructuralToolkit.RebarClashes.dll",
+          "sha256": "93B96E1BD378682885EC80257A3E01C890CBD8A8B819BC0F01C4C65558FBB4B0"
+        }
+      ]
+    },
+    {
+      "id": "BbsSync",
+      "name": "BBS Sync",
+      "panel": "Rebar Check",
+      "icon": "BS",
+      "color": "#9B2D73",
+      "description": "Refreshes bar length, weight, shape picture and BBS package after edits.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.BbsSyncTool",
+      "art": "w:M26.5 13 A11 11 0 0 0 6 11.5 M5.5 5 V12 H12.5 M5.5 19 A11 11 0 0 0 26 20.5 M26.5 27 V20 H19.5|y:M11.5 14 H20.5 M11.5 18 H20.5",
+      "source": "2B0DA5D11C5585AECA7E876932F619652E135C88D529D0131B5C1F018BD61413",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/BbsSync/1.2.0/2024/StructuralToolkit.BbsSync.dll",
+          "sha256": "F887C919C82C5722F38BAA72B0D664B184ACF4D6A6AFC9EA59F779AD5D02CA93"
+        },
+        {
+          "revit": "2025",
+          "path": "files/BbsSync/1.2.0/2025/StructuralToolkit.BbsSync.dll",
+          "sha256": "64EE70B7B26F55745FE44233ADFA40E56B919EE368270BADD90EBCF1B4A03218"
+        },
+        {
+          "revit": "2026",
+          "path": "files/BbsSync/1.2.0/2026/StructuralToolkit.BbsSync.dll",
+          "sha256": "068E6788C271F34056EFB6BBE07C638F59961E09A0405E4B9873FE1E808CCE26"
+        },
+        {
+          "revit": "2027",
+          "path": "files/BbsSync/1.2.0/2027/StructuralToolkit.BbsSync.dll",
+          "sha256": "25317EEECF0DF33CF32B3700330F788AA0EDA3C6A0A2F811F230B949DB906F94"
+        }
+      ]
+    },
+    {
+      "id": "ElementViews",
+      "name": "Element Views",
+      "panel": "Shop Drawings",
+      "icon": "EV",
+      "color": "#1B7775",
+      "description": "Elevation and cross sections for each beam or column, square to the member even when it slopes.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.ElementViewsTool",
+      "art": "W:M13 3 H19 V29 H13 Z|y:M5 11 H27 M5 22 H27|Y:M2 11 H8 L5 5.5 Z M24 11 H30 L27 5.5 Z M2 22 H8 L5 16.5 Z M24 22 H30 L27 16.5 Z",
+      "source": "3BA924CAC7908AAA04E38B078442EC7A5101432EDF1171CE8060430A6185DFED",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/ElementViews/1.2.0/2024/StructuralToolkit.ElementViews.dll",
+          "sha256": "618D532B8B894EFF7E1F74AEB82473672C86D13A6D5DF7D86DB89A31E3F190BC"
+        },
+        {
+          "revit": "2025",
+          "path": "files/ElementViews/1.2.0/2025/StructuralToolkit.ElementViews.dll",
+          "sha256": "C44192E6FC089EB90A70EF1AE5D2DB0E8AD9E5AD289904D01CF79D65F98E7D6A"
+        },
+        {
+          "revit": "2026",
+          "path": "files/ElementViews/1.2.0/2026/StructuralToolkit.ElementViews.dll",
+          "sha256": "38694D031515BDD8BC1FF1E788E164788642BECBBE40489C8FD7991AD462C826"
+        },
+        {
+          "revit": "2027",
+          "path": "files/ElementViews/1.2.0/2027/StructuralToolkit.ElementViews.dll",
+          "sha256": "96B78A70053F8236041D45537CA5668C9EB5C0CFD64D83C0FA6BB83FA13EB59C"
+        }
+      ]
+    },
+    {
+      "id": "BarTags",
+      "name": "Bar Tags",
+      "panel": "Shop Drawings",
+      "icon": "BT",
+      "color": "#1B7775",
+      "description": "Tags bars outside the concrete without overlaps, and puts leader ends back on the bars.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.BarTagsTool",
+      "art": "Y:M8 3 H29 V13 H8 Z M11.5 7 H25.5 V9 H11.5 Z|t:M16 13 V17 L9 25|w:M3 27 H29|W:M7 25.5 A2 2 0 1 1 11 25.5 A2 2 0 1 1 7 25.5 Z",
+      "source": "673256E107958B0244C2952C5A3BBEBFCAB988AC6C93FD2D186BD476503C2986",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/BarTags/1.2.0/2024/StructuralToolkit.BarTags.dll",
+          "sha256": "3C9C66A3382B5D84091FA814FF81C63014740144C668EFB973F699C1FDFF85C0"
+        },
+        {
+          "revit": "2025",
+          "path": "files/BarTags/1.2.0/2025/StructuralToolkit.BarTags.dll",
+          "sha256": "3D7E287196E110CAC74CD072BDA295333A15F89A44C348631D26208E8F741EE3"
+        },
+        {
+          "revit": "2026",
+          "path": "files/BarTags/1.2.0/2026/StructuralToolkit.BarTags.dll",
+          "sha256": "08EDA512BC3365C10A3858F07DCB916449DC38266A00C2476EE9A0BC7686BCF8"
+        },
+        {
+          "revit": "2027",
+          "path": "files/BarTags/1.2.0/2027/StructuralToolkit.BarTags.dll",
+          "sha256": "DE85530F7AAEB942AC2C905330C2F583E27C0E495EC1B5BC507CD48A9FAE6FF8"
+        }
+      ]
+    },
+    {
+      "id": "BarBreakdown",
+      "name": "Bar Breakdown",
+      "panel": "Shop Drawings",
+      "icon": "BB",
+      "color": "#1B7775",
+      "description": "Draws the shape of every bar mark under the beam or beside the section.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.BarBreakdownTool",
+      "art": "W:M3 4 H29 V10 H3 Z|w:M5 19 V15 H27 V19|y:M5 23 V27 H27 V23",
+      "source": "B2739A5B060D37F0AF004621469978A9EA168DB514331D2C6D126CECA5DBCDED",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/BarBreakdown/1.2.0/2024/StructuralToolkit.BarBreakdown.dll",
+          "sha256": "4B68A6938B2B90625A1ED46B2F6A7765839ED7586AE88A5987C502176B47FE80"
+        },
+        {
+          "revit": "2025",
+          "path": "files/BarBreakdown/1.2.0/2025/StructuralToolkit.BarBreakdown.dll",
+          "sha256": "3B183A601B313F7B2957CC0078F51AB14691E12139437F74768B6C159FD79D9E"
+        },
+        {
+          "revit": "2026",
+          "path": "files/BarBreakdown/1.2.0/2026/StructuralToolkit.BarBreakdown.dll",
+          "sha256": "365086FE858E71F1F98EAF950F1E14D06557C761B0EABB0870664A7180F5B73B"
+        },
+        {
+          "revit": "2027",
+          "path": "files/BarBreakdown/1.2.0/2027/StructuralToolkit.BarBreakdown.dll",
+          "sha256": "A70F1ECDDB7B4BDD208F07C562A05ABFE229136334085417758A9A14E8B169DC"
+        }
+      ]
+    },
+    {
+      "id": "RebarDims",
+      "name": "Rebar Dimensions",
+      "panel": "Shop Drawings",
+      "icon": "RD",
+      "color": "#1B7775",
+      "description": "Dimensions of stirrup zones, clear spans and laps in elevations.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.RebarDimsTool",
+      "art": "w:M4 4 V18 M8 4 V18 M12 4 V18 M20 4 V18 M24 4 V18 M28 4 V18|t:M4 11 H28|y:M2 25 H30 M2 27.5 L6 22.5 M10 27.5 L14 22.5 M18 27.5 L22 22.5 M26 27.5 L30 22.5",
+      "source": "8F473F1CD548ED6202528D59072932696555BFC09854B815E8679125AE218FCA",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/RebarDims/1.2.0/2024/StructuralToolkit.RebarDims.dll",
+          "sha256": "D7DF850AC1029306A285B920B732DC7154EDB8580B1D4DADB5AD387413805B77"
+        },
+        {
+          "revit": "2025",
+          "path": "files/RebarDims/1.2.0/2025/StructuralToolkit.RebarDims.dll",
+          "sha256": "7DB4E7B857142F47340B97834410B843BFCE7893075885EF12335704DC3B8A6D"
+        },
+        {
+          "revit": "2026",
+          "path": "files/RebarDims/1.2.0/2026/StructuralToolkit.RebarDims.dll",
+          "sha256": "2E3FA5E3649973191973C1BDAFCD8C6DD6649858916FC441E2C19FF0503B098E"
+        },
+        {
+          "revit": "2027",
+          "path": "files/RebarDims/1.2.0/2027/StructuralToolkit.RebarDims.dll",
+          "sha256": "8EEECAD43F7BC78261477CA030E7A763C4CA9392017B5CCDC8DCC144BC736727"
+        }
+      ]
+    },
+    {
+      "id": "CleanRebarViews",
+      "name": "Clean Rebar Views",
+      "panel": "Shop Drawings",
+      "icon": "CV",
+      "color": "#1B7775",
+      "description": "Hides section marks, tags and crop borders that belong to other drawings. Deletes nothing.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.CleanRebarViewsTool",
+      "art": "w:M3 16 C8 8 24 8 29 16 C24 24 8 24 3 16 Z|W:M12.4 16 A3.6 3.6 0 1 1 19.6 16 A3.6 3.6 0 1 1 12.4 16 Z|y:M6 27 L26 5",
+      "source": "93638617BFAB37E0A4861C479DF28D430C4C9A05869A29BD340683BB4B182A75",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/CleanRebarViews/1.2.0/2024/StructuralToolkit.CleanRebarViews.dll",
+          "sha256": "1F12F1729DA2FE1C10955AE70BCE1E601EE8AE754BF93E2E7173BB965666B556"
+        },
+        {
+          "revit": "2025",
+          "path": "files/CleanRebarViews/1.2.0/2025/StructuralToolkit.CleanRebarViews.dll",
+          "sha256": "9FFD6F5FD91E0F53B8BFFE5478CBDFB271A7C972B89870479ED93507782E5882"
+        },
+        {
+          "revit": "2026",
+          "path": "files/CleanRebarViews/1.2.0/2026/StructuralToolkit.CleanRebarViews.dll",
+          "sha256": "D370B5C6C0A1599C517CD0B5FAEDE7D40546599D8554AB844D3705CBE702E396"
+        },
+        {
+          "revit": "2027",
+          "path": "files/CleanRebarViews/1.2.0/2027/StructuralToolkit.CleanRebarViews.dll",
+          "sha256": "7934E1C3823AB40A783B506362063B86CE79250112712DFB6679EBD0049F66B4"
+        }
+      ]
+    },
+    {
+      "id": "BarSchedules",
+      "name": "Bar Bending Schedules",
+      "panel": "Shop Drawings",
+      "icon": "BD",
+      "color": "#1B7775",
+      "description": "One bar bending schedule per package, with weights and totals, placed on its sheet.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.BarSchedulesTool",
+      "art": "W:M4 4 H28 V9 H4 Z|w:M4 4 H28 V28 H4 Z|t:M4 18.5 H28 M12 9 V28|y:M16 12 V15.5 H24 V12 M16 25 V22 H24",
+      "source": "CC06C205AD0DB17514B237C4E9679D8491C2317D79A2F8EF57BFD86EBDD7F646",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/BarSchedules/1.2.0/2024/StructuralToolkit.BarSchedules.dll",
+          "sha256": "D88BD09B3DB45F9A2B99AA8612C019046DB344FFA1791B0810765CB63A5BD966"
+        },
+        {
+          "revit": "2025",
+          "path": "files/BarSchedules/1.2.0/2025/StructuralToolkit.BarSchedules.dll",
+          "sha256": "F03C1663E00030849C6DE6B9EBBE53691893067AC14230F8996CA12B99192954"
+        },
+        {
+          "revit": "2026",
+          "path": "files/BarSchedules/1.2.0/2026/StructuralToolkit.BarSchedules.dll",
+          "sha256": "62E31C0A58F71E94B497F3786A24D7D07DE4DBD15AC1AFC144039D157118E787"
+        },
+        {
+          "revit": "2027",
+          "path": "files/BarSchedules/1.2.0/2027/StructuralToolkit.BarSchedules.dll",
+          "sha256": "70763D06482472022B5072FDD45096B07CC5BF74CDA6C994BE74DD1E083D28C6"
+        }
+      ]
+    },
+    {
+      "id": "PackSheets",
+      "name": "Pack Sheets",
+      "panel": "Shop Drawings",
+      "icon": "PS",
+      "color": "#1B7775",
+      "description": "Puts views on as few sheets as possible, with room for the bar bending schedule.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.PackSheetsTool",
+      "art": "w:M3 4 H29 V28 H3 Z|W:M6 7 H15 V18 H6 Z M17 16 H26 V25 H17 Z|Y:M17 7 H26 V14 H17 Z|h:M6 20 H15 V25 H6 Z",
+      "source": "79AE8A91A614665FDCC5B7156798192EFCC7C7B0891B7DC303DF09136DD801DC",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/PackSheets/1.2.0/2024/StructuralToolkit.PackSheets.dll",
+          "sha256": "1651A9ACAF5DF392D54E9D98C0F8717FC1FB65ED7A5B6DBE6EDDA008B0A0F5ED"
+        },
+        {
+          "revit": "2025",
+          "path": "files/PackSheets/1.2.0/2025/StructuralToolkit.PackSheets.dll",
+          "sha256": "4CC33E17EB066F86B50F3F517031D2F95F01B342A9905997E95F1861FE561391"
+        },
+        {
+          "revit": "2026",
+          "path": "files/PackSheets/1.2.0/2026/StructuralToolkit.PackSheets.dll",
+          "sha256": "49E836C67C4937D12992C7E020B7EB9E12D90C5037F9C88353AF2AC143C7C424"
+        },
+        {
+          "revit": "2027",
+          "path": "files/PackSheets/1.2.0/2027/StructuralToolkit.PackSheets.dll",
+          "sha256": "64C9E8F820A0DAB3C2EBE5435C8473E561595BCC1E61E7E567E56274AE8BF0A0"
+        }
+      ]
+    },
+    {
+      "id": "SheetAudit",
+      "name": "Sheet Audit",
+      "panel": "Shop Drawings",
+      "icon": "SA",
+      "color": "#1B7775",
+      "description": "Overlaps, drawings outside the frame, bars in no schedule and wrong weights. Read-only.",
+      "version": "1.2.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.SheetAuditTool",
+      "art": "w:M14 27 H4 V4 H28 V14|h:M7 7 H15 V14 H7 Z M17 7 H25 V14 H17 Z|y:M16 22 L20.5 27 L29 17",
+      "source": "75325F61FD5847154F71EA8A0C623622006E60A31ED51278EE1033DB105A9621",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/SheetAudit/1.2.0/2024/StructuralToolkit.SheetAudit.dll",
+          "sha256": "ECA808D2C8BC095071551A5218F1D4F404B360533BC44A6644A22D5334E63EE5"
+        },
+        {
+          "revit": "2025",
+          "path": "files/SheetAudit/1.2.0/2025/StructuralToolkit.SheetAudit.dll",
+          "sha256": "1B0EF647B0A1FEAB456948E8DA144F5FACBEB2603C7E9A04B62A4AD8A0BE587B"
+        },
+        {
+          "revit": "2026",
+          "path": "files/SheetAudit/1.2.0/2026/StructuralToolkit.SheetAudit.dll",
+          "sha256": "F246F9C9C5EC1A0E2F3AFCD88016610B46C4206746ECA8E1F8318171A4B42C7C"
+        },
+        {
+          "revit": "2027",
+          "path": "files/SheetAudit/1.2.0/2027/StructuralToolkit.SheetAudit.dll",
+          "sha256": "FFFE03059C44D1EBE3DE7D23349ED0B0BAF50EB9F63A68C86283179FD081B95E"
+        }
+      ]
     }
   ]
 }
