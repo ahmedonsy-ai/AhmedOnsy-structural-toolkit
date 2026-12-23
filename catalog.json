@@ -2,29 +2,29 @@
   "hub": {
     "id": "Hub",
     "name": "Toolkit Hub",
-    "version": "1.1.0",
-    "notes": "Works with a network folder and an internet copy together",
-    "source": "C7EE8437D6B8A6DCF529E7E3BF15057E87D48D5449B9D91D2F3602292413AB9F",
+    "version": "1.2.0",
+    "notes": "A picture of its own for every tool",
+    "source": "2BAF0D1B9C2F3848A972FC67BB5E956BF46EFA170C67629C48E332B8A241DCC3",
     "files": [
       {
         "revit": "2024",
-        "path": "files/Hub/1.1.0/2024/StructuralToolkit.Hub.dll",
-        "sha256": "AA473670CF6114463742085FAA6594C42D931010B2909C246D08F5504469EBD1"
+        "path": "files/Hub/1.2.0/2024/StructuralToolkit.Hub.dll",
+        "sha256": "45686851FD847916A6C8F35D9662C4129820BDB14B582B055019C4DA19654243"
       },
       {
         "revit": "2025",
-        "path": "files/Hub/1.1.0/2025/StructuralToolkit.Hub.dll",
-        "sha256": "FE0B80976515155F1CC10E177F0D63471B6B1D4BA72363134F9C3564E26967B1"
+        "path": "files/Hub/1.2.0/2025/StructuralToolkit.Hub.dll",
+        "sha256": "83E9FDD9EC92BBDDF0E2A7D5CA3911B9C7A2E07B0C32B5FBF1C94AD0F63588FB"
       },
       {
         "revit": "2026",
-        "path": "files/Hub/1.1.0/2026/StructuralToolkit.Hub.dll",
-        "sha256": "E329F47166113947958230C1F81A472F5F953E951895D902013E8A7AC8E34B24"
+        "path": "files/Hub/1.2.0/2026/StructuralToolkit.Hub.dll",
+        "sha256": "19574B555605861FD92D83668A312A225B7CA2E0F7DC0E2C5E0603DA839B901C"
       },
       {
         "revit": "2027",
-        "path": "files/Hub/1.1.0/2027/StructuralToolkit.Hub.dll",
-        "sha256": "7C6942A3C74470CC61869768D74D706842A88F8A86B789B31954E28A1840ABDC"
+        "path": "files/Hub/1.2.0/2027/StructuralToolkit.Hub.dll",
+        "sha256": "14C57A03ED837EB3CD1007D3503849D095FFB47AF71881D928CB50881EDA8B1D"
       }
     ]
   },
@@ -39,6 +39,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.CoordinatesTool",
+      "art": "w:M8.5 20 A7.5 7.5 0 1 1 23.5 20 A7.5 7.5 0 1 1 8.5 20 Z|W:M16 20 V12.5 A7.5 7.5 0 0 1 23.5 20 Z M16 20 V27.5 A7.5 7.5 0 0 1 8.5 20 Z|Y:M16 2 L20 10 L16 8.2 L12 10 Z",
       "source": "5F870F9E36A8F1D6D637674959BBA05C0237AC76E162DFEC2B41C58D0EC94DCF",
       "files": [
         {
@@ -73,6 +74,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.DatumTool",
+      "art": "w:M10 11 V28 M22 11 V28|W:M6.2 7.5 A3.8 3.8 0 1 1 13.8 7.5 A3.8 3.8 0 1 1 6.2 7.5 Z M18.2 7.5 A3.8 3.8 0 1 1 25.8 7.5 A3.8 3.8 0 1 1 18.2 7.5 Z|y:M3 21 H29|Y:M26 20 L23 15.5 H29 Z",
       "source": "ED8FB4A64499B7A6CE876D5E3D806E37F36F83EC4E82CA1E41116D84E1A2AB0D",
       "files": [
         {
@@ -107,6 +109,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.DiffTool",
+      "art": "w:M5 5 H20 V20 H5 Z|h:M12 12 H20 V20 H12 Z|y:M12 12 H27 V27 H12 Z",
       "source": "BDFFB13D90F132F1F09B6BD3CD8FC77991F03D8FC76C1FBF424243BF69B1B19E",
       "files": [
         {
@@ -141,6 +144,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.ColumnAlignTool",
+      "art": "W:M4 7 H12 V25 H4 Z|t:M20 11 V7 H24 M25 7 H28 V11 M28 14 V18 M28 21 V25 H24 M23 25 H20 V21|y:M13.5 16 H24 M20 12 L24 16 L20 20",
       "source": "50A382D00391C2A9DA647DAA9A09380487969D70EF62B34EB24269739F61140E",
       "files": [
         {
@@ -175,6 +179,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.ParkingTool",
+      "art": "w:M8 27 V6 H14 A5.5 5.5 0 0 1 14 17 H8|y:M25 5 V27 M21.5 8.5 L25 5 L28.5 8.5 M21.5 23.5 L25 27 L28.5 23.5",
       "source": "F33A6307B8A085CCC1332172F52B3522CE50AE242EABF6EB3598BAE3F795292B",
       "files": [
         {
@@ -209,6 +214,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.ColumnsOutsideTool",
+      "art": "h:M3 4 H17 V28 H3 Z|t:M17 3 V29|W:M10 11 H17 V21 H10 Z|Y:M17 11 H27 V21 H17 Z",
       "source": "9AE1D48CC31D7A8EFF2DE0E95F7C60A6CC135C5D53D4F9144EA6DB8EB3E2C3AE",
       "files": [
         {
@@ -243,6 +249,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.SlabCompareTool",
+      "art": "W:M3 6 H29 V26 H3 Z M14 10 H25 V22 H14 Z|y:M15 11 L24 21 M24 11 L15 21",
       "source": "D43E99654699611B273A8BAF97BB1949D610BD8E5863F9ADDB59E3DB81AF85E7",
       "files": [
         {
@@ -277,6 +284,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.JoinTool",
+      "art": "W:M6 4 H14 V12 H28 V20 H14 V28 H6 Z|Y:M6 12 H14 V20 H6 Z",
       "source": "9625F04138EFAC5D25FED4C18738806677EF2B90E8DDEDF2A1F1E3F101103E73",
       "files": [
         {
@@ -311,6 +319,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.MergeColumnsTool",
+      "art": "W:M7 3 H16 V14.5 H7 Z M7 17.5 H16 V29 H7 Z|y:M23 4 V13 M19.5 9.5 L23 13 L26.5 9.5 M23 28 V19 M19.5 22.5 L23 19 L26.5 22.5",
       "source": "51D804986105691DB06A3E3C12610059443F8574F205D21C24F79211F76801F9",
       "files": [
         {
@@ -345,6 +354,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.ContinuityTool",
+      "art": "W:M8 3 H24 V14 H8 Z M13 18 H19 V29 H13 Z|y:M4 16 H28",
       "source": "B0248FDCB8701C9B9BE92EAF7B164E05B6700A272A48FE6475E656E484C128A7",
       "files": [
         {
@@ -379,6 +389,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.BlindingTool",
+      "art": "W:M13 3 H19 V13 H26 V20 H6 V13 H13 Z|Y:M3 22 H29 V27 H3 Z",
       "source": "1E25C89C2E4E6B2741EA35D3ADCF19B4EC92B07DB37A0480488AC140BD56B549",
       "files": [
         {
@@ -413,6 +424,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.FoundationTool",
+      "art": "w:M4 4 H22 V22 H4 Z|W:M10 10 H16 V16 H10 Z|y:M16 24 L20 28 L29 18",
       "source": "56E5FB07A15DD06EA9823934C4190CD0828FB1F32B53383CA29FE25925038CA6",
       "files": [
         {
@@ -447,6 +459,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.WetDropTool",
+      "art": "W:M2 14 H11 V21 H21 V14 H30 V19 H26 V26 H6 V19 H2 Z|Y:M16 3 C16 3 20 8.5 20 11.5 A4 4 0 0 1 12 11.5 C12 8.5 16 3 16 3 Z",
       "source": "9F2B853FE10F7B24D61045E939E48B2A741035DB34F58EA7FE407C4EEA414847",
       "files": [
         {
@@ -481,6 +494,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.StairsTool",
+      "art": "W:M4 28 V23 H10 V17 H16 V11 H22 V5 H28 V13 L13 28 Z|y:M4 15 L13 6 M7 6 H13 V12",
       "source": "F1060A7F280FCBAE562CDCD1DE55FB2696492418807EAFE0D1AD1381BD9250D4",
       "files": [
         {
@@ -515,6 +529,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.LandingPostsTool",
+      "art": "W:M3 8 H19 V12 H3 Z|w:M19 10 H22 V15 H25 V20 H28 V25|Y:M4.5 12 H8 V28 H4.5 Z M14 12 H17.5 V28 H14 Z",
       "source": "C1355338779B143D4858EDFD4CA07CECCE88808CC74FEBB096ABC466C24FD244",
       "files": [
         {
@@ -549,6 +564,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.RampTool",
+      "art": "W:M3 23 L29 13 V19 L3 29 Z|y:M5 15 L19 9 M13.5 6.5 L19 9 L17 14.5",
       "source": "6D9E4AF73A8EAC0749A0AF9BEC70E821B870131F241AC60DBB20C6E05679A383",
       "files": [
         {
@@ -583,6 +599,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.PlansTool",
+      "art": "w:M3 5 H29 V27 H3 Z|h:M23 6 H28 V26 H23 Z|t:M8 10 H18 V22 H8 Z|Y:M6 8 H10 V12 H6 Z M16 8 H20 V12 H16 Z M6 20 H10 V24 H6 Z M16 20 H20 V24 H16 Z",
       "source": "34205D031051DEFEB3426C6AF077686C0EBDC4DCA763C877FE91D7777AD3CA36",
       "files": [
         {
@@ -617,6 +634,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.ColumnDimsTool",
+      "art": "t:M6 4 V28 M17 4 V14|W:M17 15 H28 V26 H17 Z|y:M3 9 H20 M4 11.5 L8.5 6.5 M14.5 11.5 L19.5 6.5",
       "source": "AC1FE7196E40BC6EEF209E291884C43ACED7A9EE0E2DC3A6B17ABCF4E88A1252",
       "files": [
         {
@@ -651,6 +669,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.GridDimsTool",
+      "art": "t:M6 17 V29 M16 17 V29 M26 17 V29|W:M2.6 15 A3.4 3.4 0 1 1 9.4 15 A3.4 3.4 0 1 1 2.6 15 Z M12.6 15 A3.4 3.4 0 1 1 19.4 15 A3.4 3.4 0 1 1 12.6 15 Z M22.6 15 A3.4 3.4 0 1 1 29.4 15 A3.4 3.4 0 1 1 22.6 15 Z|y:M3 6 H29 M4 8.5 L8.5 3.5 M13.5 8.5 L18.5 3.5 M23.5 8.5 L28 3.5",
       "source": "6FB54FB317F7A3F2F0D0FCFE01209A0453612D3B1DEA24A4E39398471D2F5C80",
       "files": [
         {
@@ -685,6 +704,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.OpeningMarksTool",
+      "art": "w:M10 10 H22 V22 H10 Z M10 10 L22 22 M22 10 L10 22|y:M5 5 A3 3 0 0 1 10.5 5 A3 3 0 0 1 16 5 A3 3 0 0 1 21.5 5 A3 3 0 0 1 27 5 A3 3 0 0 1 27 10.5 A3 3 0 0 1 27 16 A3 3 0 0 1 27 21.5 A3 3 0 0 1 27 27 A3 3 0 0 1 21.5 27 A3 3 0 0 1 16 27 A3 3 0 0 1 10.5 27 A3 3 0 0 1 5 27 A3 3 0 0 1 5 21.5 A3 3 0 0 1 5 16 A3 3 0 0 1 5 10.5 A3 3 0 0 1 5 5",
       "source": "D05B7A3DB4990D9D68C1E4B60BCE55D1B4C7FBCA712EE4ACDB6D48BF17EEAB90",
       "files": [
         {
@@ -719,6 +739,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.BrowserTool",
+      "art": "W:M3 4 H13 V10 H3 Z M17 13 H29 V18 H17 Z|Y:M17 22 H29 V27 H17 Z|t:M7 10 V24.5 H17 M7 15.5 H17",
       "source": "44349E0ECADB2D767DB67C5CD9E62521D62B6613EBC0D749AC9ADD4DB25F11F9",
       "files": [
         {
@@ -753,6 +774,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.UnusedTool",
+      "art": "w:M13 28 H6 V4 H17 L23 10 V15|t:M10 12 H18 M10 17 H15|y:M18 19 L27 28 M27 19 L18 28",
       "source": "7D81073055A42E3CD31D36351A1B9F15A3E3069801A0D6D92C28744C2243129B",
       "files": [
         {
@@ -787,6 +809,7 @@
       "version": "1.0.0",
       "notes": "First release",
       "className": "StructuralToolkit.Tools.AnalyticalTool",
+      "art": "w:M7 24 V8 H25 V24|W:M7 23 L11 29 H3 Z M25 23 L29 29 H21 Z|Y:M3.8 8 A3.2 3.2 0 1 1 10.2 8 A3.2 3.2 0 1 1 3.8 8 Z M21.8 8 A3.2 3.2 0 1 1 28.2 8 A3.2 3.2 0 1 1 21.8 8 Z M12.8 8 A3.2 3.2 0 1 1 19.2 8 A3.2 3.2 0 1 1 12.8 8 Z",
       "source": "34AB6649807FAF2B514375E5BD22297B1EB4DD75205B604226EEEC5EF2B01D29",
       "files": [
         {
