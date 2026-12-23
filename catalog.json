@@ -1,0 +1,815 @@
+{
+  "hub": {
+    "id": "Hub",
+    "name": "Toolkit Hub",
+    "version": "1.1.0",
+    "notes": "Works with a network folder and an internet copy together",
+    "source": "C7EE8437D6B8A6DCF529E7E3BF15057E87D48D5449B9D91D2F3602292413AB9F",
+    "files": [
+      {
+        "revit": "2024",
+        "path": "files/Hub/1.1.0/2024/StructuralToolkit.Hub.dll",
+        "sha256": "AA473670CF6114463742085FAA6594C42D931010B2909C246D08F5504469EBD1"
+      },
+      {
+        "revit": "2025",
+        "path": "files/Hub/1.1.0/2025/StructuralToolkit.Hub.dll",
+        "sha256": "FE0B80976515155F1CC10E177F0D63471B6B1D4BA72363134F9C3564E26967B1"
+      },
+      {
+        "revit": "2026",
+        "path": "files/Hub/1.1.0/2026/StructuralToolkit.Hub.dll",
+        "sha256": "E329F47166113947958230C1F81A472F5F953E951895D902013E8A7AC8E34B24"
+      },
+      {
+        "revit": "2027",
+        "path": "files/Hub/1.1.0/2027/StructuralToolkit.Hub.dll",
+        "sha256": "7C6942A3C74470CC61869768D74D706842A88F8A86B789B31954E28A1840ABDC"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "id": "Coordinates",
+      "name": "Coordinates Check",
+      "panel": "Setup",
+      "icon": "Co",
+      "color": "#465A6E",
+      "description": "Compares base point, survey point and true north with every loaded link. Read-only.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.CoordinatesTool",
+      "source": "5F870F9E36A8F1D6D637674959BBA05C0237AC76E162DFEC2B41C58D0EC94DCF",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Coordinates/1.0.0/2024/StructuralToolkit.Coordinates.dll",
+          "sha256": "98AD1D6DA3C749AE5A6C8DEB4343BB2979372045D9A84EEF49B85CA0D458F133"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Coordinates/1.0.0/2025/StructuralToolkit.Coordinates.dll",
+          "sha256": "DF073ACAA5DD64E1C8494DDCEBF3D089EA8541B3ABC58B886967CF93F6AE3CA7"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Coordinates/1.0.0/2026/StructuralToolkit.Coordinates.dll",
+          "sha256": "B913B32EEAF9B87748009EB9BAFE5632F184941D64A11A69354E9064037346BE"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Coordinates/1.0.0/2027/StructuralToolkit.Coordinates.dll",
+          "sha256": "EBF010D347BE4B3854BE245DA673DA4EE48B3F3E6FF7719EF87B7DDCB6218EFD"
+        }
+      ]
+    },
+    {
+      "id": "Datum",
+      "name": "Levels and Grids",
+      "panel": "Setup",
+      "icon": "LG",
+      "color": "#465A6E",
+      "description": "Moves levels and grids onto the architectural ones after a preview.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.DatumTool",
+      "source": "ED8FB4A64499B7A6CE876D5E3D806E37F36F83EC4E82CA1E41116D84E1A2AB0D",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Datum/1.0.0/2024/StructuralToolkit.Datum.dll",
+          "sha256": "C43953AD72527C9D500F3C7B0F8D1A347A7B0B5391F5BC9667E00C26B7582246"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Datum/1.0.0/2025/StructuralToolkit.Datum.dll",
+          "sha256": "364AFA316B1CD70F2AAF704F8F3522CC02B851FCB02DD62114D1D5519C4939E8"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Datum/1.0.0/2026/StructuralToolkit.Datum.dll",
+          "sha256": "66B5D12690261C4C05775A7214EB6E3B6667D390C2AC0D5F8A89DC01C3AAA7A0"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Datum/1.0.0/2027/StructuralToolkit.Datum.dll",
+          "sha256": "B6FC858A5F4EECA86063939516E2ED02487B1CB486941270BF90EEC3AFA0C662"
+        }
+      ]
+    },
+    {
+      "id": "Diff",
+      "name": "Differences Report",
+      "panel": "Architecture",
+      "icon": "Di",
+      "color": "#006E96",
+      "description": "Every difference between the structure and the architectural link. Read-only.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.DiffTool",
+      "source": "BDFFB13D90F132F1F09B6BD3CD8FC77991F03D8FC76C1FBF424243BF69B1B19E",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Diff/1.0.0/2024/StructuralToolkit.Diff.dll",
+          "sha256": "62DE74CAC6CB33EA358601857FA74CB93860C3E20B762B162E12904A005C3461"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Diff/1.0.0/2025/StructuralToolkit.Diff.dll",
+          "sha256": "297B1AFA3EF29C2F30A0C938726A3C783D92F9C2B61ABEC2ADA7615C69499BE9"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Diff/1.0.0/2026/StructuralToolkit.Diff.dll",
+          "sha256": "B84F332D60B8A544C2A47E0A3951779C80058436B380DA70891085027DF9428D"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Diff/1.0.0/2027/StructuralToolkit.Diff.dll",
+          "sha256": "B9ED782367FF64906B776E642A3E53F514B649558E2E8C30930AFEF506CF4458"
+        }
+      ]
+    },
+    {
+      "id": "ColumnAlign",
+      "name": "Align Columns",
+      "panel": "Architecture",
+      "icon": "CA",
+      "color": "#006E96",
+      "description": "Moves column stacks, their beam ends and footings onto the architectural columns.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.ColumnAlignTool",
+      "source": "50A382D00391C2A9DA647DAA9A09380487969D70EF62B34EB24269739F61140E",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/ColumnAlign/1.0.0/2024/StructuralToolkit.ColumnAlign.dll",
+          "sha256": "CD5CBAC4C69D0AE22BB4C9F9539CAC82F143C4BEB155E8597BBED48F2CF11746"
+        },
+        {
+          "revit": "2025",
+          "path": "files/ColumnAlign/1.0.0/2025/StructuralToolkit.ColumnAlign.dll",
+          "sha256": "DC14283A05C4C029F967522896A53C26E1000DC660F61357D8259A670F1C699A"
+        },
+        {
+          "revit": "2026",
+          "path": "files/ColumnAlign/1.0.0/2026/StructuralToolkit.ColumnAlign.dll",
+          "sha256": "827FF8A3A13B85AB3247718DE0570EA614957A38BC3B98943C04310CB4C1F298"
+        },
+        {
+          "revit": "2027",
+          "path": "files/ColumnAlign/1.0.0/2027/StructuralToolkit.ColumnAlign.dll",
+          "sha256": "C11A2D8024CB27770F0385BC4E2DB73ACA06EED7789249D35010720B768F2535"
+        }
+      ]
+    },
+    {
+      "id": "Parking",
+      "name": "Parking and Headroom",
+      "panel": "Architecture",
+      "icon": "Pk",
+      "color": "#006E96",
+      "description": "Columns in or in front of stalls, and clear height over the stalls. Read-only.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.ParkingTool",
+      "source": "F33A6307B8A085CCC1332172F52B3522CE50AE242EABF6EB3598BAE3F795292B",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Parking/1.0.0/2024/StructuralToolkit.Parking.dll",
+          "sha256": "C995FC5C1D9D4D5946F1725C5AE8662D3B1A3B00AA3E3A5102BCCC57758B6257"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Parking/1.0.0/2025/StructuralToolkit.Parking.dll",
+          "sha256": "B309D97DCE9A404EC5051A1B514DB4BB48B79160E3F589E1745125F2D4208D77"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Parking/1.0.0/2026/StructuralToolkit.Parking.dll",
+          "sha256": "4B078588BCE8223BD4520A1E55BF468917C0A92CD8035497844E9E56A2ADCC6B"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Parking/1.0.0/2027/StructuralToolkit.Parking.dll",
+          "sha256": "80B61A691B105D33B3C3ACC65FB83953C7E2C13A36B023A26FAFF34B951EEE7E"
+        }
+      ]
+    },
+    {
+      "id": "ColumnsOutside",
+      "name": "Columns Outside",
+      "panel": "Architecture",
+      "icon": "CO",
+      "color": "#006E96",
+      "description": "Share of each column section that is under its slab. Read-only.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.ColumnsOutsideTool",
+      "source": "9AE1D48CC31D7A8EFF2DE0E95F7C60A6CC135C5D53D4F9144EA6DB8EB3E2C3AE",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/ColumnsOutside/1.0.0/2024/StructuralToolkit.ColumnsOutside.dll",
+          "sha256": "57A0DDAA2959D47A79FE5F8644800222B3C5AA24ECC68D6602F6324724317CE6"
+        },
+        {
+          "revit": "2025",
+          "path": "files/ColumnsOutside/1.0.0/2025/StructuralToolkit.ColumnsOutside.dll",
+          "sha256": "10AC2F1148F5F11ADB262710D4B8497D04D215E59CAACAE40528A4E8B2513046"
+        },
+        {
+          "revit": "2026",
+          "path": "files/ColumnsOutside/1.0.0/2026/StructuralToolkit.ColumnsOutside.dll",
+          "sha256": "55C01430BCB63D91512D384D6AAB1ECE2D484145A36E6BBBCAC1F8E66E129D03"
+        },
+        {
+          "revit": "2027",
+          "path": "files/ColumnsOutside/1.0.0/2027/StructuralToolkit.ColumnsOutside.dll",
+          "sha256": "98162DD22A35A0E290F9052CCAE4DF2B1E9D2AC866B8E2D2FCB1FBE25E37C1AE"
+        }
+      ]
+    },
+    {
+      "id": "SlabCompare",
+      "name": "Slabs and Openings",
+      "panel": "Architecture",
+      "icon": "SO",
+      "color": "#006E96",
+      "description": "Compares slab areas and openings, cuts missing openings, replaces boundaries.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.SlabCompareTool",
+      "source": "D43E99654699611B273A8BAF97BB1949D610BD8E5863F9ADDB59E3DB81AF85E7",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/SlabCompare/1.0.0/2024/StructuralToolkit.SlabCompare.dll",
+          "sha256": "532675CEF2BB7CE4064A0E68825C4E80443048E5CE1879AD0EB020DA52EEF568"
+        },
+        {
+          "revit": "2025",
+          "path": "files/SlabCompare/1.0.0/2025/StructuralToolkit.SlabCompare.dll",
+          "sha256": "D2DBD77A631769A360905F4B55DE6C66A72B83C9AD9C8FF7A7E5E41C6C27468E"
+        },
+        {
+          "revit": "2026",
+          "path": "files/SlabCompare/1.0.0/2026/StructuralToolkit.SlabCompare.dll",
+          "sha256": "C1B05AD64C84774770CB1D76B00BC6C1FC34A56405BFC661EE814A8B16A589FC"
+        },
+        {
+          "revit": "2027",
+          "path": "files/SlabCompare/1.0.0/2027/StructuralToolkit.SlabCompare.dll",
+          "sha256": "9F72059C60BF30B8865B3DDC7E8201ECFD0810551FCFC0DE3A848E0346D1773F"
+        }
+      ]
+    },
+    {
+      "id": "Join",
+      "name": "Smart Join",
+      "panel": "Modelling",
+      "icon": "Jo",
+      "color": "#965014",
+      "description": "Joins overlaps in priority order: columns, walls, foundations, PCC, beams, slabs, drops, SOG.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.JoinTool",
+      "source": "9625F04138EFAC5D25FED4C18738806677EF2B90E8DDEDF2A1F1E3F101103E73",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Join/1.0.0/2024/StructuralToolkit.Join.dll",
+          "sha256": "8974CDEC63EFE97F595800C33996DBE2BD994A6C22EDE9A9A70856911BAE9679"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Join/1.0.0/2025/StructuralToolkit.Join.dll",
+          "sha256": "DD4BD89FEFF511BBA4BE74165E3ABC4225681E09B8926EB47356D6F07F756954"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Join/1.0.0/2026/StructuralToolkit.Join.dll",
+          "sha256": "DBBC679871BD528F11CF17F041EE57E5276004381BF3AEDDB680A8388DC2E787"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Join/1.0.0/2027/StructuralToolkit.Join.dll",
+          "sha256": "BCEC375E95EAEE46F01249CD2D150DD39F656CC5002896098764FB0494DD97AD"
+        }
+      ]
+    },
+    {
+      "id": "MergeColumns",
+      "name": "Merge Columns",
+      "panel": "Modelling",
+      "icon": "MC",
+      "color": "#965014",
+      "description": "Merges column pieces of the same section into one column.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.MergeColumnsTool",
+      "source": "51D804986105691DB06A3E3C12610059443F8574F205D21C24F79211F76801F9",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/MergeColumns/1.0.0/2024/StructuralToolkit.MergeColumns.dll",
+          "sha256": "B911F46DDCBA29CC14C0033E5196C0D0A6483CB25978F458D870C91BE5404E95"
+        },
+        {
+          "revit": "2025",
+          "path": "files/MergeColumns/1.0.0/2025/StructuralToolkit.MergeColumns.dll",
+          "sha256": "896DA43DE8BC2EA419B7952C96336A64AC42112E68A5265ECFF9E235591C5322"
+        },
+        {
+          "revit": "2026",
+          "path": "files/MergeColumns/1.0.0/2026/StructuralToolkit.MergeColumns.dll",
+          "sha256": "F66B270FF8B2717A4601A4A455007BA0F595B76341E88D53DCD67C732A021C2C"
+        },
+        {
+          "revit": "2027",
+          "path": "files/MergeColumns/1.0.0/2027/StructuralToolkit.MergeColumns.dll",
+          "sha256": "2EE6E7465CABD5676E7488B36309D1CA762C025ECB4C563592CF89A028BE0AAB"
+        }
+      ]
+    },
+    {
+      "id": "Continuity",
+      "name": "Column Continuity",
+      "panel": "Modelling",
+      "icon": "CC",
+      "color": "#965014",
+      "description": "Finds columns on smaller columns and planted columns.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.ContinuityTool",
+      "source": "B0248FDCB8701C9B9BE92EAF7B164E05B6700A272A48FE6475E656E484C128A7",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Continuity/1.0.0/2024/StructuralToolkit.Continuity.dll",
+          "sha256": "D3A14CBA5C4D86CDF3A8547BA694093EBF3E60B3B9629D70865E732DD304CDA3"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Continuity/1.0.0/2025/StructuralToolkit.Continuity.dll",
+          "sha256": "15CECFF919E0E7059A7E8D8B8FB3019CE5B925CEA608AF254A42AFF74BF136FB"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Continuity/1.0.0/2026/StructuralToolkit.Continuity.dll",
+          "sha256": "DF7445BE882C97819246AC19008029AAA59643810A0CECBDE76FCC387B3B7906"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Continuity/1.0.0/2027/StructuralToolkit.Continuity.dll",
+          "sha256": "39B8D97C41673C881524A1E67289B073A8F172884764996E600035B1EF92110B"
+        }
+      ]
+    },
+    {
+      "id": "Blinding",
+      "name": "Blinding (PCC)",
+      "panel": "Modelling",
+      "icon": "Bl",
+      "color": "#965014",
+      "description": "Creates or corrects plain concrete under footings.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.BlindingTool",
+      "source": "1E25C89C2E4E6B2741EA35D3ADCF19B4EC92B07DB37A0480488AC140BD56B549",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Blinding/1.0.0/2024/StructuralToolkit.Blinding.dll",
+          "sha256": "A1A2BEA0286BC6099A6441CFCEBB6F7FB4F814CE97E8156ED13E891EA8B71E9C"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Blinding/1.0.0/2025/StructuralToolkit.Blinding.dll",
+          "sha256": "8B5061E0A7AA810B8289851C60A13296258B7E6B6EE170CA6A7552CD5D0E7F85"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Blinding/1.0.0/2026/StructuralToolkit.Blinding.dll",
+          "sha256": "8ED57838201CCA5A52A8FAEB472EB2A8E413FF1760D605088CCEC25DE42CFE7C"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Blinding/1.0.0/2027/StructuralToolkit.Blinding.dll",
+          "sha256": "259F741297F27FAA42A67AA5BA5CBDA90EE04D98F30B58BF8EE1DD587D666C9E"
+        }
+      ]
+    },
+    {
+      "id": "Foundation",
+      "name": "Foundation Check",
+      "panel": "Modelling",
+      "icon": "Fo",
+      "color": "#965014",
+      "description": "Columns without footings, footings without blinding, eccentric pairs.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.FoundationTool",
+      "source": "56E5FB07A15DD06EA9823934C4190CD0828FB1F32B53383CA29FE25925038CA6",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Foundation/1.0.0/2024/StructuralToolkit.Foundation.dll",
+          "sha256": "E3F21BB4DD23D78F50FB628B85D035A0F02BA9545E677A8975D7CD6FA04291AF"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Foundation/1.0.0/2025/StructuralToolkit.Foundation.dll",
+          "sha256": "C1694D1351BE5C01DAD65FF7077904CB3248F79063319AE2428A9D36340BA659"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Foundation/1.0.0/2026/StructuralToolkit.Foundation.dll",
+          "sha256": "6BD09F4C7725D622B7ADD4DE768D929F1108AE92786121CC86CE507A3AD43A2B"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Foundation/1.0.0/2027/StructuralToolkit.Foundation.dll",
+          "sha256": "C3343E820F758F61686B857D1ABC3DBB57C7359E20C1AC2FE10BC80E98D76D2A"
+        }
+      ]
+    },
+    {
+      "id": "WetDrop",
+      "name": "Wet Area Drops",
+      "panel": "Modelling",
+      "icon": "WD",
+      "color": "#965014",
+      "description": "Full-thickness dropped slabs for wet rooms, lapped under the main slab.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.WetDropTool",
+      "source": "9F2B853FE10F7B24D61045E939E48B2A741035DB34F58EA7FE407C4EEA414847",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/WetDrop/1.0.0/2024/StructuralToolkit.WetDrop.dll",
+          "sha256": "303B641C7D9F668BF3A64C1DADFC2AB8BE3C49B4CE907667763F054F75D4116A"
+        },
+        {
+          "revit": "2025",
+          "path": "files/WetDrop/1.0.0/2025/StructuralToolkit.WetDrop.dll",
+          "sha256": "9094D2B7A8E3E1E64EE8104DA174826C99DF5E3487E20EDAED300C10B9787850"
+        },
+        {
+          "revit": "2026",
+          "path": "files/WetDrop/1.0.0/2026/StructuralToolkit.WetDrop.dll",
+          "sha256": "D4DC92E5ECF30BDFCDE7995A184B07291E9172ED0AEEDF83A0239DB815356C27"
+        },
+        {
+          "revit": "2027",
+          "path": "files/WetDrop/1.0.0/2027/StructuralToolkit.WetDrop.dll",
+          "sha256": "3C101E548840D0622DE4D0A85FC5C065C580E46A9DC7ECA8E7FE4548BCB8D213"
+        }
+      ]
+    },
+    {
+      "id": "Stairs",
+      "name": "Stairs from Arch",
+      "panel": "Modelling",
+      "icon": "St",
+      "color": "#965014",
+      "description": "Builds structural stairs on the architectural paths. Straight runs only.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.StairsTool",
+      "source": "F1060A7F280FCBAE562CDCD1DE55FB2696492418807EAFE0D1AD1381BD9250D4",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Stairs/1.0.0/2024/StructuralToolkit.Stairs.dll",
+          "sha256": "5BED91D90589E303CA966BEDE8D931866BA72A5EBEE7999B9428D94304E8BAF2"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Stairs/1.0.0/2025/StructuralToolkit.Stairs.dll",
+          "sha256": "166B4745E07F967A69B42390E8AD037225AA550838AF4C942666DBA46EC664E8"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Stairs/1.0.0/2026/StructuralToolkit.Stairs.dll",
+          "sha256": "37ED6F9BA860E13FFC5A47C47E141008A6B29D7AE3AF090A919D69E774D9851B"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Stairs/1.0.0/2027/StructuralToolkit.Stairs.dll",
+          "sha256": "A7055D13815F239D0292F06A80A743E08655459800C08A5F98D93359A3379D5D"
+        }
+      ]
+    },
+    {
+      "id": "LandingPosts",
+      "name": "Landing Posts",
+      "panel": "Modelling",
+      "icon": "LP",
+      "color": "#965014",
+      "description": "Up to two posts under each landing where nothing else carries it.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.LandingPostsTool",
+      "source": "C1355338779B143D4858EDFD4CA07CECCE88808CC74FEBB096ABC466C24FD244",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/LandingPosts/1.0.0/2024/StructuralToolkit.LandingPosts.dll",
+          "sha256": "A454DE98ECE0FF074C14D4871121760C564F7A13BD053C5F81C0F6B95090FDF4"
+        },
+        {
+          "revit": "2025",
+          "path": "files/LandingPosts/1.0.0/2025/StructuralToolkit.LandingPosts.dll",
+          "sha256": "A31FF4BD788C804004A8374E485412E2ACE0F92635ED7FC5F65DA51B43A5C61D"
+        },
+        {
+          "revit": "2026",
+          "path": "files/LandingPosts/1.0.0/2026/StructuralToolkit.LandingPosts.dll",
+          "sha256": "0047D44162230739CD5F0132C1543393B5DB530CF87A233A902D16A86CF8E069"
+        },
+        {
+          "revit": "2027",
+          "path": "files/LandingPosts/1.0.0/2027/StructuralToolkit.LandingPosts.dll",
+          "sha256": "915F83148235C33E1068E629D00EF0D9A95DA05B648B71B8BBF8B9BE6FC3FF9D"
+        }
+      ]
+    },
+    {
+      "id": "Ramp",
+      "name": "Ramps",
+      "panel": "Modelling",
+      "icon": "Ra",
+      "color": "#965014",
+      "description": "Ramp slabs on the architectural outline and surface.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.RampTool",
+      "source": "6D9E4AF73A8EAC0749A0AF9BEC70E821B870131F241AC60DBB20C6E05679A383",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Ramp/1.0.0/2024/StructuralToolkit.Ramp.dll",
+          "sha256": "71732715B2CFAECAA9E60998A02BC959A77F138BB627BB676137B7E040F8899A"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Ramp/1.0.0/2025/StructuralToolkit.Ramp.dll",
+          "sha256": "63E68901443BF12D6AE109F9C2989BA8133E668A10EB0979030C3D1E8FF1929F"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Ramp/1.0.0/2026/StructuralToolkit.Ramp.dll",
+          "sha256": "EC0459F372951907601CD318D4629FCFE316B3D23CB17C0193EC8B7A5FAC28CF"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Ramp/1.0.0/2027/StructuralToolkit.Ramp.dll",
+          "sha256": "F45D4D5EF58AED91BE0A3472EC67B299B0FDDEDECB7B8D0727AFB4403AA49A57"
+        }
+      ]
+    },
+    {
+      "id": "Plans",
+      "name": "Framing Plans",
+      "panel": "Drawings",
+      "icon": "FP",
+      "color": "#3C783C",
+      "description": "One framing plan and sheet per level.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.PlansTool",
+      "source": "34205D031051DEFEB3426C6AF077686C0EBDC4DCA763C877FE91D7777AD3CA36",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Plans/1.0.0/2024/StructuralToolkit.Plans.dll",
+          "sha256": "83EFAF97C1ADC4FE70A9603108FD097CF0E45A7CA1D4BC30950F60E7C439A557"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Plans/1.0.0/2025/StructuralToolkit.Plans.dll",
+          "sha256": "8138627F1FE21F636E32AD79C4ACF892A6C218ED49ABEA9E8EA6EC7E0A51C123"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Plans/1.0.0/2026/StructuralToolkit.Plans.dll",
+          "sha256": "6A1F191DE1B9889589566F9466CC51D600B36CD2C546B429150A06082FDDD1F9"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Plans/1.0.0/2027/StructuralToolkit.Plans.dll",
+          "sha256": "20E171F13ED2B3625448D3BA4B2FA21FD11A0B568D1709C953B8B7D0FCEFC99B"
+        }
+      ]
+    },
+    {
+      "id": "ColumnDims",
+      "name": "Column Setting-out",
+      "panel": "Drawings",
+      "icon": "CD",
+      "color": "#3C783C",
+      "description": "One dimension per axis from the nearest grid to the nearest column face, in the active plan.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.ColumnDimsTool",
+      "source": "AC1FE7196E40BC6EEF209E291884C43ACED7A9EE0E2DC3A6B17ABCF4E88A1252",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/ColumnDims/1.0.0/2024/StructuralToolkit.ColumnDims.dll",
+          "sha256": "EBD18753D835F48F030F52EF613BF01BBEE0A726A25279CF37BC4EC6E8A2E162"
+        },
+        {
+          "revit": "2025",
+          "path": "files/ColumnDims/1.0.0/2025/StructuralToolkit.ColumnDims.dll",
+          "sha256": "710CEC24BBBBBD255C710ED5DE335C6200EC9FCA4114DA2AB326526D82057390"
+        },
+        {
+          "revit": "2026",
+          "path": "files/ColumnDims/1.0.0/2026/StructuralToolkit.ColumnDims.dll",
+          "sha256": "AC6D64FD5AC2CAB7BB7A905477989C34AAFE7112DA509B85D885E78CEB4D9DD9"
+        },
+        {
+          "revit": "2027",
+          "path": "files/ColumnDims/1.0.0/2027/StructuralToolkit.ColumnDims.dll",
+          "sha256": "3E8D353B3A2F47CE47828783CC529EBDCB76918383401818B2ECFE3F2EDFB39D"
+        }
+      ]
+    },
+    {
+      "id": "GridDims",
+      "name": "Grid Dimensions",
+      "panel": "Drawings",
+      "icon": "GD",
+      "color": "#3C783C",
+      "description": "Bay and overall dimensions on the top and left of the active plan.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.GridDimsTool",
+      "source": "6FB54FB317F7A3F2F0D0FCFE01209A0453612D3B1DEA24A4E39398471D2F5C80",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/GridDims/1.0.0/2024/StructuralToolkit.GridDims.dll",
+          "sha256": "CF9076D926539EFECDBAA25258736B6347457D1F56397D051DE7561E1B867E52"
+        },
+        {
+          "revit": "2025",
+          "path": "files/GridDims/1.0.0/2025/StructuralToolkit.GridDims.dll",
+          "sha256": "DAA085772C55C30295EE7A253EA36BF15036B62B1916C639D45B0A0D738240AC"
+        },
+        {
+          "revit": "2026",
+          "path": "files/GridDims/1.0.0/2026/StructuralToolkit.GridDims.dll",
+          "sha256": "7AC427DFD9CCC45CBB4B49ECA86A2139DAAC6B2333901940C7686DD56C0920EF"
+        },
+        {
+          "revit": "2027",
+          "path": "files/GridDims/1.0.0/2027/StructuralToolkit.GridDims.dll",
+          "sha256": "86F9CD364866C85F61DD544610911EDEDCD9649638BC15BE567617036131931C"
+        }
+      ]
+    },
+    {
+      "id": "OpeningMarks",
+      "name": "Opening Marks",
+      "panel": "Drawings",
+      "icon": "OM",
+      "color": "#3C783C",
+      "description": "X marks and revision clouds on slab openings in the active plan.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.OpeningMarksTool",
+      "source": "D05B7A3DB4990D9D68C1E4B60BCE55D1B4C7FBCA712EE4ACDB6D48BF17EEAB90",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/OpeningMarks/1.0.0/2024/StructuralToolkit.OpeningMarks.dll",
+          "sha256": "CA7AC53F192848A2B07938744E8BA929FAE9CFDFBA3BF156E8505F458E512449"
+        },
+        {
+          "revit": "2025",
+          "path": "files/OpeningMarks/1.0.0/2025/StructuralToolkit.OpeningMarks.dll",
+          "sha256": "A1442B7DF4AB8D63832FA980F0E3D925FC2960BB7B5F39CAFE0EF27E79122D3C"
+        },
+        {
+          "revit": "2026",
+          "path": "files/OpeningMarks/1.0.0/2026/StructuralToolkit.OpeningMarks.dll",
+          "sha256": "0F946F00C307DAECCEB53BB473626961AD9F94F120FDCBD33C2B91E55C5821C3"
+        },
+        {
+          "revit": "2027",
+          "path": "files/OpeningMarks/1.0.0/2027/StructuralToolkit.OpeningMarks.dll",
+          "sha256": "1B88485A8ADF5B5BABA555EFC7F58C7AD433A2F06AB1088C7AE41D6C01471B6F"
+        }
+      ]
+    },
+    {
+      "id": "Browser",
+      "name": "Browser Organization",
+      "panel": "Drawings",
+      "icon": "Br",
+      "color": "#3C783C",
+      "description": "Fills the empty parameters that put views under ???.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.BrowserTool",
+      "source": "44349E0ECADB2D767DB67C5CD9E62521D62B6613EBC0D749AC9ADD4DB25F11F9",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Browser/1.0.0/2024/StructuralToolkit.Browser.dll",
+          "sha256": "1DFA7485255406F7695C88CF7877BB89A8749C42DC7008695BFB0AA984E9D37F"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Browser/1.0.0/2025/StructuralToolkit.Browser.dll",
+          "sha256": "678334D5EAFDB2519E19E405FCD5310CBBE92154296E99C9CEC069361ACAC47F"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Browser/1.0.0/2026/StructuralToolkit.Browser.dll",
+          "sha256": "166A8FE4E594837A0FFE064F02E4791E6ADC340B4206EA42B147719D46A2A720"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Browser/1.0.0/2027/StructuralToolkit.Browser.dll",
+          "sha256": "F466BA34F93589A44E6A1A300A61C48E83E0536643DCD6BF138A514A1875FC3A"
+        }
+      ]
+    },
+    {
+      "id": "Unused",
+      "name": "Unused Views",
+      "panel": "Drawings",
+      "icon": "UV",
+      "color": "#3C783C",
+      "description": "Lists views, sheets and schedules that nothing uses.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.UnusedTool",
+      "source": "7D81073055A42E3CD31D36351A1B9F15A3E3069801A0D6D92C28744C2243129B",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Unused/1.0.0/2024/StructuralToolkit.Unused.dll",
+          "sha256": "9A27FC8D860DF5862EA3D96F34CFF14428D21A5A57295CA846F078C4DF2E5030"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Unused/1.0.0/2025/StructuralToolkit.Unused.dll",
+          "sha256": "EAEBFB6BCE840B9CB76E480F7ABABC17D7DA12447B2F525C0BAFE7DD49928C35"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Unused/1.0.0/2026/StructuralToolkit.Unused.dll",
+          "sha256": "0EC773488367149B6BCC8D00C1F95C9CFE74756F13EB44BBC5DAF21713FAB9CC"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Unused/1.0.0/2027/StructuralToolkit.Unused.dll",
+          "sha256": "AF7488F81B022977FC65923B471545DDA494680B9108C22AD27231E44DB38F38"
+        }
+      ]
+    },
+    {
+      "id": "Analytical",
+      "name": "Analytical Check",
+      "panel": "Analysis",
+      "icon": "An",
+      "color": "#6E3C82",
+      "description": "Free analytical ends and missing analytical elements before export.",
+      "version": "1.0.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.AnalyticalTool",
+      "source": "34AB6649807FAF2B514375E5BD22297B1EB4DD75205B604226EEEC5EF2B01D29",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/Analytical/1.0.0/2024/StructuralToolkit.Analytical.dll",
+          "sha256": "A3EE16E2542501306C6711A8CF87251C7FC008848FDBE6D7871D9ED8B265DE32"
+        },
+        {
+          "revit": "2025",
+          "path": "files/Analytical/1.0.0/2025/StructuralToolkit.Analytical.dll",
+          "sha256": "4FD8ADAAC2654E2B87B8CE430D48B6ADA12E62067596C4F9E73F6502D187F012"
+        },
+        {
+          "revit": "2026",
+          "path": "files/Analytical/1.0.0/2026/StructuralToolkit.Analytical.dll",
+          "sha256": "FF99BD845FE6F8306F7237995BE992EC55D28CD73F8C245F13ACA6757850BEBB"
+        },
+        {
+          "revit": "2027",
+          "path": "files/Analytical/1.0.0/2027/StructuralToolkit.Analytical.dll",
+          "sha256": "6BE569F4C65C04812D874DDF2A2FC379CB7F59F9B32850C7DE9967F3A924C68C"
+        }
+      ]
+    }
+  ]
+}
