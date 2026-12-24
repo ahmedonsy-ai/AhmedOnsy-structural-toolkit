@@ -666,31 +666,31 @@
       "icon": "GD",
       "color": "#3C783C",
       "description": "Bay and overall dimensions on the top and left of the active plan.",
-      "version": "1.0.0",
-      "notes": "First release",
+      "version": "1.1.0",
+      "notes": "Dimensions always stand outside the building. Optional crop enlargement.",
       "className": "StructuralToolkit.Tools.GridDimsTool",
       "art": "t:M6 17 V29 M16 17 V29 M26 17 V29|W:M2.6 15 A3.4 3.4 0 1 1 9.4 15 A3.4 3.4 0 1 1 2.6 15 Z M12.6 15 A3.4 3.4 0 1 1 19.4 15 A3.4 3.4 0 1 1 12.6 15 Z M22.6 15 A3.4 3.4 0 1 1 29.4 15 A3.4 3.4 0 1 1 22.6 15 Z|y:M3 6 H29 M4 8.5 L8.5 3.5 M13.5 8.5 L18.5 3.5 M23.5 8.5 L28 3.5",
-      "source": "6FB54FB317F7A3F2F0D0FCFE01209A0453612D3B1DEA24A4E39398471D2F5C80",
+      "source": "0CD44D06ED9304DDF7CACB760E85619693EE48488F3139FAEE5DC63B0E804620",
       "files": [
         {
           "revit": "2024",
-          "path": "files/GridDims/1.0.0/2024/StructuralToolkit.GridDims.dll",
-          "sha256": "CF9076D926539EFECDBAA25258736B6347457D1F56397D051DE7561E1B867E52"
+          "path": "files/GridDims/1.1.0/2024/StructuralToolkit.GridDims.dll",
+          "sha256": "77CDFEB6FA2EB777D10F22D8FCDC6CA51B8F4C4C587D29CD45E2C4F29ECF21EB"
         },
         {
           "revit": "2025",
-          "path": "files/GridDims/1.0.0/2025/StructuralToolkit.GridDims.dll",
-          "sha256": "DAA085772C55C30295EE7A253EA36BF15036B62B1916C639D45B0A0D738240AC"
+          "path": "files/GridDims/1.1.0/2025/StructuralToolkit.GridDims.dll",
+          "sha256": "6B23746B0FBC8F2EA1F25414D021AE1A11C8A6FE81BE3AC1F88A1028553805D2"
         },
         {
           "revit": "2026",
-          "path": "files/GridDims/1.0.0/2026/StructuralToolkit.GridDims.dll",
-          "sha256": "7AC427DFD9CCC45CBB4B49ECA86A2139DAAC6B2333901940C7686DD56C0920EF"
+          "path": "files/GridDims/1.1.0/2026/StructuralToolkit.GridDims.dll",
+          "sha256": "3EAED478F965FEA2C4053E639071E480476C42411A1FD58A3FF39F1CACBB38BE"
         },
         {
           "revit": "2027",
-          "path": "files/GridDims/1.0.0/2027/StructuralToolkit.GridDims.dll",
-          "sha256": "86F9CD364866C85F61DD544610911EDEDCD9649638BC15BE567617036131931C"
+          "path": "files/GridDims/1.1.0/2027/StructuralToolkit.GridDims.dll",
+          "sha256": "673421776C8D165EFAB513F553C5B37EFCD33E6012864CF116CFA67105FCB99B"
         }
       ]
     },
@@ -1051,31 +1051,31 @@
       "icon": "SR",
       "color": "#A52A3A",
       "description": "Main, distribution, landing and dowel bars for concrete stairs.",
-      "version": "1.3.0",
-      "notes": "First release",
+      "version": "1.4.0",
+      "notes": "Step bars at landing edges. Bars move to avoid clashes.",
       "className": "StructuralToolkit.Tools.StairRebarTool",
       "art": "t:M4 26 V21 H10 V15.5 H16 V10 H22 V4.5 H28|y:M6 29 L28 9 V14|W:M11.3 27 A1.7 1.7 0 1 1 14.7 27 A1.7 1.7 0 1 1 11.3 27 Z M17.3 21.5 A1.7 1.7 0 1 1 20.7 21.5 A1.7 1.7 0 1 1 17.3 21.5 Z M23.3 16 A1.7 1.7 0 1 1 26.7 16 A1.7 1.7 0 1 1 23.3 16 Z",
-      "source": "907CF52849A8BB77147AF7AA77FFAF9B0BF05C6DB17567AEEE554B6158DFFB43",
+      "source": "0ADEF0A1055185F69C675BAD06582382D7AE20C94B342941A8F9A2A30614A8D4",
       "files": [
         {
           "revit": "2024",
-          "path": "files/StairRebar/1.3.0/2024/StructuralToolkit.StairRebar.dll",
-          "sha256": "4D901D9472AB37A2004800FED5D6A86CCA14DB24E7B16FC42481204E56CB1A01"
+          "path": "files/StairRebar/1.4.0/2024/StructuralToolkit.StairRebar.dll",
+          "sha256": "053BD3A99381B5BD7FAC6E1D9D8EB50233734220259709DFFD6470E7B1B78FCB"
         },
         {
           "revit": "2025",
-          "path": "files/StairRebar/1.3.0/2025/StructuralToolkit.StairRebar.dll",
-          "sha256": "B4F20858C2357B8A745BE22A3382216185967F4D00C3DBE452CBB98CCE323901"
+          "path": "files/StairRebar/1.4.0/2025/StructuralToolkit.StairRebar.dll",
+          "sha256": "0F6F1AFC3C59E855E5F05735A22188C0AE4E4C0B782FA0F5017E798216BE7043"
         },
         {
           "revit": "2026",
-          "path": "files/StairRebar/1.3.0/2026/StructuralToolkit.StairRebar.dll",
-          "sha256": "E987345EFE9B2A6810668D92AA2AE4283DA229FD9A959F42032731DB371B372B"
+          "path": "files/StairRebar/1.4.0/2026/StructuralToolkit.StairRebar.dll",
+          "sha256": "6F3D19A39B1F233292A6F7CA84BBB889D2A2F0C2A055BDF9C0F65C5BFDDA6B1F"
         },
         {
           "revit": "2027",
-          "path": "files/StairRebar/1.3.0/2027/StructuralToolkit.StairRebar.dll",
-          "sha256": "D036ECAF7ADF832E1C1F4EA69D575761FCCB80D7E6B1DF5126E817D3A43FECA2"
+          "path": "files/StairRebar/1.4.0/2027/StructuralToolkit.StairRebar.dll",
+          "sha256": "2984207C577E6A189E81D35A34203102014BBA0B3E604FD40F97E5235B62FC8F"
         }
       ]
     },
@@ -1261,31 +1261,31 @@
       "icon": "RP",
       "color": "#1B7775",
       "description": "A reinforcement plan for each level and layer. Filters hide the bars of the other layers.",
-      "version": "1.3.0",
-      "notes": "First release",
+      "version": "1.4.0",
+      "notes": "Leaves stair bars out of the slab plans.",
       "className": "StructuralToolkit.Tools.RebarPlansTool",
       "art": "w:M3 5 H29 V27 H3 Z|h:M23 6 H28 V26 H23 Z|y:M7 13 V10 H19 V13|t:M8 17 H11 V24 M15.5 17 H18.5 V24",
-      "source": "53D6A4D31FA0A6C1A79BBB95AC33BDDCA64C47465B8E14F28FF294D7E81C61CD",
+      "source": "6BA94D1F19635B3F52BD91F2017CAD75F9B073C3FE66F22D72520A270B37714F",
       "files": [
         {
           "revit": "2024",
-          "path": "files/RebarPlans/1.3.0/2024/StructuralToolkit.RebarPlans.dll",
-          "sha256": "08E8B4947C1416E93FA1D4877594C285359F0FD5E0CE47E1207CCBDFE3334E59"
+          "path": "files/RebarPlans/1.4.0/2024/StructuralToolkit.RebarPlans.dll",
+          "sha256": "C3DDAD5445E555E0C8B1187D8958ABACE8E64E60452EB6B44684B1F203AF8343"
         },
         {
           "revit": "2025",
-          "path": "files/RebarPlans/1.3.0/2025/StructuralToolkit.RebarPlans.dll",
-          "sha256": "2D618F932B1D840C70B87776A9C0142A9039A90E1A7DA53009CF06E864D258E0"
+          "path": "files/RebarPlans/1.4.0/2025/StructuralToolkit.RebarPlans.dll",
+          "sha256": "F24F46EEDB96CE11478D5E1CD159677126C79BADB5B34833981F6AA3770359B6"
         },
         {
           "revit": "2026",
-          "path": "files/RebarPlans/1.3.0/2026/StructuralToolkit.RebarPlans.dll",
-          "sha256": "B09BD90D372B94D9BED5080F00BBF3971F75B251E42DB9B9104D06EDFF843610"
+          "path": "files/RebarPlans/1.4.0/2026/StructuralToolkit.RebarPlans.dll",
+          "sha256": "49AE7AF2256E9879AD110F6AA19733BA083F53F2A68D7856468EB1A3C01A4A8D"
         },
         {
           "revit": "2027",
-          "path": "files/RebarPlans/1.3.0/2027/StructuralToolkit.RebarPlans.dll",
-          "sha256": "C87DCCC75F7685AC2ED18C95117DEE25882640A4B85C76808C149EE3F46F5E65"
+          "path": "files/RebarPlans/1.4.0/2027/StructuralToolkit.RebarPlans.dll",
+          "sha256": "A83ACAA0474D7998EE6F9732A6710298E77FD68A5BD10150C7B6ED71F3735C4B"
         }
       ]
     },
@@ -1296,31 +1296,31 @@
       "icon": "BT",
       "color": "#1B7775",
       "description": "Tags bars outside the concrete without overlaps, and puts leader ends back on the bars.",
-      "version": "1.2.0",
-      "notes": "First release",
+      "version": "1.4.0",
+      "notes": "Tags and distribution lines in reinforcement plans. Typed bar labels become tags.",
       "className": "StructuralToolkit.Tools.BarTagsTool",
       "art": "Y:M8 3 H29 V13 H8 Z M11.5 7 H25.5 V9 H11.5 Z|t:M16 13 V17 L9 25|w:M3 27 H29|W:M7 25.5 A2 2 0 1 1 11 25.5 A2 2 0 1 1 7 25.5 Z",
-      "source": "673256E107958B0244C2952C5A3BBEBFCAB988AC6C93FD2D186BD476503C2986",
+      "source": "848A8C9333DE53AF7229F4CD222FD966ED3E4D29FB9C23FC1E63F21A0C2859CF",
       "files": [
         {
           "revit": "2024",
-          "path": "files/BarTags/1.2.0/2024/StructuralToolkit.BarTags.dll",
-          "sha256": "3C9C66A3382B5D84091FA814FF81C63014740144C668EFB973F699C1FDFF85C0"
+          "path": "files/BarTags/1.4.0/2024/StructuralToolkit.BarTags.dll",
+          "sha256": "63BA6A1602F376DFF9950F863EB9AAEBEF68F2F2B89ECC4111D514538F78C261"
         },
         {
           "revit": "2025",
-          "path": "files/BarTags/1.2.0/2025/StructuralToolkit.BarTags.dll",
-          "sha256": "3D7E287196E110CAC74CD072BDA295333A15F89A44C348631D26208E8F741EE3"
+          "path": "files/BarTags/1.4.0/2025/StructuralToolkit.BarTags.dll",
+          "sha256": "DE073C3BEDFAA8EB75FB3F3194C2FC12C463A713BDE09804E3B2827F940BDAA7"
         },
         {
           "revit": "2026",
-          "path": "files/BarTags/1.2.0/2026/StructuralToolkit.BarTags.dll",
-          "sha256": "08EDA512BC3365C10A3858F07DCB916449DC38266A00C2476EE9A0BC7686BCF8"
+          "path": "files/BarTags/1.4.0/2026/StructuralToolkit.BarTags.dll",
+          "sha256": "0E64826A898C8BFC567503204BEA5E5B055E2CC746D6F2701777744041ED2356"
         },
         {
           "revit": "2027",
-          "path": "files/BarTags/1.2.0/2027/StructuralToolkit.BarTags.dll",
-          "sha256": "DE85530F7AAEB942AC2C905330C2F583E27C0E495EC1B5BC507CD48A9FAE6FF8"
+          "path": "files/BarTags/1.4.0/2027/StructuralToolkit.BarTags.dll",
+          "sha256": "119CEE37B5304BFE920A15967929D3897DB825B66997B9A5AF6DD8F802FFBBAF"
         }
       ]
     },
@@ -1331,31 +1331,31 @@
       "icon": "BB",
       "color": "#1B7775",
       "description": "Draws the shape of every bar mark under the beam or beside the section.",
-      "version": "1.2.0",
-      "notes": "First release",
+      "version": "1.4.0",
+      "notes": "Labels are rebar tags that follow the bars, no longer typed text.",
       "className": "StructuralToolkit.Tools.BarBreakdownTool",
       "art": "W:M3 4 H29 V10 H3 Z|w:M5 19 V15 H27 V19|y:M5 23 V27 H27 V23",
-      "source": "B2739A5B060D37F0AF004621469978A9EA168DB514331D2C6D126CECA5DBCDED",
+      "source": "F7EFD14615BE250384A61F9CB9969D5CA2606A69A8A4D4CE71DAF9A317896119",
       "files": [
         {
           "revit": "2024",
-          "path": "files/BarBreakdown/1.2.0/2024/StructuralToolkit.BarBreakdown.dll",
-          "sha256": "4B68A6938B2B90625A1ED46B2F6A7765839ED7586AE88A5987C502176B47FE80"
+          "path": "files/BarBreakdown/1.4.0/2024/StructuralToolkit.BarBreakdown.dll",
+          "sha256": "4545F1E493D2CFEB71DD952A8E48B792D745B19C7B93E31EFD258ED99F7762C6"
         },
         {
           "revit": "2025",
-          "path": "files/BarBreakdown/1.2.0/2025/StructuralToolkit.BarBreakdown.dll",
-          "sha256": "3B183A601B313F7B2957CC0078F51AB14691E12139437F74768B6C159FD79D9E"
+          "path": "files/BarBreakdown/1.4.0/2025/StructuralToolkit.BarBreakdown.dll",
+          "sha256": "24E9A0DE0E796630113232BD6034C12E2CE61C6876FF08F1EA30D4AD146F8A2F"
         },
         {
           "revit": "2026",
-          "path": "files/BarBreakdown/1.2.0/2026/StructuralToolkit.BarBreakdown.dll",
-          "sha256": "365086FE858E71F1F98EAF950F1E14D06557C761B0EABB0870664A7180F5B73B"
+          "path": "files/BarBreakdown/1.4.0/2026/StructuralToolkit.BarBreakdown.dll",
+          "sha256": "664751B8959A577E14262B8418EB5BB842C76F32C795B78D75AA7EDC439CB4A3"
         },
         {
           "revit": "2027",
-          "path": "files/BarBreakdown/1.2.0/2027/StructuralToolkit.BarBreakdown.dll",
-          "sha256": "A70F1ECDDB7B4BDD208F07C562A05ABFE229136334085417758A9A14E8B169DC"
+          "path": "files/BarBreakdown/1.4.0/2027/StructuralToolkit.BarBreakdown.dll",
+          "sha256": "196864E0EA761917AA383647A52A6D5E28D9FA0020B44622C493EC033404511E"
         }
       ]
     },
@@ -1401,31 +1401,31 @@
       "icon": "CV",
       "color": "#1B7775",
       "description": "Hides section marks, tags and crop borders that belong to other drawings. Deletes nothing.",
-      "version": "1.2.0",
-      "notes": "First release",
+      "version": "1.4.0",
+      "notes": "Keeps the only tag of a bar, the other storeys of a column, and bars whose shape is drawn in the view.",
       "className": "StructuralToolkit.Tools.CleanRebarViewsTool",
       "art": "w:M3 16 C8 8 24 8 29 16 C24 24 8 24 3 16 Z|W:M12.4 16 A3.6 3.6 0 1 1 19.6 16 A3.6 3.6 0 1 1 12.4 16 Z|y:M6 27 L26 5",
-      "source": "93638617BFAB37E0A4861C479DF28D430C4C9A05869A29BD340683BB4B182A75",
+      "source": "82654FBF65CE8EE844E8F442948634A79C0A7A65D26E779E159777A28B73F6C7",
       "files": [
         {
           "revit": "2024",
-          "path": "files/CleanRebarViews/1.2.0/2024/StructuralToolkit.CleanRebarViews.dll",
-          "sha256": "1F12F1729DA2FE1C10955AE70BCE1E601EE8AE754BF93E2E7173BB965666B556"
+          "path": "files/CleanRebarViews/1.4.0/2024/StructuralToolkit.CleanRebarViews.dll",
+          "sha256": "0D2BABCE3B5C330B9AC407D9C7C5986DAE5513F721323CE6BE9D95E716440682"
         },
         {
           "revit": "2025",
-          "path": "files/CleanRebarViews/1.2.0/2025/StructuralToolkit.CleanRebarViews.dll",
-          "sha256": "9FFD6F5FD91E0F53B8BFFE5478CBDFB271A7C972B89870479ED93507782E5882"
+          "path": "files/CleanRebarViews/1.4.0/2025/StructuralToolkit.CleanRebarViews.dll",
+          "sha256": "B7912B0B92F7DC2272708DAA59D0D89EF00DD94E15824A6F0645162A667C6B9D"
         },
         {
           "revit": "2026",
-          "path": "files/CleanRebarViews/1.2.0/2026/StructuralToolkit.CleanRebarViews.dll",
-          "sha256": "D370B5C6C0A1599C517CD0B5FAEDE7D40546599D8554AB844D3705CBE702E396"
+          "path": "files/CleanRebarViews/1.4.0/2026/StructuralToolkit.CleanRebarViews.dll",
+          "sha256": "4E88FD9A31CCC443F2A6FAA2A29FBBE28F2B40AFF974ED94BD8BB7D3F5BEF5A4"
         },
         {
           "revit": "2027",
-          "path": "files/CleanRebarViews/1.2.0/2027/StructuralToolkit.CleanRebarViews.dll",
-          "sha256": "7934E1C3823AB40A783B506362063B86CE79250112712DFB6679EBD0049F66B4"
+          "path": "files/CleanRebarViews/1.4.0/2027/StructuralToolkit.CleanRebarViews.dll",
+          "sha256": "EE4FDF09658ED4C9CA7D914C9A49AC0C554EF4F74073E5746E2646F52151FFC0"
         }
       ]
     },
@@ -1506,31 +1506,31 @@
       "icon": "SA",
       "color": "#1B7775",
       "description": "Overlaps, drawings outside the frame, bars in no schedule and wrong weights. Read-only.",
-      "version": "1.2.0",
-      "notes": "First release",
+      "version": "1.4.0",
+      "notes": "Reports typed bar labels on sheets.",
       "className": "StructuralToolkit.Tools.SheetAuditTool",
       "art": "w:M14 27 H4 V4 H28 V14|h:M7 7 H15 V14 H7 Z M17 7 H25 V14 H17 Z|y:M16 22 L20.5 27 L29 17",
-      "source": "75325F61FD5847154F71EA8A0C623622006E60A31ED51278EE1033DB105A9621",
+      "source": "66A85B05A8D0043774105E17FBD1E5B9EF26B5D732F03AFDB193D4B6EC540122",
       "files": [
         {
           "revit": "2024",
-          "path": "files/SheetAudit/1.2.0/2024/StructuralToolkit.SheetAudit.dll",
-          "sha256": "ECA808D2C8BC095071551A5218F1D4F404B360533BC44A6644A22D5334E63EE5"
+          "path": "files/SheetAudit/1.4.0/2024/StructuralToolkit.SheetAudit.dll",
+          "sha256": "7B3B0D568C85B493209EDA8270C5CA30D5190BC73EAEDEF5BB2FDEE5447B9C13"
         },
         {
           "revit": "2025",
-          "path": "files/SheetAudit/1.2.0/2025/StructuralToolkit.SheetAudit.dll",
-          "sha256": "1B0EF647B0A1FEAB456948E8DA144F5FACBEB2603C7E9A04B62A4AD8A0BE587B"
+          "path": "files/SheetAudit/1.4.0/2025/StructuralToolkit.SheetAudit.dll",
+          "sha256": "F496088E3A44467CEA33EE50A3869DAB4B188CFE881EF8EA6E3A1929E8D2E7DC"
         },
         {
           "revit": "2026",
-          "path": "files/SheetAudit/1.2.0/2026/StructuralToolkit.SheetAudit.dll",
-          "sha256": "F246F9C9C5EC1A0E2F3AFCD88016610B46C4206746ECA8E1F8318171A4B42C7C"
+          "path": "files/SheetAudit/1.4.0/2026/StructuralToolkit.SheetAudit.dll",
+          "sha256": "CD56F8ABF706F523E248FF82BD9B628CFCA10C262102F73739F015588542ED02"
         },
         {
           "revit": "2027",
-          "path": "files/SheetAudit/1.2.0/2027/StructuralToolkit.SheetAudit.dll",
-          "sha256": "FFFE03059C44D1EBE3DE7D23349ED0B0BAF50EB9F63A68C86283179FD081B95E"
+          "path": "files/SheetAudit/1.4.0/2027/StructuralToolkit.SheetAudit.dll",
+          "sha256": "99619CF7A993B27804B46B80444E21F95A18F0430A604E62ABF371D0458ACCB3"
         }
       ]
     }
