@@ -870,6 +870,251 @@
       ]
     },
     {
+      "id": "DesignData",
+      "name": "Design Data",
+      "panel": "Rebar",
+      "icon": "DD",
+      "color": "#A52A3A",
+      "description": "The tables for columns, beams and footings: sizes and bars by mark. Fill them here, from Excel (CSV) or from the model, and check them.",
+      "version": "1.3.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.DesignDataTool",
+      "art": "Y:M4 5 H28 V11 H4 Z|w:M4 5 H28 V27 H4 Z|t:M4 16.5 H28 M4 22 H28 M12 11 V27 M20 11 V27",
+      "source": "C6E96C1FB6F948F58A9947A1C9E130946389B88DA221E7EDE568C670C28253F7",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/DesignData/1.3.0/2024/StructuralToolkit.DesignData.dll",
+          "sha256": "10429268605FF942C066E4041A6379C173879B2484B3104849DE007DD4D6AF60"
+        },
+        {
+          "revit": "2025",
+          "path": "files/DesignData/1.3.0/2025/StructuralToolkit.DesignData.dll",
+          "sha256": "34DAB821EBF1136616F3F1F5B556E4F4DCF7E6A2780E38A59ABB411B62AC9425"
+        },
+        {
+          "revit": "2026",
+          "path": "files/DesignData/1.3.0/2026/StructuralToolkit.DesignData.dll",
+          "sha256": "8361601520A06B753EAA7CE6A8AB376C8FF0068A6CE90536456FFD9585B5D9A1"
+        },
+        {
+          "revit": "2027",
+          "path": "files/DesignData/1.3.0/2027/StructuralToolkit.DesignData.dll",
+          "sha256": "7410C37DBC53EAD2E7CDDFDAF29EAD0944A8A0EB558148F02A7FA8F5E7EB2F13"
+        }
+      ]
+    },
+    {
+      "id": "ColumnRebar",
+      "name": "Column Rebar",
+      "panel": "Rebar",
+      "icon": "CR",
+      "color": "#A52A3A",
+      "description": "Vertical bars with laps or dowels, ties and cross-ties for columns, from the design data.",
+      "version": "1.3.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.ColumnRebarTool",
+      "art": "y:M8 5 H24 A3 3 0 0 1 27 8 V24 A3 3 0 0 1 24 27 H8 A3 3 0 0 1 5 24 V8 A3 3 0 0 1 8 5 Z M5 6 L12 13|W:M6.7 9 A2.3 2.3 0 1 1 11.3 9 A2.3 2.3 0 1 1 6.7 9 Z M13.7 8.6 A2.3 2.3 0 1 1 18.3 8.6 A2.3 2.3 0 1 1 13.7 8.6 Z M20.7 9 A2.3 2.3 0 1 1 25.3 9 A2.3 2.3 0 1 1 20.7 9 Z M6.7 23 A2.3 2.3 0 1 1 11.3 23 A2.3 2.3 0 1 1 6.7 23 Z M13.7 23.4 A2.3 2.3 0 1 1 18.3 23.4 A2.3 2.3 0 1 1 13.7 23.4 Z M20.7 23 A2.3 2.3 0 1 1 25.3 23 A2.3 2.3 0 1 1 20.7 23 Z M6.3 16 A2.3 2.3 0 1 1 10.899999999999999 16 A2.3 2.3 0 1 1 6.3 16 Z M21.099999999999998 16 A2.3 2.3 0 1 1 25.7 16 A2.3 2.3 0 1 1 21.099999999999998 16 Z",
+      "source": "74375023D6D3BD7C94C7CE2BDCE8C165808711D52BA14CBE0D52BFFC12B54DF9",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/ColumnRebar/1.3.0/2024/StructuralToolkit.ColumnRebar.dll",
+          "sha256": "10737D1D709FFF5BDA7CCC754E8305351DAFD91B876E4D81444C44079775EE13"
+        },
+        {
+          "revit": "2025",
+          "path": "files/ColumnRebar/1.3.0/2025/StructuralToolkit.ColumnRebar.dll",
+          "sha256": "3CC39ED2691DBAB792432716CB0B4FF9D4C7E576927194BEB1113160BE8250A8"
+        },
+        {
+          "revit": "2026",
+          "path": "files/ColumnRebar/1.3.0/2026/StructuralToolkit.ColumnRebar.dll",
+          "sha256": "3C7AE3492908340E26838D803E6CA812C1874491D0463BEDCCD22F671FC97F02"
+        },
+        {
+          "revit": "2027",
+          "path": "files/ColumnRebar/1.3.0/2027/StructuralToolkit.ColumnRebar.dll",
+          "sha256": "15D0B622EDE079C728CB664CD8F5FF360AAB37DDAC2A8BE9DF6A6E113E0FEF91"
+        }
+      ]
+    },
+    {
+      "id": "BeamRebar",
+      "name": "Beam Rebar",
+      "panel": "Rebar",
+      "icon": "BR",
+      "color": "#A52A3A",
+      "description": "Bottom, top and extra bars, side bars and stirrups for beams, span by span, from the design data.",
+      "version": "1.3.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.BeamRebarTool",
+      "art": "h:M2 7 H30 V25 H2 Z|w:M4 14 V10 H28 V14 M4 18 V22 H28 V18|g:M8 10 V22 M11.5 10 V22 M16 10 V22 M20.5 10 V22 M24 10 V22",
+      "source": "79C5A0E99090EDF6E288EE4FF97942DD1ADD45559B7935179089597C7874BDDD",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/BeamRebar/1.3.0/2024/StructuralToolkit.BeamRebar.dll",
+          "sha256": "5986AEEC964FF3A8AFD3F815B837C59DCC39B19B5CF2B1ED05DD9D970075FB72"
+        },
+        {
+          "revit": "2025",
+          "path": "files/BeamRebar/1.3.0/2025/StructuralToolkit.BeamRebar.dll",
+          "sha256": "E1AA833F3E8A16B96B968F51F1D18453D5207DE4381D53D659FB24C3808582FC"
+        },
+        {
+          "revit": "2026",
+          "path": "files/BeamRebar/1.3.0/2026/StructuralToolkit.BeamRebar.dll",
+          "sha256": "3E377D1F6EDAF2984AA89FE9CFAB2565333742F15BAD6431BF5B1AEF07289E56"
+        },
+        {
+          "revit": "2027",
+          "path": "files/BeamRebar/1.3.0/2027/StructuralToolkit.BeamRebar.dll",
+          "sha256": "E6596167618CD1F722AAD803308243B5EADE27F2AD2B5D47C1864AAE36462FBA"
+        }
+      ]
+    },
+    {
+      "id": "SlabRebar",
+      "name": "Slab Rebar",
+      "panel": "Rebar",
+      "icon": "SR",
+      "color": "#A52A3A",
+      "description": "Bottom and top meshes for slabs with laps at the right places, extra bars from filled regions, and trimmers around openings.",
+      "version": "1.3.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.SlabRebarTool",
+      "art": "w:M3 9 H29 M3 16 H29 M3 23 H29|y:M9 3 V29 M16 3 V29 M23 3 V29",
+      "source": "F6230B336DC865CD6307C33044641CF4E5DD70A3D1B4C50E2A335C86802511F9",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/SlabRebar/1.3.0/2024/StructuralToolkit.SlabRebar.dll",
+          "sha256": "9FA61D41FC05C5C137273A4C9218FD3C525A46B18C9EFC86C9E849F784A04FCF"
+        },
+        {
+          "revit": "2025",
+          "path": "files/SlabRebar/1.3.0/2025/StructuralToolkit.SlabRebar.dll",
+          "sha256": "6FBCAA0229E461D3328237B164898EB05ED496A443392B65340565E68A94DC78"
+        },
+        {
+          "revit": "2026",
+          "path": "files/SlabRebar/1.3.0/2026/StructuralToolkit.SlabRebar.dll",
+          "sha256": "6DB8AD1D03AAB00EB9E17D04B2DBED29FEA8627C91CFC9CE8404C612DD17F2DC"
+        },
+        {
+          "revit": "2027",
+          "path": "files/SlabRebar/1.3.0/2027/StructuralToolkit.SlabRebar.dll",
+          "sha256": "2BF38DC7E3F80619488D0A095186783D7D2F733B3F3B7DCD74094706D7764C6A"
+        }
+      ]
+    },
+    {
+      "id": "FoundationRebar",
+      "name": "Foundation Rebar",
+      "panel": "Rebar",
+      "icon": "FR",
+      "color": "#A52A3A",
+      "description": "Meshes, thickened parts and chairs for rafts, footings and slabs on grade.",
+      "version": "1.3.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.FoundationRebarTool",
+      "art": "h:M12 2 H20 V14 H29 V28 H3 V14 H12 Z|y:M6 17 V25 H26 V17|w:M14 4 V22 H9 M18 4 V22 H23",
+      "source": "6E9F57445A11D7A5D9745F2C3B5CC5E0648F5819D01440E0C8385A1B523D1438",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/FoundationRebar/1.3.0/2024/StructuralToolkit.FoundationRebar.dll",
+          "sha256": "33D8C3306B40704EFEC033D94D8675FA935072FD50290907FD2F6D58EB249E8F"
+        },
+        {
+          "revit": "2025",
+          "path": "files/FoundationRebar/1.3.0/2025/StructuralToolkit.FoundationRebar.dll",
+          "sha256": "F952E8DFCACE71FCF4C373E707D1651971D4D667C1EEAA5FA50D55F1FC454AC3"
+        },
+        {
+          "revit": "2026",
+          "path": "files/FoundationRebar/1.3.0/2026/StructuralToolkit.FoundationRebar.dll",
+          "sha256": "64520A7A349D4330026AC98B564631723877DAB5E5D23EB70C809CF83DDF6333"
+        },
+        {
+          "revit": "2027",
+          "path": "files/FoundationRebar/1.3.0/2027/StructuralToolkit.FoundationRebar.dll",
+          "sha256": "657D56DBC2EE1BDD4603CD9F758878FF9A1E81C2ED010ABABA0C2CA92D65F624"
+        }
+      ]
+    },
+    {
+      "id": "StairRebar",
+      "name": "Stair Rebar",
+      "panel": "Rebar",
+      "icon": "SR",
+      "color": "#A52A3A",
+      "description": "Main, distribution, landing and dowel bars for concrete stairs.",
+      "version": "1.3.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.StairRebarTool",
+      "art": "t:M4 26 V21 H10 V15.5 H16 V10 H22 V4.5 H28|y:M6 29 L28 9 V14|W:M11.3 27 A1.7 1.7 0 1 1 14.7 27 A1.7 1.7 0 1 1 11.3 27 Z M17.3 21.5 A1.7 1.7 0 1 1 20.7 21.5 A1.7 1.7 0 1 1 17.3 21.5 Z M23.3 16 A1.7 1.7 0 1 1 26.7 16 A1.7 1.7 0 1 1 23.3 16 Z",
+      "source": "907CF52849A8BB77147AF7AA77FFAF9B0BF05C6DB17567AEEE554B6158DFFB43",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/StairRebar/1.3.0/2024/StructuralToolkit.StairRebar.dll",
+          "sha256": "4D901D9472AB37A2004800FED5D6A86CCA14DB24E7B16FC42481204E56CB1A01"
+        },
+        {
+          "revit": "2025",
+          "path": "files/StairRebar/1.3.0/2025/StructuralToolkit.StairRebar.dll",
+          "sha256": "B4F20858C2357B8A745BE22A3382216185967F4D00C3DBE452CBB98CCE323901"
+        },
+        {
+          "revit": "2026",
+          "path": "files/StairRebar/1.3.0/2026/StructuralToolkit.StairRebar.dll",
+          "sha256": "E987345EFE9B2A6810668D92AA2AE4283DA229FD9A959F42032731DB371B372B"
+        },
+        {
+          "revit": "2027",
+          "path": "files/StairRebar/1.3.0/2027/StructuralToolkit.StairRebar.dll",
+          "sha256": "D036ECAF7ADF832E1C1F4EA69D575761FCCB80D7E6B1DF5126E817D3A43FECA2"
+        }
+      ]
+    },
+    {
+      "id": "SplitBars",
+      "name": "Split Long Bars",
+      "panel": "Rebar",
+      "icon": "SL",
+      "color": "#A52A3A",
+      "description": "Bars longer than the stock length become pieces with laps at supports, at mid-span or in equal parts.",
+      "version": "1.3.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.SplitBarsTool",
+      "art": "w:M3 13 H20|y:M12 18 H29|t:M12 5 V10 M20 5 V10 M12 7.5 H20 M12 22 V27 M20 22 V27",
+      "source": "9E00DD6BDB497A68B8CAF016140932F6223AA66A25CB27B2FE94FCF55B08F537",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/SplitBars/1.3.0/2024/StructuralToolkit.SplitBars.dll",
+          "sha256": "C3E33D264EDB84014D2CBF6EBFF94F4D34DEDE7DC057EFEF948178BFA666D000"
+        },
+        {
+          "revit": "2025",
+          "path": "files/SplitBars/1.3.0/2025/StructuralToolkit.SplitBars.dll",
+          "sha256": "123B1B941D923B717FAB19FFD3A955D7C40F3BA1D501C20B45A3AD5A57F4677D"
+        },
+        {
+          "revit": "2026",
+          "path": "files/SplitBars/1.3.0/2026/StructuralToolkit.SplitBars.dll",
+          "sha256": "C657A49CC7F35212828BE986C44F0474885405173D19DBC96EB04D3C5C2986D9"
+        },
+        {
+          "revit": "2027",
+          "path": "files/SplitBars/1.3.0/2027/StructuralToolkit.SplitBars.dll",
+          "sha256": "B4738AB769ECDF53F6FB43BFDCA1EEEE0600DE5A7BDE15C5F8CF67DA7A12F2BA"
+        }
+      ]
+    },
+    {
       "id": "RebarAudit",
       "name": "Rebar Audit",
       "panel": "Rebar Check",
@@ -1006,6 +1251,41 @@
           "revit": "2027",
           "path": "files/ElementViews/1.2.0/2027/StructuralToolkit.ElementViews.dll",
           "sha256": "96B78A70053F8236041D45537CA5668C9EB5C0CFD64D83C0FA6BB83FA13EB59C"
+        }
+      ]
+    },
+    {
+      "id": "RebarPlans",
+      "name": "Rebar Plans",
+      "panel": "Shop Drawings",
+      "icon": "RP",
+      "color": "#1B7775",
+      "description": "A reinforcement plan for each level and layer. Filters hide the bars of the other layers.",
+      "version": "1.3.0",
+      "notes": "First release",
+      "className": "StructuralToolkit.Tools.RebarPlansTool",
+      "art": "w:M3 5 H29 V27 H3 Z|h:M23 6 H28 V26 H23 Z|y:M7 13 V10 H19 V13|t:M8 17 H11 V24 M15.5 17 H18.5 V24",
+      "source": "53D6A4D31FA0A6C1A79BBB95AC33BDDCA64C47465B8E14F28FF294D7E81C61CD",
+      "files": [
+        {
+          "revit": "2024",
+          "path": "files/RebarPlans/1.3.0/2024/StructuralToolkit.RebarPlans.dll",
+          "sha256": "08E8B4947C1416E93FA1D4877594C285359F0FD5E0CE47E1207CCBDFE3334E59"
+        },
+        {
+          "revit": "2025",
+          "path": "files/RebarPlans/1.3.0/2025/StructuralToolkit.RebarPlans.dll",
+          "sha256": "2D618F932B1D840C70B87776A9C0142A9039A90E1A7DA53009CF06E864D258E0"
+        },
+        {
+          "revit": "2026",
+          "path": "files/RebarPlans/1.3.0/2026/StructuralToolkit.RebarPlans.dll",
+          "sha256": "B09BD90D372B94D9BED5080F00BBF3971F75B251E42DB9B9104D06EDFF843610"
+        },
+        {
+          "revit": "2027",
+          "path": "files/RebarPlans/1.3.0/2027/StructuralToolkit.RebarPlans.dll",
+          "sha256": "C87DCCC75F7685AC2ED18C95117DEE25882640A4B85C76808C149EE3F46F5E65"
         }
       ]
     },
