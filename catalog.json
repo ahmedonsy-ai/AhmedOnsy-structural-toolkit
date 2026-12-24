@@ -1,1538 +1,1538 @@
 {
-  "hub": {
-    "id": "Hub",
-    "name": "Toolkit Hub",
-    "version": "1.2.0",
-    "notes": "A picture of its own for every tool",
-    "source": "2BAF0D1B9C2F3848A972FC67BB5E956BF46EFA170C67629C48E332B8A241DCC3",
-    "files": [
-      {
-        "revit": "2024",
-        "path": "files/Hub/1.2.0/2024/StructuralToolkit.Hub.dll",
-        "sha256": "45686851FD847916A6C8F35D9662C4129820BDB14B582B055019C4DA19654243"
-      },
-      {
-        "revit": "2025",
-        "path": "files/Hub/1.2.0/2025/StructuralToolkit.Hub.dll",
-        "sha256": "83E9FDD9EC92BBDDF0E2A7D5CA3911B9C7A2E07B0C32B5FBF1C94AD0F63588FB"
-      },
-      {
-        "revit": "2026",
-        "path": "files/Hub/1.2.0/2026/StructuralToolkit.Hub.dll",
-        "sha256": "19574B555605861FD92D83668A312A225B7CA2E0F7DC0E2C5E0603DA839B901C"
-      },
-      {
-        "revit": "2027",
-        "path": "files/Hub/1.2.0/2027/StructuralToolkit.Hub.dll",
-        "sha256": "14C57A03ED837EB3CD1007D3503849D095FFB47AF71881D928CB50881EDA8B1D"
-      }
-    ]
-  },
-  "tools": [
-    {
-      "id": "Coordinates",
-      "name": "Coordinates Check",
-      "panel": "Setup",
-      "icon": "Co",
-      "color": "#465A6E",
-      "description": "Compares base point, survey point and true north with every loaded link. Read-only.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.CoordinatesTool",
-      "art": "w:M8.5 20 A7.5 7.5 0 1 1 23.5 20 A7.5 7.5 0 1 1 8.5 20 Z|W:M16 20 V12.5 A7.5 7.5 0 0 1 23.5 20 Z M16 20 V27.5 A7.5 7.5 0 0 1 8.5 20 Z|Y:M16 2 L20 10 L16 8.2 L12 10 Z",
-      "source": "5F870F9E36A8F1D6D637674959BBA05C0237AC76E162DFEC2B41C58D0EC94DCF",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Coordinates/1.0.0/2024/StructuralToolkit.Coordinates.dll",
-          "sha256": "98AD1D6DA3C749AE5A6C8DEB4343BB2979372045D9A84EEF49B85CA0D458F133"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Coordinates/1.0.0/2025/StructuralToolkit.Coordinates.dll",
-          "sha256": "DF073ACAA5DD64E1C8494DDCEBF3D089EA8541B3ABC58B886967CF93F6AE3CA7"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Coordinates/1.0.0/2026/StructuralToolkit.Coordinates.dll",
-          "sha256": "B913B32EEAF9B87748009EB9BAFE5632F184941D64A11A69354E9064037346BE"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Coordinates/1.0.0/2027/StructuralToolkit.Coordinates.dll",
-          "sha256": "EBF010D347BE4B3854BE245DA673DA4EE48B3F3E6FF7719EF87B7DDCB6218EFD"
-        }
-      ]
-    },
-    {
-      "id": "Datum",
-      "name": "Levels and Grids",
-      "panel": "Setup",
-      "icon": "LG",
-      "color": "#465A6E",
-      "description": "Moves levels and grids onto the architectural ones after a preview.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.DatumTool",
-      "art": "w:M10 11 V28 M22 11 V28|W:M6.2 7.5 A3.8 3.8 0 1 1 13.8 7.5 A3.8 3.8 0 1 1 6.2 7.5 Z M18.2 7.5 A3.8 3.8 0 1 1 25.8 7.5 A3.8 3.8 0 1 1 18.2 7.5 Z|y:M3 21 H29|Y:M26 20 L23 15.5 H29 Z",
-      "source": "ED8FB4A64499B7A6CE876D5E3D806E37F36F83EC4E82CA1E41116D84E1A2AB0D",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Datum/1.0.0/2024/StructuralToolkit.Datum.dll",
-          "sha256": "C43953AD72527C9D500F3C7B0F8D1A347A7B0B5391F5BC9667E00C26B7582246"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Datum/1.0.0/2025/StructuralToolkit.Datum.dll",
-          "sha256": "364AFA316B1CD70F2AAF704F8F3522CC02B851FCB02DD62114D1D5519C4939E8"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Datum/1.0.0/2026/StructuralToolkit.Datum.dll",
-          "sha256": "66B5D12690261C4C05775A7214EB6E3B6667D390C2AC0D5F8A89DC01C3AAA7A0"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Datum/1.0.0/2027/StructuralToolkit.Datum.dll",
-          "sha256": "B6FC858A5F4EECA86063939516E2ED02487B1CB486941270BF90EEC3AFA0C662"
-        }
-      ]
-    },
-    {
-      "id": "Diff",
-      "name": "Differences Report",
-      "panel": "Architecture",
-      "icon": "Di",
-      "color": "#006E96",
-      "description": "Every difference between the structure and the architectural link. Read-only.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.DiffTool",
-      "art": "w:M5 5 H20 V20 H5 Z|h:M12 12 H20 V20 H12 Z|y:M12 12 H27 V27 H12 Z",
-      "source": "BDFFB13D90F132F1F09B6BD3CD8FC77991F03D8FC76C1FBF424243BF69B1B19E",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Diff/1.0.0/2024/StructuralToolkit.Diff.dll",
-          "sha256": "62DE74CAC6CB33EA358601857FA74CB93860C3E20B762B162E12904A005C3461"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Diff/1.0.0/2025/StructuralToolkit.Diff.dll",
-          "sha256": "297B1AFA3EF29C2F30A0C938726A3C783D92F9C2B61ABEC2ADA7615C69499BE9"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Diff/1.0.0/2026/StructuralToolkit.Diff.dll",
-          "sha256": "B84F332D60B8A544C2A47E0A3951779C80058436B380DA70891085027DF9428D"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Diff/1.0.0/2027/StructuralToolkit.Diff.dll",
-          "sha256": "B9ED782367FF64906B776E642A3E53F514B649558E2E8C30930AFEF506CF4458"
-        }
-      ]
-    },
-    {
-      "id": "ColumnAlign",
-      "name": "Align Columns",
-      "panel": "Architecture",
-      "icon": "CA",
-      "color": "#006E96",
-      "description": "Moves column stacks, their beam ends and footings onto the architectural columns.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.ColumnAlignTool",
-      "art": "W:M4 7 H12 V25 H4 Z|t:M20 11 V7 H24 M25 7 H28 V11 M28 14 V18 M28 21 V25 H24 M23 25 H20 V21|y:M13.5 16 H24 M20 12 L24 16 L20 20",
-      "source": "50A382D00391C2A9DA647DAA9A09380487969D70EF62B34EB24269739F61140E",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/ColumnAlign/1.0.0/2024/StructuralToolkit.ColumnAlign.dll",
-          "sha256": "CD5CBAC4C69D0AE22BB4C9F9539CAC82F143C4BEB155E8597BBED48F2CF11746"
-        },
-        {
-          "revit": "2025",
-          "path": "files/ColumnAlign/1.0.0/2025/StructuralToolkit.ColumnAlign.dll",
-          "sha256": "DC14283A05C4C029F967522896A53C26E1000DC660F61357D8259A670F1C699A"
-        },
-        {
-          "revit": "2026",
-          "path": "files/ColumnAlign/1.0.0/2026/StructuralToolkit.ColumnAlign.dll",
-          "sha256": "827FF8A3A13B85AB3247718DE0570EA614957A38BC3B98943C04310CB4C1F298"
-        },
-        {
-          "revit": "2027",
-          "path": "files/ColumnAlign/1.0.0/2027/StructuralToolkit.ColumnAlign.dll",
-          "sha256": "C11A2D8024CB27770F0385BC4E2DB73ACA06EED7789249D35010720B768F2535"
-        }
-      ]
-    },
-    {
-      "id": "Parking",
-      "name": "Parking and Headroom",
-      "panel": "Architecture",
-      "icon": "Pk",
-      "color": "#006E96",
-      "description": "Columns in or in front of stalls, and clear height over the stalls. Read-only.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.ParkingTool",
-      "art": "w:M8 27 V6 H14 A5.5 5.5 0 0 1 14 17 H8|y:M25 5 V27 M21.5 8.5 L25 5 L28.5 8.5 M21.5 23.5 L25 27 L28.5 23.5",
-      "source": "F33A6307B8A085CCC1332172F52B3522CE50AE242EABF6EB3598BAE3F795292B",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Parking/1.0.0/2024/StructuralToolkit.Parking.dll",
-          "sha256": "C995FC5C1D9D4D5946F1725C5AE8662D3B1A3B00AA3E3A5102BCCC57758B6257"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Parking/1.0.0/2025/StructuralToolkit.Parking.dll",
-          "sha256": "B309D97DCE9A404EC5051A1B514DB4BB48B79160E3F589E1745125F2D4208D77"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Parking/1.0.0/2026/StructuralToolkit.Parking.dll",
-          "sha256": "4B078588BCE8223BD4520A1E55BF468917C0A92CD8035497844E9E56A2ADCC6B"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Parking/1.0.0/2027/StructuralToolkit.Parking.dll",
-          "sha256": "80B61A691B105D33B3C3ACC65FB83953C7E2C13A36B023A26FAFF34B951EEE7E"
-        }
-      ]
-    },
-    {
-      "id": "ColumnsOutside",
-      "name": "Columns Outside",
-      "panel": "Architecture",
-      "icon": "CO",
-      "color": "#006E96",
-      "description": "Share of each column section that is under its slab. Read-only.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.ColumnsOutsideTool",
-      "art": "h:M3 4 H17 V28 H3 Z|t:M17 3 V29|W:M10 11 H17 V21 H10 Z|Y:M17 11 H27 V21 H17 Z",
-      "source": "9AE1D48CC31D7A8EFF2DE0E95F7C60A6CC135C5D53D4F9144EA6DB8EB3E2C3AE",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/ColumnsOutside/1.0.0/2024/StructuralToolkit.ColumnsOutside.dll",
-          "sha256": "57A0DDAA2959D47A79FE5F8644800222B3C5AA24ECC68D6602F6324724317CE6"
-        },
-        {
-          "revit": "2025",
-          "path": "files/ColumnsOutside/1.0.0/2025/StructuralToolkit.ColumnsOutside.dll",
-          "sha256": "10AC2F1148F5F11ADB262710D4B8497D04D215E59CAACAE40528A4E8B2513046"
-        },
-        {
-          "revit": "2026",
-          "path": "files/ColumnsOutside/1.0.0/2026/StructuralToolkit.ColumnsOutside.dll",
-          "sha256": "55C01430BCB63D91512D384D6AAB1ECE2D484145A36E6BBBCAC1F8E66E129D03"
-        },
-        {
-          "revit": "2027",
-          "path": "files/ColumnsOutside/1.0.0/2027/StructuralToolkit.ColumnsOutside.dll",
-          "sha256": "98162DD22A35A0E290F9052CCAE4DF2B1E9D2AC866B8E2D2FCB1FBE25E37C1AE"
-        }
-      ]
-    },
-    {
-      "id": "SlabCompare",
-      "name": "Slabs and Openings",
-      "panel": "Architecture",
-      "icon": "SO",
-      "color": "#006E96",
-      "description": "Compares slab areas and openings, cuts missing openings, replaces boundaries.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.SlabCompareTool",
-      "art": "W:M3 6 H29 V26 H3 Z M14 10 H25 V22 H14 Z|y:M15 11 L24 21 M24 11 L15 21",
-      "source": "D43E99654699611B273A8BAF97BB1949D610BD8E5863F9ADDB59E3DB81AF85E7",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/SlabCompare/1.0.0/2024/StructuralToolkit.SlabCompare.dll",
-          "sha256": "532675CEF2BB7CE4064A0E68825C4E80443048E5CE1879AD0EB020DA52EEF568"
-        },
-        {
-          "revit": "2025",
-          "path": "files/SlabCompare/1.0.0/2025/StructuralToolkit.SlabCompare.dll",
-          "sha256": "D2DBD77A631769A360905F4B55DE6C66A72B83C9AD9C8FF7A7E5E41C6C27468E"
-        },
-        {
-          "revit": "2026",
-          "path": "files/SlabCompare/1.0.0/2026/StructuralToolkit.SlabCompare.dll",
-          "sha256": "C1B05AD64C84774770CB1D76B00BC6C1FC34A56405BFC661EE814A8B16A589FC"
-        },
-        {
-          "revit": "2027",
-          "path": "files/SlabCompare/1.0.0/2027/StructuralToolkit.SlabCompare.dll",
-          "sha256": "9F72059C60BF30B8865B3DDC7E8201ECFD0810551FCFC0DE3A848E0346D1773F"
-        }
-      ]
-    },
-    {
-      "id": "Join",
-      "name": "Smart Join",
-      "panel": "Modelling",
-      "icon": "Jo",
-      "color": "#965014",
-      "description": "Joins overlaps in priority order: columns, walls, foundations, PCC, beams, slabs, drops, SOG.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.JoinTool",
-      "art": "W:M6 4 H14 V12 H28 V20 H14 V28 H6 Z|Y:M6 12 H14 V20 H6 Z",
-      "source": "9625F04138EFAC5D25FED4C18738806677EF2B90E8DDEDF2A1F1E3F101103E73",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Join/1.0.0/2024/StructuralToolkit.Join.dll",
-          "sha256": "8974CDEC63EFE97F595800C33996DBE2BD994A6C22EDE9A9A70856911BAE9679"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Join/1.0.0/2025/StructuralToolkit.Join.dll",
-          "sha256": "DD4BD89FEFF511BBA4BE74165E3ABC4225681E09B8926EB47356D6F07F756954"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Join/1.0.0/2026/StructuralToolkit.Join.dll",
-          "sha256": "DBBC679871BD528F11CF17F041EE57E5276004381BF3AEDDB680A8388DC2E787"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Join/1.0.0/2027/StructuralToolkit.Join.dll",
-          "sha256": "BCEC375E95EAEE46F01249CD2D150DD39F656CC5002896098764FB0494DD97AD"
-        }
-      ]
-    },
-    {
-      "id": "MergeColumns",
-      "name": "Merge Columns",
-      "panel": "Modelling",
-      "icon": "MC",
-      "color": "#965014",
-      "description": "Merges column pieces of the same section into one column.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.MergeColumnsTool",
-      "art": "W:M7 3 H16 V14.5 H7 Z M7 17.5 H16 V29 H7 Z|y:M23 4 V13 M19.5 9.5 L23 13 L26.5 9.5 M23 28 V19 M19.5 22.5 L23 19 L26.5 22.5",
-      "source": "51D804986105691DB06A3E3C12610059443F8574F205D21C24F79211F76801F9",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/MergeColumns/1.0.0/2024/StructuralToolkit.MergeColumns.dll",
-          "sha256": "B911F46DDCBA29CC14C0033E5196C0D0A6483CB25978F458D870C91BE5404E95"
-        },
-        {
-          "revit": "2025",
-          "path": "files/MergeColumns/1.0.0/2025/StructuralToolkit.MergeColumns.dll",
-          "sha256": "896DA43DE8BC2EA419B7952C96336A64AC42112E68A5265ECFF9E235591C5322"
-        },
-        {
-          "revit": "2026",
-          "path": "files/MergeColumns/1.0.0/2026/StructuralToolkit.MergeColumns.dll",
-          "sha256": "F66B270FF8B2717A4601A4A455007BA0F595B76341E88D53DCD67C732A021C2C"
-        },
-        {
-          "revit": "2027",
-          "path": "files/MergeColumns/1.0.0/2027/StructuralToolkit.MergeColumns.dll",
-          "sha256": "2EE6E7465CABD5676E7488B36309D1CA762C025ECB4C563592CF89A028BE0AAB"
-        }
-      ]
-    },
-    {
-      "id": "Continuity",
-      "name": "Column Continuity",
-      "panel": "Modelling",
-      "icon": "CC",
-      "color": "#965014",
-      "description": "Finds columns on smaller columns and planted columns.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.ContinuityTool",
-      "art": "W:M8 3 H24 V14 H8 Z M13 18 H19 V29 H13 Z|y:M4 16 H28",
-      "source": "B0248FDCB8701C9B9BE92EAF7B164E05B6700A272A48FE6475E656E484C128A7",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Continuity/1.0.0/2024/StructuralToolkit.Continuity.dll",
-          "sha256": "D3A14CBA5C4D86CDF3A8547BA694093EBF3E60B3B9629D70865E732DD304CDA3"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Continuity/1.0.0/2025/StructuralToolkit.Continuity.dll",
-          "sha256": "15CECFF919E0E7059A7E8D8B8FB3019CE5B925CEA608AF254A42AFF74BF136FB"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Continuity/1.0.0/2026/StructuralToolkit.Continuity.dll",
-          "sha256": "DF7445BE882C97819246AC19008029AAA59643810A0CECBDE76FCC387B3B7906"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Continuity/1.0.0/2027/StructuralToolkit.Continuity.dll",
-          "sha256": "39B8D97C41673C881524A1E67289B073A8F172884764996E600035B1EF92110B"
-        }
-      ]
-    },
-    {
-      "id": "Blinding",
-      "name": "Blinding (PCC)",
-      "panel": "Modelling",
-      "icon": "Bl",
-      "color": "#965014",
-      "description": "Creates or corrects plain concrete under footings.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.BlindingTool",
-      "art": "W:M13 3 H19 V13 H26 V20 H6 V13 H13 Z|Y:M3 22 H29 V27 H3 Z",
-      "source": "1E25C89C2E4E6B2741EA35D3ADCF19B4EC92B07DB37A0480488AC140BD56B549",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Blinding/1.0.0/2024/StructuralToolkit.Blinding.dll",
-          "sha256": "A1A2BEA0286BC6099A6441CFCEBB6F7FB4F814CE97E8156ED13E891EA8B71E9C"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Blinding/1.0.0/2025/StructuralToolkit.Blinding.dll",
-          "sha256": "8B5061E0A7AA810B8289851C60A13296258B7E6B6EE170CA6A7552CD5D0E7F85"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Blinding/1.0.0/2026/StructuralToolkit.Blinding.dll",
-          "sha256": "8ED57838201CCA5A52A8FAEB472EB2A8E413FF1760D605088CCEC25DE42CFE7C"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Blinding/1.0.0/2027/StructuralToolkit.Blinding.dll",
-          "sha256": "259F741297F27FAA42A67AA5BA5CBDA90EE04D98F30B58BF8EE1DD587D666C9E"
-        }
-      ]
-    },
-    {
-      "id": "Foundation",
-      "name": "Foundation Check",
-      "panel": "Modelling",
-      "icon": "Fo",
-      "color": "#965014",
-      "description": "Columns without footings, footings without blinding, eccentric pairs.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.FoundationTool",
-      "art": "w:M4 4 H22 V22 H4 Z|W:M10 10 H16 V16 H10 Z|y:M16 24 L20 28 L29 18",
-      "source": "56E5FB07A15DD06EA9823934C4190CD0828FB1F32B53383CA29FE25925038CA6",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Foundation/1.0.0/2024/StructuralToolkit.Foundation.dll",
-          "sha256": "E3F21BB4DD23D78F50FB628B85D035A0F02BA9545E677A8975D7CD6FA04291AF"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Foundation/1.0.0/2025/StructuralToolkit.Foundation.dll",
-          "sha256": "C1694D1351BE5C01DAD65FF7077904CB3248F79063319AE2428A9D36340BA659"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Foundation/1.0.0/2026/StructuralToolkit.Foundation.dll",
-          "sha256": "6BD09F4C7725D622B7ADD4DE768D929F1108AE92786121CC86CE507A3AD43A2B"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Foundation/1.0.0/2027/StructuralToolkit.Foundation.dll",
-          "sha256": "C3343E820F758F61686B857D1ABC3DBB57C7359E20C1AC2FE10BC80E98D76D2A"
-        }
-      ]
-    },
-    {
-      "id": "WetDrop",
-      "name": "Wet Area Drops",
-      "panel": "Modelling",
-      "icon": "WD",
-      "color": "#965014",
-      "description": "Full-thickness dropped slabs for wet rooms, lapped under the main slab.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.WetDropTool",
-      "art": "W:M2 14 H11 V21 H21 V14 H30 V19 H26 V26 H6 V19 H2 Z|Y:M16 3 C16 3 20 8.5 20 11.5 A4 4 0 0 1 12 11.5 C12 8.5 16 3 16 3 Z",
-      "source": "9F2B853FE10F7B24D61045E939E48B2A741035DB34F58EA7FE407C4EEA414847",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/WetDrop/1.0.0/2024/StructuralToolkit.WetDrop.dll",
-          "sha256": "303B641C7D9F668BF3A64C1DADFC2AB8BE3C49B4CE907667763F054F75D4116A"
-        },
-        {
-          "revit": "2025",
-          "path": "files/WetDrop/1.0.0/2025/StructuralToolkit.WetDrop.dll",
-          "sha256": "9094D2B7A8E3E1E64EE8104DA174826C99DF5E3487E20EDAED300C10B9787850"
-        },
-        {
-          "revit": "2026",
-          "path": "files/WetDrop/1.0.0/2026/StructuralToolkit.WetDrop.dll",
-          "sha256": "D4DC92E5ECF30BDFCDE7995A184B07291E9172ED0AEEDF83A0239DB815356C27"
-        },
-        {
-          "revit": "2027",
-          "path": "files/WetDrop/1.0.0/2027/StructuralToolkit.WetDrop.dll",
-          "sha256": "3C101E548840D0622DE4D0A85FC5C065C580E46A9DC7ECA8E7FE4548BCB8D213"
-        }
-      ]
-    },
-    {
-      "id": "Stairs",
-      "name": "Stairs from Arch",
-      "panel": "Modelling",
-      "icon": "St",
-      "color": "#965014",
-      "description": "Builds structural stairs on the architectural paths. Straight runs only.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.StairsTool",
-      "art": "W:M4 28 V23 H10 V17 H16 V11 H22 V5 H28 V13 L13 28 Z|y:M4 15 L13 6 M7 6 H13 V12",
-      "source": "F1060A7F280FCBAE562CDCD1DE55FB2696492418807EAFE0D1AD1381BD9250D4",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Stairs/1.0.0/2024/StructuralToolkit.Stairs.dll",
-          "sha256": "5BED91D90589E303CA966BEDE8D931866BA72A5EBEE7999B9428D94304E8BAF2"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Stairs/1.0.0/2025/StructuralToolkit.Stairs.dll",
-          "sha256": "166B4745E07F967A69B42390E8AD037225AA550838AF4C942666DBA46EC664E8"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Stairs/1.0.0/2026/StructuralToolkit.Stairs.dll",
-          "sha256": "37ED6F9BA860E13FFC5A47C47E141008A6B29D7AE3AF090A919D69E774D9851B"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Stairs/1.0.0/2027/StructuralToolkit.Stairs.dll",
-          "sha256": "A7055D13815F239D0292F06A80A743E08655459800C08A5F98D93359A3379D5D"
-        }
-      ]
-    },
-    {
-      "id": "LandingPosts",
-      "name": "Landing Posts",
-      "panel": "Modelling",
-      "icon": "LP",
-      "color": "#965014",
-      "description": "Up to two posts under each landing where nothing else carries it.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.LandingPostsTool",
-      "art": "W:M3 8 H19 V12 H3 Z|w:M19 10 H22 V15 H25 V20 H28 V25|Y:M4.5 12 H8 V28 H4.5 Z M14 12 H17.5 V28 H14 Z",
-      "source": "C1355338779B143D4858EDFD4CA07CECCE88808CC74FEBB096ABC466C24FD244",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/LandingPosts/1.0.0/2024/StructuralToolkit.LandingPosts.dll",
-          "sha256": "A454DE98ECE0FF074C14D4871121760C564F7A13BD053C5F81C0F6B95090FDF4"
-        },
-        {
-          "revit": "2025",
-          "path": "files/LandingPosts/1.0.0/2025/StructuralToolkit.LandingPosts.dll",
-          "sha256": "A31FF4BD788C804004A8374E485412E2ACE0F92635ED7FC5F65DA51B43A5C61D"
-        },
-        {
-          "revit": "2026",
-          "path": "files/LandingPosts/1.0.0/2026/StructuralToolkit.LandingPosts.dll",
-          "sha256": "0047D44162230739CD5F0132C1543393B5DB530CF87A233A902D16A86CF8E069"
-        },
-        {
-          "revit": "2027",
-          "path": "files/LandingPosts/1.0.0/2027/StructuralToolkit.LandingPosts.dll",
-          "sha256": "915F83148235C33E1068E629D00EF0D9A95DA05B648B71B8BBF8B9BE6FC3FF9D"
-        }
-      ]
-    },
-    {
-      "id": "Ramp",
-      "name": "Ramps",
-      "panel": "Modelling",
-      "icon": "Ra",
-      "color": "#965014",
-      "description": "Ramp slabs on the architectural outline and surface.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.RampTool",
-      "art": "W:M3 23 L29 13 V19 L3 29 Z|y:M5 15 L19 9 M13.5 6.5 L19 9 L17 14.5",
-      "source": "6D9E4AF73A8EAC0749A0AF9BEC70E821B870131F241AC60DBB20C6E05679A383",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Ramp/1.0.0/2024/StructuralToolkit.Ramp.dll",
-          "sha256": "71732715B2CFAECAA9E60998A02BC959A77F138BB627BB676137B7E040F8899A"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Ramp/1.0.0/2025/StructuralToolkit.Ramp.dll",
-          "sha256": "63E68901443BF12D6AE109F9C2989BA8133E668A10EB0979030C3D1E8FF1929F"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Ramp/1.0.0/2026/StructuralToolkit.Ramp.dll",
-          "sha256": "EC0459F372951907601CD318D4629FCFE316B3D23CB17C0193EC8B7A5FAC28CF"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Ramp/1.0.0/2027/StructuralToolkit.Ramp.dll",
-          "sha256": "F45D4D5EF58AED91BE0A3472EC67B299B0FDDEDECB7B8D0727AFB4403AA49A57"
-        }
-      ]
-    },
-    {
-      "id": "Plans",
-      "name": "Framing Plans",
-      "panel": "Drawings",
-      "icon": "FP",
-      "color": "#3C783C",
-      "description": "One framing plan and sheet per level.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.PlansTool",
-      "art": "w:M3 5 H29 V27 H3 Z|h:M23 6 H28 V26 H23 Z|t:M8 10 H18 V22 H8 Z|Y:M6 8 H10 V12 H6 Z M16 8 H20 V12 H16 Z M6 20 H10 V24 H6 Z M16 20 H20 V24 H16 Z",
-      "source": "34205D031051DEFEB3426C6AF077686C0EBDC4DCA763C877FE91D7777AD3CA36",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Plans/1.0.0/2024/StructuralToolkit.Plans.dll",
-          "sha256": "83EFAF97C1ADC4FE70A9603108FD097CF0E45A7CA1D4BC30950F60E7C439A557"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Plans/1.0.0/2025/StructuralToolkit.Plans.dll",
-          "sha256": "8138627F1FE21F636E32AD79C4ACF892A6C218ED49ABEA9E8EA6EC7E0A51C123"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Plans/1.0.0/2026/StructuralToolkit.Plans.dll",
-          "sha256": "6A1F191DE1B9889589566F9466CC51D600B36CD2C546B429150A06082FDDD1F9"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Plans/1.0.0/2027/StructuralToolkit.Plans.dll",
-          "sha256": "20E171F13ED2B3625448D3BA4B2FA21FD11A0B568D1709C953B8B7D0FCEFC99B"
-        }
-      ]
-    },
-    {
-      "id": "ColumnDims",
-      "name": "Column Setting-out",
-      "panel": "Drawings",
-      "icon": "CD",
-      "color": "#3C783C",
-      "description": "One dimension per axis from the nearest grid to the nearest column face, in the active plan.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.ColumnDimsTool",
-      "art": "t:M6 4 V28 M17 4 V14|W:M17 15 H28 V26 H17 Z|y:M3 9 H20 M4 11.5 L8.5 6.5 M14.5 11.5 L19.5 6.5",
-      "source": "AC1FE7196E40BC6EEF209E291884C43ACED7A9EE0E2DC3A6B17ABCF4E88A1252",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/ColumnDims/1.0.0/2024/StructuralToolkit.ColumnDims.dll",
-          "sha256": "EBD18753D835F48F030F52EF613BF01BBEE0A726A25279CF37BC4EC6E8A2E162"
-        },
-        {
-          "revit": "2025",
-          "path": "files/ColumnDims/1.0.0/2025/StructuralToolkit.ColumnDims.dll",
-          "sha256": "710CEC24BBBBBD255C710ED5DE335C6200EC9FCA4114DA2AB326526D82057390"
-        },
-        {
-          "revit": "2026",
-          "path": "files/ColumnDims/1.0.0/2026/StructuralToolkit.ColumnDims.dll",
-          "sha256": "AC6D64FD5AC2CAB7BB7A905477989C34AAFE7112DA509B85D885E78CEB4D9DD9"
-        },
-        {
-          "revit": "2027",
-          "path": "files/ColumnDims/1.0.0/2027/StructuralToolkit.ColumnDims.dll",
-          "sha256": "3E8D353B3A2F47CE47828783CC529EBDCB76918383401818B2ECFE3F2EDFB39D"
-        }
-      ]
-    },
-    {
-      "id": "GridDims",
-      "name": "Grid Dimensions",
-      "panel": "Drawings",
-      "icon": "GD",
-      "color": "#3C783C",
-      "description": "Bay and overall dimensions on the top and left of the active plan.",
-      "version": "1.1.0",
-      "notes": "Dimensions always stand outside the building. Optional crop enlargement.",
-      "className": "StructuralToolkit.Tools.GridDimsTool",
-      "art": "t:M6 17 V29 M16 17 V29 M26 17 V29|W:M2.6 15 A3.4 3.4 0 1 1 9.4 15 A3.4 3.4 0 1 1 2.6 15 Z M12.6 15 A3.4 3.4 0 1 1 19.4 15 A3.4 3.4 0 1 1 12.6 15 Z M22.6 15 A3.4 3.4 0 1 1 29.4 15 A3.4 3.4 0 1 1 22.6 15 Z|y:M3 6 H29 M4 8.5 L8.5 3.5 M13.5 8.5 L18.5 3.5 M23.5 8.5 L28 3.5",
-      "source": "0CD44D06ED9304DDF7CACB760E85619693EE48488F3139FAEE5DC63B0E804620",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/GridDims/1.1.0/2024/StructuralToolkit.GridDims.dll",
-          "sha256": "77CDFEB6FA2EB777D10F22D8FCDC6CA51B8F4C4C587D29CD45E2C4F29ECF21EB"
-        },
-        {
-          "revit": "2025",
-          "path": "files/GridDims/1.1.0/2025/StructuralToolkit.GridDims.dll",
-          "sha256": "6B23746B0FBC8F2EA1F25414D021AE1A11C8A6FE81BE3AC1F88A1028553805D2"
-        },
-        {
-          "revit": "2026",
-          "path": "files/GridDims/1.1.0/2026/StructuralToolkit.GridDims.dll",
-          "sha256": "3EAED478F965FEA2C4053E639071E480476C42411A1FD58A3FF39F1CACBB38BE"
-        },
-        {
-          "revit": "2027",
-          "path": "files/GridDims/1.1.0/2027/StructuralToolkit.GridDims.dll",
-          "sha256": "673421776C8D165EFAB513F553C5B37EFCD33E6012864CF116CFA67105FCB99B"
-        }
-      ]
-    },
-    {
-      "id": "OpeningMarks",
-      "name": "Opening Marks",
-      "panel": "Drawings",
-      "icon": "OM",
-      "color": "#3C783C",
-      "description": "X marks and revision clouds on slab openings in the active plan.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.OpeningMarksTool",
-      "art": "w:M10 10 H22 V22 H10 Z M10 10 L22 22 M22 10 L10 22|y:M5 5 A3 3 0 0 1 10.5 5 A3 3 0 0 1 16 5 A3 3 0 0 1 21.5 5 A3 3 0 0 1 27 5 A3 3 0 0 1 27 10.5 A3 3 0 0 1 27 16 A3 3 0 0 1 27 21.5 A3 3 0 0 1 27 27 A3 3 0 0 1 21.5 27 A3 3 0 0 1 16 27 A3 3 0 0 1 10.5 27 A3 3 0 0 1 5 27 A3 3 0 0 1 5 21.5 A3 3 0 0 1 5 16 A3 3 0 0 1 5 10.5 A3 3 0 0 1 5 5",
-      "source": "D05B7A3DB4990D9D68C1E4B60BCE55D1B4C7FBCA712EE4ACDB6D48BF17EEAB90",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/OpeningMarks/1.0.0/2024/StructuralToolkit.OpeningMarks.dll",
-          "sha256": "CA7AC53F192848A2B07938744E8BA929FAE9CFDFBA3BF156E8505F458E512449"
-        },
-        {
-          "revit": "2025",
-          "path": "files/OpeningMarks/1.0.0/2025/StructuralToolkit.OpeningMarks.dll",
-          "sha256": "A1442B7DF4AB8D63832FA980F0E3D925FC2960BB7B5F39CAFE0EF27E79122D3C"
-        },
-        {
-          "revit": "2026",
-          "path": "files/OpeningMarks/1.0.0/2026/StructuralToolkit.OpeningMarks.dll",
-          "sha256": "0F946F00C307DAECCEB53BB473626961AD9F94F120FDCBD33C2B91E55C5821C3"
-        },
-        {
-          "revit": "2027",
-          "path": "files/OpeningMarks/1.0.0/2027/StructuralToolkit.OpeningMarks.dll",
-          "sha256": "1B88485A8ADF5B5BABA555EFC7F58C7AD433A2F06AB1088C7AE41D6C01471B6F"
-        }
-      ]
-    },
-    {
-      "id": "Browser",
-      "name": "Browser Organization",
-      "panel": "Drawings",
-      "icon": "Br",
-      "color": "#3C783C",
-      "description": "Fills the empty parameters that put views under ???.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.BrowserTool",
-      "art": "W:M3 4 H13 V10 H3 Z M17 13 H29 V18 H17 Z|Y:M17 22 H29 V27 H17 Z|t:M7 10 V24.5 H17 M7 15.5 H17",
-      "source": "44349E0ECADB2D767DB67C5CD9E62521D62B6613EBC0D749AC9ADD4DB25F11F9",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Browser/1.0.0/2024/StructuralToolkit.Browser.dll",
-          "sha256": "1DFA7485255406F7695C88CF7877BB89A8749C42DC7008695BFB0AA984E9D37F"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Browser/1.0.0/2025/StructuralToolkit.Browser.dll",
-          "sha256": "678334D5EAFDB2519E19E405FCD5310CBBE92154296E99C9CEC069361ACAC47F"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Browser/1.0.0/2026/StructuralToolkit.Browser.dll",
-          "sha256": "166A8FE4E594837A0FFE064F02E4791E6ADC340B4206EA42B147719D46A2A720"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Browser/1.0.0/2027/StructuralToolkit.Browser.dll",
-          "sha256": "F466BA34F93589A44E6A1A300A61C48E83E0536643DCD6BF138A514A1875FC3A"
-        }
-      ]
-    },
-    {
-      "id": "Unused",
-      "name": "Unused Views",
-      "panel": "Drawings",
-      "icon": "UV",
-      "color": "#3C783C",
-      "description": "Lists views, sheets and schedules that nothing uses.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.UnusedTool",
-      "art": "w:M13 28 H6 V4 H17 L23 10 V15|t:M10 12 H18 M10 17 H15|y:M18 19 L27 28 M27 19 L18 28",
-      "source": "7D81073055A42E3CD31D36351A1B9F15A3E3069801A0D6D92C28744C2243129B",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Unused/1.0.0/2024/StructuralToolkit.Unused.dll",
-          "sha256": "9A27FC8D860DF5862EA3D96F34CFF14428D21A5A57295CA846F078C4DF2E5030"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Unused/1.0.0/2025/StructuralToolkit.Unused.dll",
-          "sha256": "EAEBFB6BCE840B9CB76E480F7ABABC17D7DA12447B2F525C0BAFE7DD49928C35"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Unused/1.0.0/2026/StructuralToolkit.Unused.dll",
-          "sha256": "0EC773488367149B6BCC8D00C1F95C9CFE74756F13EB44BBC5DAF21713FAB9CC"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Unused/1.0.0/2027/StructuralToolkit.Unused.dll",
-          "sha256": "AF7488F81B022977FC65923B471545DDA494680B9108C22AD27231E44DB38F38"
-        }
-      ]
-    },
-    {
-      "id": "Analytical",
-      "name": "Analytical Check",
-      "panel": "Analysis",
-      "icon": "An",
-      "color": "#6E3C82",
-      "description": "Free analytical ends and missing analytical elements before export.",
-      "version": "1.0.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.AnalyticalTool",
-      "art": "w:M7 24 V8 H25 V24|W:M7 23 L11 29 H3 Z M25 23 L29 29 H21 Z|Y:M3.8 8 A3.2 3.2 0 1 1 10.2 8 A3.2 3.2 0 1 1 3.8 8 Z M21.8 8 A3.2 3.2 0 1 1 28.2 8 A3.2 3.2 0 1 1 21.8 8 Z M12.8 8 A3.2 3.2 0 1 1 19.2 8 A3.2 3.2 0 1 1 12.8 8 Z",
-      "source": "34AB6649807FAF2B514375E5BD22297B1EB4DD75205B604226EEEC5EF2B01D29",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/Analytical/1.0.0/2024/StructuralToolkit.Analytical.dll",
-          "sha256": "A3EE16E2542501306C6711A8CF87251C7FC008848FDBE6D7871D9ED8B265DE32"
-        },
-        {
-          "revit": "2025",
-          "path": "files/Analytical/1.0.0/2025/StructuralToolkit.Analytical.dll",
-          "sha256": "4FD8ADAAC2654E2B87B8CE430D48B6ADA12E62067596C4F9E73F6502D187F012"
-        },
-        {
-          "revit": "2026",
-          "path": "files/Analytical/1.0.0/2026/StructuralToolkit.Analytical.dll",
-          "sha256": "FF99BD845FE6F8306F7237995BE992EC55D28CD73F8C245F13ACA6757850BEBB"
-        },
-        {
-          "revit": "2027",
-          "path": "files/Analytical/1.0.0/2027/StructuralToolkit.Analytical.dll",
-          "sha256": "6BE569F4C65C04812D874DDF2A2FC379CB7F59F9B32850C7DE9967F3A924C68C"
-        }
-      ]
-    },
-    {
-      "id": "RebarSetup",
-      "name": "Rebar Setup",
-      "panel": "Rebar",
-      "icon": "RS",
-      "color": "#A52A3A",
-      "description": "Parameters, bar types with unit weights, hooks and shape pictures for rebar detailing.",
-      "version": "1.2.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.RebarSetupTool",
-      "art": "w:M4 5 H22 A4 4 0 0 1 22 13 H17|t:M4 20 H28 M4 27 H28|Y:M8.2 20 A2.8 2.8 0 1 1 13.8 20 A2.8 2.8 0 1 1 8.2 20 Z M18.2 27 A2.8 2.8 0 1 1 23.8 27 A2.8 2.8 0 1 1 18.2 27 Z",
-      "source": "D2FA4677733F92D519CF0329D14654BF553F8DBEA04A5FB984421135F1466E5B",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/RebarSetup/1.2.0/2024/StructuralToolkit.RebarSetup.dll",
-          "sha256": "74FEAFA37ABB6EB61C95788632EA4E9C4710ECF79CE9B7B08763A7C59B0BDDEA"
-        },
-        {
-          "revit": "2025",
-          "path": "files/RebarSetup/1.2.0/2025/StructuralToolkit.RebarSetup.dll",
-          "sha256": "AB8C2DB5FF129A36BB8F2D2712EE100C2E0F3E18C94401CEE1A50A6AF8382570"
-        },
-        {
-          "revit": "2026",
-          "path": "files/RebarSetup/1.2.0/2026/StructuralToolkit.RebarSetup.dll",
-          "sha256": "938B83F565C3367AD8B86B73E7C632B743BA02A521788696BBD7AC89B086498A"
-        },
-        {
-          "revit": "2027",
-          "path": "files/RebarSetup/1.2.0/2027/StructuralToolkit.RebarSetup.dll",
-          "sha256": "87655EF6F068DDC121168450E83A22BD1F0C3BEAD4D220B8CB149BE5C36446BF"
-        }
-      ]
-    },
-    {
-      "id": "DesignData",
-      "name": "Design Data",
-      "panel": "Rebar",
-      "icon": "DD",
-      "color": "#A52A3A",
-      "description": "The tables for columns, beams and footings: sizes and bars by mark. Fill them here, from Excel (CSV) or from the model, and check them.",
-      "version": "1.3.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.DesignDataTool",
-      "art": "Y:M4 5 H28 V11 H4 Z|w:M4 5 H28 V27 H4 Z|t:M4 16.5 H28 M4 22 H28 M12 11 V27 M20 11 V27",
-      "source": "C6E96C1FB6F948F58A9947A1C9E130946389B88DA221E7EDE568C670C28253F7",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/DesignData/1.3.0/2024/StructuralToolkit.DesignData.dll",
-          "sha256": "10429268605FF942C066E4041A6379C173879B2484B3104849DE007DD4D6AF60"
-        },
-        {
-          "revit": "2025",
-          "path": "files/DesignData/1.3.0/2025/StructuralToolkit.DesignData.dll",
-          "sha256": "34DAB821EBF1136616F3F1F5B556E4F4DCF7E6A2780E38A59ABB411B62AC9425"
-        },
-        {
-          "revit": "2026",
-          "path": "files/DesignData/1.3.0/2026/StructuralToolkit.DesignData.dll",
-          "sha256": "8361601520A06B753EAA7CE6A8AB376C8FF0068A6CE90536456FFD9585B5D9A1"
-        },
-        {
-          "revit": "2027",
-          "path": "files/DesignData/1.3.0/2027/StructuralToolkit.DesignData.dll",
-          "sha256": "7410C37DBC53EAD2E7CDDFDAF29EAD0944A8A0EB558148F02A7FA8F5E7EB2F13"
-        }
-      ]
-    },
-    {
-      "id": "ColumnRebar",
-      "name": "Column Rebar",
-      "panel": "Rebar",
-      "icon": "CR",
-      "color": "#A52A3A",
-      "description": "Vertical bars with laps or dowels, ties and cross-ties for columns, from the design data.",
-      "version": "1.3.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.ColumnRebarTool",
-      "art": "y:M8 5 H24 A3 3 0 0 1 27 8 V24 A3 3 0 0 1 24 27 H8 A3 3 0 0 1 5 24 V8 A3 3 0 0 1 8 5 Z M5 6 L12 13|W:M6.7 9 A2.3 2.3 0 1 1 11.3 9 A2.3 2.3 0 1 1 6.7 9 Z M13.7 8.6 A2.3 2.3 0 1 1 18.3 8.6 A2.3 2.3 0 1 1 13.7 8.6 Z M20.7 9 A2.3 2.3 0 1 1 25.3 9 A2.3 2.3 0 1 1 20.7 9 Z M6.7 23 A2.3 2.3 0 1 1 11.3 23 A2.3 2.3 0 1 1 6.7 23 Z M13.7 23.4 A2.3 2.3 0 1 1 18.3 23.4 A2.3 2.3 0 1 1 13.7 23.4 Z M20.7 23 A2.3 2.3 0 1 1 25.3 23 A2.3 2.3 0 1 1 20.7 23 Z M6.3 16 A2.3 2.3 0 1 1 10.899999999999999 16 A2.3 2.3 0 1 1 6.3 16 Z M21.099999999999998 16 A2.3 2.3 0 1 1 25.7 16 A2.3 2.3 0 1 1 21.099999999999998 16 Z",
-      "source": "74375023D6D3BD7C94C7CE2BDCE8C165808711D52BA14CBE0D52BFFC12B54DF9",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/ColumnRebar/1.3.0/2024/StructuralToolkit.ColumnRebar.dll",
-          "sha256": "10737D1D709FFF5BDA7CCC754E8305351DAFD91B876E4D81444C44079775EE13"
-        },
-        {
-          "revit": "2025",
-          "path": "files/ColumnRebar/1.3.0/2025/StructuralToolkit.ColumnRebar.dll",
-          "sha256": "3CC39ED2691DBAB792432716CB0B4FF9D4C7E576927194BEB1113160BE8250A8"
-        },
-        {
-          "revit": "2026",
-          "path": "files/ColumnRebar/1.3.0/2026/StructuralToolkit.ColumnRebar.dll",
-          "sha256": "3C7AE3492908340E26838D803E6CA812C1874491D0463BEDCCD22F671FC97F02"
-        },
-        {
-          "revit": "2027",
-          "path": "files/ColumnRebar/1.3.0/2027/StructuralToolkit.ColumnRebar.dll",
-          "sha256": "15D0B622EDE079C728CB664CD8F5FF360AAB37DDAC2A8BE9DF6A6E113E0FEF91"
-        }
-      ]
-    },
-    {
-      "id": "BeamRebar",
-      "name": "Beam Rebar",
-      "panel": "Rebar",
-      "icon": "BR",
-      "color": "#A52A3A",
-      "description": "Bottom, top and extra bars, side bars and stirrups for beams, span by span, from the design data.",
-      "version": "1.3.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.BeamRebarTool",
-      "art": "h:M2 7 H30 V25 H2 Z|w:M4 14 V10 H28 V14 M4 18 V22 H28 V18|g:M8 10 V22 M11.5 10 V22 M16 10 V22 M20.5 10 V22 M24 10 V22",
-      "source": "79C5A0E99090EDF6E288EE4FF97942DD1ADD45559B7935179089597C7874BDDD",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/BeamRebar/1.3.0/2024/StructuralToolkit.BeamRebar.dll",
-          "sha256": "5986AEEC964FF3A8AFD3F815B837C59DCC39B19B5CF2B1ED05DD9D970075FB72"
-        },
-        {
-          "revit": "2025",
-          "path": "files/BeamRebar/1.3.0/2025/StructuralToolkit.BeamRebar.dll",
-          "sha256": "E1AA833F3E8A16B96B968F51F1D18453D5207DE4381D53D659FB24C3808582FC"
-        },
-        {
-          "revit": "2026",
-          "path": "files/BeamRebar/1.3.0/2026/StructuralToolkit.BeamRebar.dll",
-          "sha256": "3E377D1F6EDAF2984AA89FE9CFAB2565333742F15BAD6431BF5B1AEF07289E56"
-        },
-        {
-          "revit": "2027",
-          "path": "files/BeamRebar/1.3.0/2027/StructuralToolkit.BeamRebar.dll",
-          "sha256": "E6596167618CD1F722AAD803308243B5EADE27F2AD2B5D47C1864AAE36462FBA"
-        }
-      ]
-    },
-    {
-      "id": "SlabRebar",
-      "name": "Slab Rebar",
-      "panel": "Rebar",
-      "icon": "SR",
-      "color": "#A52A3A",
-      "description": "Bottom and top meshes for slabs with laps at the right places, extra bars from filled regions, and trimmers around openings.",
-      "version": "1.3.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.SlabRebarTool",
-      "art": "w:M3 9 H29 M3 16 H29 M3 23 H29|y:M9 3 V29 M16 3 V29 M23 3 V29",
-      "source": "F6230B336DC865CD6307C33044641CF4E5DD70A3D1B4C50E2A335C86802511F9",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/SlabRebar/1.3.0/2024/StructuralToolkit.SlabRebar.dll",
-          "sha256": "9FA61D41FC05C5C137273A4C9218FD3C525A46B18C9EFC86C9E849F784A04FCF"
-        },
-        {
-          "revit": "2025",
-          "path": "files/SlabRebar/1.3.0/2025/StructuralToolkit.SlabRebar.dll",
-          "sha256": "6FBCAA0229E461D3328237B164898EB05ED496A443392B65340565E68A94DC78"
-        },
-        {
-          "revit": "2026",
-          "path": "files/SlabRebar/1.3.0/2026/StructuralToolkit.SlabRebar.dll",
-          "sha256": "6DB8AD1D03AAB00EB9E17D04B2DBED29FEA8627C91CFC9CE8404C612DD17F2DC"
-        },
-        {
-          "revit": "2027",
-          "path": "files/SlabRebar/1.3.0/2027/StructuralToolkit.SlabRebar.dll",
-          "sha256": "2BF38DC7E3F80619488D0A095186783D7D2F733B3F3B7DCD74094706D7764C6A"
-        }
-      ]
-    },
-    {
-      "id": "FoundationRebar",
-      "name": "Foundation Rebar",
-      "panel": "Rebar",
-      "icon": "FR",
-      "color": "#A52A3A",
-      "description": "Meshes, thickened parts and chairs for rafts, footings and slabs on grade.",
-      "version": "1.3.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.FoundationRebarTool",
-      "art": "h:M12 2 H20 V14 H29 V28 H3 V14 H12 Z|y:M6 17 V25 H26 V17|w:M14 4 V22 H9 M18 4 V22 H23",
-      "source": "6E9F57445A11D7A5D9745F2C3B5CC5E0648F5819D01440E0C8385A1B523D1438",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/FoundationRebar/1.3.0/2024/StructuralToolkit.FoundationRebar.dll",
-          "sha256": "33D8C3306B40704EFEC033D94D8675FA935072FD50290907FD2F6D58EB249E8F"
-        },
-        {
-          "revit": "2025",
-          "path": "files/FoundationRebar/1.3.0/2025/StructuralToolkit.FoundationRebar.dll",
-          "sha256": "F952E8DFCACE71FCF4C373E707D1651971D4D667C1EEAA5FA50D55F1FC454AC3"
-        },
-        {
-          "revit": "2026",
-          "path": "files/FoundationRebar/1.3.0/2026/StructuralToolkit.FoundationRebar.dll",
-          "sha256": "64520A7A349D4330026AC98B564631723877DAB5E5D23EB70C809CF83DDF6333"
-        },
-        {
-          "revit": "2027",
-          "path": "files/FoundationRebar/1.3.0/2027/StructuralToolkit.FoundationRebar.dll",
-          "sha256": "657D56DBC2EE1BDD4603CD9F758878FF9A1E81C2ED010ABABA0C2CA92D65F624"
-        }
-      ]
-    },
-    {
-      "id": "StairRebar",
-      "name": "Stair Rebar",
-      "panel": "Rebar",
-      "icon": "SR",
-      "color": "#A52A3A",
-      "description": "Main, distribution, landing and dowel bars for concrete stairs.",
-      "version": "1.4.0",
-      "notes": "Step bars at landing edges. Bars move to avoid clashes.",
-      "className": "StructuralToolkit.Tools.StairRebarTool",
-      "art": "t:M4 26 V21 H10 V15.5 H16 V10 H22 V4.5 H28|y:M6 29 L28 9 V14|W:M11.3 27 A1.7 1.7 0 1 1 14.7 27 A1.7 1.7 0 1 1 11.3 27 Z M17.3 21.5 A1.7 1.7 0 1 1 20.7 21.5 A1.7 1.7 0 1 1 17.3 21.5 Z M23.3 16 A1.7 1.7 0 1 1 26.7 16 A1.7 1.7 0 1 1 23.3 16 Z",
-      "source": "0ADEF0A1055185F69C675BAD06582382D7AE20C94B342941A8F9A2A30614A8D4",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/StairRebar/1.4.0/2024/StructuralToolkit.StairRebar.dll",
-          "sha256": "053BD3A99381B5BD7FAC6E1D9D8EB50233734220259709DFFD6470E7B1B78FCB"
-        },
-        {
-          "revit": "2025",
-          "path": "files/StairRebar/1.4.0/2025/StructuralToolkit.StairRebar.dll",
-          "sha256": "0F6F1AFC3C59E855E5F05735A22188C0AE4E4C0B782FA0F5017E798216BE7043"
-        },
-        {
-          "revit": "2026",
-          "path": "files/StairRebar/1.4.0/2026/StructuralToolkit.StairRebar.dll",
-          "sha256": "6F3D19A39B1F233292A6F7CA84BBB889D2A2F0C2A055BDF9C0F65C5BFDDA6B1F"
-        },
-        {
-          "revit": "2027",
-          "path": "files/StairRebar/1.4.0/2027/StructuralToolkit.StairRebar.dll",
-          "sha256": "2984207C577E6A189E81D35A34203102014BBA0B3E604FD40F97E5235B62FC8F"
-        }
-      ]
-    },
-    {
-      "id": "SplitBars",
-      "name": "Split Long Bars",
-      "panel": "Rebar",
-      "icon": "SL",
-      "color": "#A52A3A",
-      "description": "Bars longer than the stock length become pieces with laps at supports, at mid-span or in equal parts.",
-      "version": "1.3.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.SplitBarsTool",
-      "art": "w:M3 13 H20|y:M12 18 H29|t:M12 5 V10 M20 5 V10 M12 7.5 H20 M12 22 V27 M20 22 V27",
-      "source": "9E00DD6BDB497A68B8CAF016140932F6223AA66A25CB27B2FE94FCF55B08F537",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/SplitBars/1.3.0/2024/StructuralToolkit.SplitBars.dll",
-          "sha256": "C3E33D264EDB84014D2CBF6EBFF94F4D34DEDE7DC057EFEF948178BFA666D000"
-        },
-        {
-          "revit": "2025",
-          "path": "files/SplitBars/1.3.0/2025/StructuralToolkit.SplitBars.dll",
-          "sha256": "123B1B941D923B717FAB19FFD3A955D7C40F3BA1D501C20B45A3AD5A57F4677D"
-        },
-        {
-          "revit": "2026",
-          "path": "files/SplitBars/1.3.0/2026/StructuralToolkit.SplitBars.dll",
-          "sha256": "C657A49CC7F35212828BE986C44F0474885405173D19DBC96EB04D3C5C2986D9"
-        },
-        {
-          "revit": "2027",
-          "path": "files/SplitBars/1.3.0/2027/StructuralToolkit.SplitBars.dll",
-          "sha256": "B4738AB769ECDF53F6FB43BFDCA1EEEE0600DE5A7BDE15C5F8CF67DA7A12F2BA"
-        }
-      ]
-    },
-    {
-      "id": "RebarAudit",
-      "name": "Rebar Audit",
-      "panel": "Rebar Check",
-      "icon": "RA",
-      "color": "#9B2D73",
-      "description": "Concrete without rebar, bars outside the concrete, cover, spacing, long and duplicate bars. Read-only.",
-      "version": "1.2.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.RebarAuditTool",
-      "art": "w:M4 13 A9 9 0 1 1 22 13 A9 9 0 1 1 4 13 Z|w:M20 20 L28 28|y:M8.5 13.5 L12 17 L18 9.5",
-      "source": "9D162CD5067DBC6E4147C1C939428A0DBADEF5D20F11A759BAAC9FC0309D71C7",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/RebarAudit/1.2.0/2024/StructuralToolkit.RebarAudit.dll",
-          "sha256": "4BD36D4D8FF5027BF78962BB7AB6B1E6EF6F52167CD493E464598DA94DC410B5"
-        },
-        {
-          "revit": "2025",
-          "path": "files/RebarAudit/1.2.0/2025/StructuralToolkit.RebarAudit.dll",
-          "sha256": "78E57B06E7F80C0A4B2DF661D54F79135F1EA6530C2D4C5B2242EEE410037065"
-        },
-        {
-          "revit": "2026",
-          "path": "files/RebarAudit/1.2.0/2026/StructuralToolkit.RebarAudit.dll",
-          "sha256": "F68C73ED85C11CDF43D099826E2ACFE0047C389035E066D9B6B8D2512DB2C409"
-        },
-        {
-          "revit": "2027",
-          "path": "files/RebarAudit/1.2.0/2027/StructuralToolkit.RebarAudit.dll",
-          "sha256": "12CCB6EEEF0910E5BDF851177AC070D8E7B0399313487FEEA8587176453B9AAC"
-        }
-      ]
-    },
-    {
-      "id": "RebarClashes",
-      "name": "Rebar Clashes",
-      "panel": "Rebar Check",
-      "icon": "RC",
-      "color": "#9B2D73",
-      "description": "Bars that go through each other, worst first. Read-only.",
-      "version": "1.2.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.RebarClashesTool",
-      "art": "w:M3 11 H29 M11 3 V29|Y:M11.00 3.50 L12.38 7.67 L16.30 5.70 L14.33 9.62 L18.50 11.00 L14.33 12.38 L16.30 16.30 L12.38 14.33 L11.00 18.50 L9.62 14.33 L5.70 16.30 L7.67 12.38 L3.50 11.00 L7.67 9.62 L5.70 5.70 L9.62 7.67 Z|t:M21 17 V29 M17 21 H29",
-      "source": "FD3A4BE01BD56E7A4251338C13835DA7A6F4EC838FD6B676574E529CD87CCFAB",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/RebarClashes/1.2.0/2024/StructuralToolkit.RebarClashes.dll",
-          "sha256": "F0CDED1988FD3F773AE4842DD570367A1B008C09F38046DD9E309EE2614D7B35"
-        },
-        {
-          "revit": "2025",
-          "path": "files/RebarClashes/1.2.0/2025/StructuralToolkit.RebarClashes.dll",
-          "sha256": "EA3C61A046B362024C9E6436554F137F308796C4E9A831B0252A6C01CFE23B4C"
-        },
-        {
-          "revit": "2026",
-          "path": "files/RebarClashes/1.2.0/2026/StructuralToolkit.RebarClashes.dll",
-          "sha256": "67CDA804630A7BC1B858D8B201692FCB84A4CA54B106F6B3549FDFE6BED8E751"
-        },
-        {
-          "revit": "2027",
-          "path": "files/RebarClashes/1.2.0/2027/StructuralToolkit.RebarClashes.dll",
-          "sha256": "93B96E1BD378682885EC80257A3E01C890CBD8A8B819BC0F01C4C65558FBB4B0"
-        }
-      ]
-    },
-    {
-      "id": "BbsSync",
-      "name": "BBS Sync",
-      "panel": "Rebar Check",
-      "icon": "BS",
-      "color": "#9B2D73",
-      "description": "Refreshes bar length, weight, shape picture and BBS package after edits.",
-      "version": "1.2.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.BbsSyncTool",
-      "art": "w:M26.5 13 A11 11 0 0 0 6 11.5 M5.5 5 V12 H12.5 M5.5 19 A11 11 0 0 0 26 20.5 M26.5 27 V20 H19.5|y:M11.5 14 H20.5 M11.5 18 H20.5",
-      "source": "2B0DA5D11C5585AECA7E876932F619652E135C88D529D0131B5C1F018BD61413",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/BbsSync/1.2.0/2024/StructuralToolkit.BbsSync.dll",
-          "sha256": "F887C919C82C5722F38BAA72B0D664B184ACF4D6A6AFC9EA59F779AD5D02CA93"
-        },
-        {
-          "revit": "2025",
-          "path": "files/BbsSync/1.2.0/2025/StructuralToolkit.BbsSync.dll",
-          "sha256": "64EE70B7B26F55745FE44233ADFA40E56B919EE368270BADD90EBCF1B4A03218"
-        },
-        {
-          "revit": "2026",
-          "path": "files/BbsSync/1.2.0/2026/StructuralToolkit.BbsSync.dll",
-          "sha256": "068E6788C271F34056EFB6BBE07C638F59961E09A0405E4B9873FE1E808CCE26"
-        },
-        {
-          "revit": "2027",
-          "path": "files/BbsSync/1.2.0/2027/StructuralToolkit.BbsSync.dll",
-          "sha256": "25317EEECF0DF33CF32B3700330F788AA0EDA3C6A0A2F811F230B949DB906F94"
-        }
-      ]
-    },
-    {
-      "id": "ElementViews",
-      "name": "Element Views",
-      "panel": "Shop Drawings",
-      "icon": "EV",
-      "color": "#1B7775",
-      "description": "Elevation and cross sections for each beam or column, square to the member even when it slopes.",
-      "version": "1.2.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.ElementViewsTool",
-      "art": "W:M13 3 H19 V29 H13 Z|y:M5 11 H27 M5 22 H27|Y:M2 11 H8 L5 5.5 Z M24 11 H30 L27 5.5 Z M2 22 H8 L5 16.5 Z M24 22 H30 L27 16.5 Z",
-      "source": "3BA924CAC7908AAA04E38B078442EC7A5101432EDF1171CE8060430A6185DFED",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/ElementViews/1.2.0/2024/StructuralToolkit.ElementViews.dll",
-          "sha256": "618D532B8B894EFF7E1F74AEB82473672C86D13A6D5DF7D86DB89A31E3F190BC"
-        },
-        {
-          "revit": "2025",
-          "path": "files/ElementViews/1.2.0/2025/StructuralToolkit.ElementViews.dll",
-          "sha256": "C44192E6FC089EB90A70EF1AE5D2DB0E8AD9E5AD289904D01CF79D65F98E7D6A"
-        },
-        {
-          "revit": "2026",
-          "path": "files/ElementViews/1.2.0/2026/StructuralToolkit.ElementViews.dll",
-          "sha256": "38694D031515BDD8BC1FF1E788E164788642BECBBE40489C8FD7991AD462C826"
-        },
-        {
-          "revit": "2027",
-          "path": "files/ElementViews/1.2.0/2027/StructuralToolkit.ElementViews.dll",
-          "sha256": "96B78A70053F8236041D45537CA5668C9EB5C0CFD64D83C0FA6BB83FA13EB59C"
-        }
-      ]
-    },
-    {
-      "id": "RebarPlans",
-      "name": "Rebar Plans",
-      "panel": "Shop Drawings",
-      "icon": "RP",
-      "color": "#1B7775",
-      "description": "A reinforcement plan for each level and layer. Filters hide the bars of the other layers.",
-      "version": "1.4.0",
-      "notes": "Leaves stair bars out of the slab plans.",
-      "className": "StructuralToolkit.Tools.RebarPlansTool",
-      "art": "w:M3 5 H29 V27 H3 Z|h:M23 6 H28 V26 H23 Z|y:M7 13 V10 H19 V13|t:M8 17 H11 V24 M15.5 17 H18.5 V24",
-      "source": "6BA94D1F19635B3F52BD91F2017CAD75F9B073C3FE66F22D72520A270B37714F",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/RebarPlans/1.4.0/2024/StructuralToolkit.RebarPlans.dll",
-          "sha256": "C3DDAD5445E555E0C8B1187D8958ABACE8E64E60452EB6B44684B1F203AF8343"
-        },
-        {
-          "revit": "2025",
-          "path": "files/RebarPlans/1.4.0/2025/StructuralToolkit.RebarPlans.dll",
-          "sha256": "F24F46EEDB96CE11478D5E1CD159677126C79BADB5B34833981F6AA3770359B6"
-        },
-        {
-          "revit": "2026",
-          "path": "files/RebarPlans/1.4.0/2026/StructuralToolkit.RebarPlans.dll",
-          "sha256": "49AE7AF2256E9879AD110F6AA19733BA083F53F2A68D7856468EB1A3C01A4A8D"
-        },
-        {
-          "revit": "2027",
-          "path": "files/RebarPlans/1.4.0/2027/StructuralToolkit.RebarPlans.dll",
-          "sha256": "A83ACAA0474D7998EE6F9732A6710298E77FD68A5BD10150C7B6ED71F3735C4B"
-        }
-      ]
-    },
-    {
-      "id": "BarTags",
-      "name": "Bar Tags",
-      "panel": "Shop Drawings",
-      "icon": "BT",
-      "color": "#1B7775",
-      "description": "Tags bars outside the concrete without overlaps, and puts leader ends back on the bars.",
-      "version": "1.4.0",
-      "notes": "Tags and distribution lines in reinforcement plans. Typed bar labels become tags.",
-      "className": "StructuralToolkit.Tools.BarTagsTool",
-      "art": "Y:M8 3 H29 V13 H8 Z M11.5 7 H25.5 V9 H11.5 Z|t:M16 13 V17 L9 25|w:M3 27 H29|W:M7 25.5 A2 2 0 1 1 11 25.5 A2 2 0 1 1 7 25.5 Z",
-      "source": "848A8C9333DE53AF7229F4CD222FD966ED3E4D29FB9C23FC1E63F21A0C2859CF",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/BarTags/1.4.0/2024/StructuralToolkit.BarTags.dll",
-          "sha256": "63BA6A1602F376DFF9950F863EB9AAEBEF68F2F2B89ECC4111D514538F78C261"
-        },
-        {
-          "revit": "2025",
-          "path": "files/BarTags/1.4.0/2025/StructuralToolkit.BarTags.dll",
-          "sha256": "DE073C3BEDFAA8EB75FB3F3194C2FC12C463A713BDE09804E3B2827F940BDAA7"
-        },
-        {
-          "revit": "2026",
-          "path": "files/BarTags/1.4.0/2026/StructuralToolkit.BarTags.dll",
-          "sha256": "0E64826A898C8BFC567503204BEA5E5B055E2CC746D6F2701777744041ED2356"
-        },
-        {
-          "revit": "2027",
-          "path": "files/BarTags/1.4.0/2027/StructuralToolkit.BarTags.dll",
-          "sha256": "119CEE37B5304BFE920A15967929D3897DB825B66997B9A5AF6DD8F802FFBBAF"
-        }
-      ]
-    },
-    {
-      "id": "BarBreakdown",
-      "name": "Bar Breakdown",
-      "panel": "Shop Drawings",
-      "icon": "BB",
-      "color": "#1B7775",
-      "description": "Draws the shape of every bar mark under the beam or beside the section.",
-      "version": "1.4.0",
-      "notes": "Labels are rebar tags that follow the bars, no longer typed text.",
-      "className": "StructuralToolkit.Tools.BarBreakdownTool",
-      "art": "W:M3 4 H29 V10 H3 Z|w:M5 19 V15 H27 V19|y:M5 23 V27 H27 V23",
-      "source": "F7EFD14615BE250384A61F9CB9969D5CA2606A69A8A4D4CE71DAF9A317896119",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/BarBreakdown/1.4.0/2024/StructuralToolkit.BarBreakdown.dll",
-          "sha256": "4545F1E493D2CFEB71DD952A8E48B792D745B19C7B93E31EFD258ED99F7762C6"
-        },
-        {
-          "revit": "2025",
-          "path": "files/BarBreakdown/1.4.0/2025/StructuralToolkit.BarBreakdown.dll",
-          "sha256": "24E9A0DE0E796630113232BD6034C12E2CE61C6876FF08F1EA30D4AD146F8A2F"
-        },
-        {
-          "revit": "2026",
-          "path": "files/BarBreakdown/1.4.0/2026/StructuralToolkit.BarBreakdown.dll",
-          "sha256": "664751B8959A577E14262B8418EB5BB842C76F32C795B78D75AA7EDC439CB4A3"
-        },
-        {
-          "revit": "2027",
-          "path": "files/BarBreakdown/1.4.0/2027/StructuralToolkit.BarBreakdown.dll",
-          "sha256": "196864E0EA761917AA383647A52A6D5E28D9FA0020B44622C493EC033404511E"
-        }
-      ]
-    },
-    {
-      "id": "RebarDims",
-      "name": "Rebar Dimensions",
-      "panel": "Shop Drawings",
-      "icon": "RD",
-      "color": "#1B7775",
-      "description": "Dimensions of stirrup zones, clear spans and laps in elevations.",
-      "version": "1.2.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.RebarDimsTool",
-      "art": "w:M4 4 V18 M8 4 V18 M12 4 V18 M20 4 V18 M24 4 V18 M28 4 V18|t:M4 11 H28|y:M2 25 H30 M2 27.5 L6 22.5 M10 27.5 L14 22.5 M18 27.5 L22 22.5 M26 27.5 L30 22.5",
-      "source": "8F473F1CD548ED6202528D59072932696555BFC09854B815E8679125AE218FCA",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/RebarDims/1.2.0/2024/StructuralToolkit.RebarDims.dll",
-          "sha256": "D7DF850AC1029306A285B920B732DC7154EDB8580B1D4DADB5AD387413805B77"
-        },
-        {
-          "revit": "2025",
-          "path": "files/RebarDims/1.2.0/2025/StructuralToolkit.RebarDims.dll",
-          "sha256": "7DB4E7B857142F47340B97834410B843BFCE7893075885EF12335704DC3B8A6D"
-        },
-        {
-          "revit": "2026",
-          "path": "files/RebarDims/1.2.0/2026/StructuralToolkit.RebarDims.dll",
-          "sha256": "2E3FA5E3649973191973C1BDAFCD8C6DD6649858916FC441E2C19FF0503B098E"
-        },
-        {
-          "revit": "2027",
-          "path": "files/RebarDims/1.2.0/2027/StructuralToolkit.RebarDims.dll",
-          "sha256": "8EEECAD43F7BC78261477CA030E7A763C4CA9392017B5CCDC8DCC144BC736727"
-        }
-      ]
-    },
-    {
-      "id": "CleanRebarViews",
-      "name": "Clean Rebar Views",
-      "panel": "Shop Drawings",
-      "icon": "CV",
-      "color": "#1B7775",
-      "description": "Hides section marks, tags and crop borders that belong to other drawings. Deletes nothing.",
-      "version": "1.4.0",
-      "notes": "Keeps the only tag of a bar, the other storeys of a column, and bars whose shape is drawn in the view.",
-      "className": "StructuralToolkit.Tools.CleanRebarViewsTool",
-      "art": "w:M3 16 C8 8 24 8 29 16 C24 24 8 24 3 16 Z|W:M12.4 16 A3.6 3.6 0 1 1 19.6 16 A3.6 3.6 0 1 1 12.4 16 Z|y:M6 27 L26 5",
-      "source": "82654FBF65CE8EE844E8F442948634A79C0A7A65D26E779E159777A28B73F6C7",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/CleanRebarViews/1.4.0/2024/StructuralToolkit.CleanRebarViews.dll",
-          "sha256": "0D2BABCE3B5C330B9AC407D9C7C5986DAE5513F721323CE6BE9D95E716440682"
-        },
-        {
-          "revit": "2025",
-          "path": "files/CleanRebarViews/1.4.0/2025/StructuralToolkit.CleanRebarViews.dll",
-          "sha256": "B7912B0B92F7DC2272708DAA59D0D89EF00DD94E15824A6F0645162A667C6B9D"
-        },
-        {
-          "revit": "2026",
-          "path": "files/CleanRebarViews/1.4.0/2026/StructuralToolkit.CleanRebarViews.dll",
-          "sha256": "4E88FD9A31CCC443F2A6FAA2A29FBBE28F2B40AFF974ED94BD8BB7D3F5BEF5A4"
-        },
-        {
-          "revit": "2027",
-          "path": "files/CleanRebarViews/1.4.0/2027/StructuralToolkit.CleanRebarViews.dll",
-          "sha256": "EE4FDF09658ED4C9CA7D914C9A49AC0C554EF4F74073E5746E2646F52151FFC0"
-        }
-      ]
-    },
-    {
-      "id": "BarSchedules",
-      "name": "Bar Bending Schedules",
-      "panel": "Shop Drawings",
-      "icon": "BD",
-      "color": "#1B7775",
-      "description": "One bar bending schedule per package, with weights and totals, placed on its sheet.",
-      "version": "1.2.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.BarSchedulesTool",
-      "art": "W:M4 4 H28 V9 H4 Z|w:M4 4 H28 V28 H4 Z|t:M4 18.5 H28 M12 9 V28|y:M16 12 V15.5 H24 V12 M16 25 V22 H24",
-      "source": "CC06C205AD0DB17514B237C4E9679D8491C2317D79A2F8EF57BFD86EBDD7F646",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/BarSchedules/1.2.0/2024/StructuralToolkit.BarSchedules.dll",
-          "sha256": "D88BD09B3DB45F9A2B99AA8612C019046DB344FFA1791B0810765CB63A5BD966"
-        },
-        {
-          "revit": "2025",
-          "path": "files/BarSchedules/1.2.0/2025/StructuralToolkit.BarSchedules.dll",
-          "sha256": "F03C1663E00030849C6DE6B9EBBE53691893067AC14230F8996CA12B99192954"
-        },
-        {
-          "revit": "2026",
-          "path": "files/BarSchedules/1.2.0/2026/StructuralToolkit.BarSchedules.dll",
-          "sha256": "62E31C0A58F71E94B497F3786A24D7D07DE4DBD15AC1AFC144039D157118E787"
-        },
-        {
-          "revit": "2027",
-          "path": "files/BarSchedules/1.2.0/2027/StructuralToolkit.BarSchedules.dll",
-          "sha256": "70763D06482472022B5072FDD45096B07CC5BF74CDA6C994BE74DD1E083D28C6"
-        }
-      ]
-    },
-    {
-      "id": "PackSheets",
-      "name": "Pack Sheets",
-      "panel": "Shop Drawings",
-      "icon": "PS",
-      "color": "#1B7775",
-      "description": "Puts views on as few sheets as possible, with room for the bar bending schedule.",
-      "version": "1.2.0",
-      "notes": "First release",
-      "className": "StructuralToolkit.Tools.PackSheetsTool",
-      "art": "w:M3 4 H29 V28 H3 Z|W:M6 7 H15 V18 H6 Z M17 16 H26 V25 H17 Z|Y:M17 7 H26 V14 H17 Z|h:M6 20 H15 V25 H6 Z",
-      "source": "79AE8A91A614665FDCC5B7156798192EFCC7C7B0891B7DC303DF09136DD801DC",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/PackSheets/1.2.0/2024/StructuralToolkit.PackSheets.dll",
-          "sha256": "1651A9ACAF5DF392D54E9D98C0F8717FC1FB65ED7A5B6DBE6EDDA008B0A0F5ED"
-        },
-        {
-          "revit": "2025",
-          "path": "files/PackSheets/1.2.0/2025/StructuralToolkit.PackSheets.dll",
-          "sha256": "4CC33E17EB066F86B50F3F517031D2F95F01B342A9905997E95F1861FE561391"
-        },
-        {
-          "revit": "2026",
-          "path": "files/PackSheets/1.2.0/2026/StructuralToolkit.PackSheets.dll",
-          "sha256": "49E836C67C4937D12992C7E020B7EB9E12D90C5037F9C88353AF2AC143C7C424"
-        },
-        {
-          "revit": "2027",
-          "path": "files/PackSheets/1.2.0/2027/StructuralToolkit.PackSheets.dll",
-          "sha256": "64C9E8F820A0DAB3C2EBE5435C8473E561595BCC1E61E7E567E56274AE8BF0A0"
-        }
-      ]
-    },
-    {
-      "id": "SheetAudit",
-      "name": "Sheet Audit",
-      "panel": "Shop Drawings",
-      "icon": "SA",
-      "color": "#1B7775",
-      "description": "Overlaps, drawings outside the frame, bars in no schedule and wrong weights. Read-only.",
-      "version": "1.4.0",
-      "notes": "Reports typed bar labels on sheets.",
-      "className": "StructuralToolkit.Tools.SheetAuditTool",
-      "art": "w:M14 27 H4 V4 H28 V14|h:M7 7 H15 V14 H7 Z M17 7 H25 V14 H17 Z|y:M16 22 L20.5 27 L29 17",
-      "source": "66A85B05A8D0043774105E17FBD1E5B9EF26B5D732F03AFDB193D4B6EC540122",
-      "files": [
-        {
-          "revit": "2024",
-          "path": "files/SheetAudit/1.4.0/2024/StructuralToolkit.SheetAudit.dll",
-          "sha256": "7B3B0D568C85B493209EDA8270C5CA30D5190BC73EAEDEF5BB2FDEE5447B9C13"
-        },
-        {
-          "revit": "2025",
-          "path": "files/SheetAudit/1.4.0/2025/StructuralToolkit.SheetAudit.dll",
-          "sha256": "F496088E3A44467CEA33EE50A3869DAB4B188CFE881EF8EA6E3A1929E8D2E7DC"
-        },
-        {
-          "revit": "2026",
-          "path": "files/SheetAudit/1.4.0/2026/StructuralToolkit.SheetAudit.dll",
-          "sha256": "CD56F8ABF706F523E248FF82BD9B628CFCA10C262102F73739F015588542ED02"
-        },
-        {
-          "revit": "2027",
-          "path": "files/SheetAudit/1.4.0/2027/StructuralToolkit.SheetAudit.dll",
-          "sha256": "99619CF7A993B27804B46B80444E21F95A18F0430A604E62ABF371D0458ACCB3"
-        }
-      ]
-    }
-  ]
+    "hub":  {
+                "id":  "Hub",
+                "name":  "Toolkit Hub",
+                "version":  "1.2.0",
+                "notes":  "A picture of its own for every tool",
+                "source":  "2BAF0D1B9C2F3848A972FC67BB5E956BF46EFA170C67629C48E332B8A241DCC3",
+                "files":  [
+                              {
+                                  "revit":  "2024",
+                                  "path":  "files/Hub/1.2.0/2024/StructuralToolkit.Hub.dll",
+                                  "sha256":  "45686851FD847916A6C8F35D9662C4129820BDB14B582B055019C4DA19654243"
+                              },
+                              {
+                                  "revit":  "2025",
+                                  "path":  "files/Hub/1.2.0/2025/StructuralToolkit.Hub.dll",
+                                  "sha256":  "83E9FDD9EC92BBDDF0E2A7D5CA3911B9C7A2E07B0C32B5FBF1C94AD0F63588FB"
+                              },
+                              {
+                                  "revit":  "2026",
+                                  "path":  "files/Hub/1.2.0/2026/StructuralToolkit.Hub.dll",
+                                  "sha256":  "19574B555605861FD92D83668A312A225B7CA2E0F7DC0E2C5E0603DA839B901C"
+                              },
+                              {
+                                  "revit":  "2027",
+                                  "path":  "files/Hub/1.2.0/2027/StructuralToolkit.Hub.dll",
+                                  "sha256":  "14C57A03ED837EB3CD1007D3503849D095FFB47AF71881D928CB50881EDA8B1D"
+                              }
+                          ]
+            },
+    "tools":  [
+                  {
+                      "id":  "Coordinates",
+                      "name":  "Coordinates Check",
+                      "panel":  "Setup",
+                      "icon":  "Co",
+                      "color":  "#465A6E",
+                      "description":  "Compares base point, survey point and true north with every loaded link. Read-only.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.CoordinatesTool",
+                      "art":  "w:M8.5 20 A7.5 7.5 0 1 1 23.5 20 A7.5 7.5 0 1 1 8.5 20 Z|W:M16 20 V12.5 A7.5 7.5 0 0 1 23.5 20 Z M16 20 V27.5 A7.5 7.5 0 0 1 8.5 20 Z|Y:M16 2 L20 10 L16 8.2 L12 10 Z",
+                      "source":  "5F870F9E36A8F1D6D637674959BBA05C0237AC76E162DFEC2B41C58D0EC94DCF",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Coordinates/1.0.0/2024/StructuralToolkit.Coordinates.dll",
+                                        "sha256":  "98AD1D6DA3C749AE5A6C8DEB4343BB2979372045D9A84EEF49B85CA0D458F133"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Coordinates/1.0.0/2025/StructuralToolkit.Coordinates.dll",
+                                        "sha256":  "DF073ACAA5DD64E1C8494DDCEBF3D089EA8541B3ABC58B886967CF93F6AE3CA7"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Coordinates/1.0.0/2026/StructuralToolkit.Coordinates.dll",
+                                        "sha256":  "B913B32EEAF9B87748009EB9BAFE5632F184941D64A11A69354E9064037346BE"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Coordinates/1.0.0/2027/StructuralToolkit.Coordinates.dll",
+                                        "sha256":  "EBF010D347BE4B3854BE245DA673DA4EE48B3F3E6FF7719EF87B7DDCB6218EFD"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Datum",
+                      "name":  "Levels and Grids",
+                      "panel":  "Setup",
+                      "icon":  "LG",
+                      "color":  "#465A6E",
+                      "description":  "Moves levels and grids onto the architectural ones after a preview.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.DatumTool",
+                      "art":  "w:M10 11 V28 M22 11 V28|W:M6.2 7.5 A3.8 3.8 0 1 1 13.8 7.5 A3.8 3.8 0 1 1 6.2 7.5 Z M18.2 7.5 A3.8 3.8 0 1 1 25.8 7.5 A3.8 3.8 0 1 1 18.2 7.5 Z|y:M3 21 H29|Y:M26 20 L23 15.5 H29 Z",
+                      "source":  "ED8FB4A64499B7A6CE876D5E3D806E37F36F83EC4E82CA1E41116D84E1A2AB0D",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Datum/1.0.0/2024/StructuralToolkit.Datum.dll",
+                                        "sha256":  "C43953AD72527C9D500F3C7B0F8D1A347A7B0B5391F5BC9667E00C26B7582246"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Datum/1.0.0/2025/StructuralToolkit.Datum.dll",
+                                        "sha256":  "364AFA316B1CD70F2AAF704F8F3522CC02B851FCB02DD62114D1D5519C4939E8"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Datum/1.0.0/2026/StructuralToolkit.Datum.dll",
+                                        "sha256":  "66B5D12690261C4C05775A7214EB6E3B6667D390C2AC0D5F8A89DC01C3AAA7A0"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Datum/1.0.0/2027/StructuralToolkit.Datum.dll",
+                                        "sha256":  "B6FC858A5F4EECA86063939516E2ED02487B1CB486941270BF90EEC3AFA0C662"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Diff",
+                      "name":  "Differences Report",
+                      "panel":  "Architecture",
+                      "icon":  "Di",
+                      "color":  "#006E96",
+                      "description":  "Every difference between the structure and the architectural link. Read-only.",
+                      "version":  "1.0.1",
+                      "notes":  "Separate slab parts are no longer listed as openings. Each opening is listed once.",
+                      "className":  "StructuralToolkit.Tools.DiffTool",
+                      "art":  "w:M5 5 H20 V20 H5 Z|h:M12 12 H20 V20 H12 Z|y:M12 12 H27 V27 H12 Z",
+                      "source":  "A3835EBC4C049F16DC50D89E1FE33A060F5E6CE8120C2968C508066A918959BE",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Diff/1.0.1/2024/StructuralToolkit.Diff.dll",
+                                        "sha256":  "E0C0C276FB32F09129E6B8A070065B8C0C2E19EFEFC3C1A8FA29B1B7A2291D13"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Diff/1.0.1/2025/StructuralToolkit.Diff.dll",
+                                        "sha256":  "8680FF358196F9248216A6A47D678F9050A6FFAEB91B50E7A8BCC1B2D2984ADB"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Diff/1.0.1/2026/StructuralToolkit.Diff.dll",
+                                        "sha256":  "BB1EAE430844416E9A675C2C94843D51452E58985FF9DB886CFAD5AEDD7ED416"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Diff/1.0.1/2027/StructuralToolkit.Diff.dll",
+                                        "sha256":  "B815B165A3FDBFCA5C28E6CBE6ED64FBB02E1E7506BF895280DED9126E5C702B"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "ColumnAlign",
+                      "name":  "Align Columns",
+                      "panel":  "Architecture",
+                      "icon":  "CA",
+                      "color":  "#006E96",
+                      "description":  "Moves column stacks, their beam ends and footings onto the architectural columns.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.ColumnAlignTool",
+                      "art":  "W:M4 7 H12 V25 H4 Z|t:M20 11 V7 H24 M25 7 H28 V11 M28 14 V18 M28 21 V25 H24 M23 25 H20 V21|y:M13.5 16 H24 M20 12 L24 16 L20 20",
+                      "source":  "50A382D00391C2A9DA647DAA9A09380487969D70EF62B34EB24269739F61140E",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/ColumnAlign/1.0.0/2024/StructuralToolkit.ColumnAlign.dll",
+                                        "sha256":  "CD5CBAC4C69D0AE22BB4C9F9539CAC82F143C4BEB155E8597BBED48F2CF11746"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/ColumnAlign/1.0.0/2025/StructuralToolkit.ColumnAlign.dll",
+                                        "sha256":  "DC14283A05C4C029F967522896A53C26E1000DC660F61357D8259A670F1C699A"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/ColumnAlign/1.0.0/2026/StructuralToolkit.ColumnAlign.dll",
+                                        "sha256":  "827FF8A3A13B85AB3247718DE0570EA614957A38BC3B98943C04310CB4C1F298"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/ColumnAlign/1.0.0/2027/StructuralToolkit.ColumnAlign.dll",
+                                        "sha256":  "C11A2D8024CB27770F0385BC4E2DB73ACA06EED7789249D35010720B768F2535"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Parking",
+                      "name":  "Parking and Headroom",
+                      "panel":  "Architecture",
+                      "icon":  "Pk",
+                      "color":  "#006E96",
+                      "description":  "Columns in or in front of stalls, and clear height over the stalls. Read-only.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.ParkingTool",
+                      "art":  "w:M8 27 V6 H14 A5.5 5.5 0 0 1 14 17 H8|y:M25 5 V27 M21.5 8.5 L25 5 L28.5 8.5 M21.5 23.5 L25 27 L28.5 23.5",
+                      "source":  "F33A6307B8A085CCC1332172F52B3522CE50AE242EABF6EB3598BAE3F795292B",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Parking/1.0.0/2024/StructuralToolkit.Parking.dll",
+                                        "sha256":  "C995FC5C1D9D4D5946F1725C5AE8662D3B1A3B00AA3E3A5102BCCC57758B6257"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Parking/1.0.0/2025/StructuralToolkit.Parking.dll",
+                                        "sha256":  "B309D97DCE9A404EC5051A1B514DB4BB48B79160E3F589E1745125F2D4208D77"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Parking/1.0.0/2026/StructuralToolkit.Parking.dll",
+                                        "sha256":  "4B078588BCE8223BD4520A1E55BF468917C0A92CD8035497844E9E56A2ADCC6B"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Parking/1.0.0/2027/StructuralToolkit.Parking.dll",
+                                        "sha256":  "80B61A691B105D33B3C3ACC65FB83953C7E2C13A36B023A26FAFF34B951EEE7E"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "ColumnsOutside",
+                      "name":  "Columns Outside",
+                      "panel":  "Architecture",
+                      "icon":  "CO",
+                      "color":  "#006E96",
+                      "description":  "Share of each column section that is under its slab. Read-only.",
+                      "version":  "1.0.1",
+                      "notes":  "Uses the drawn slab boundary, so beams that cut the slab no longer put a column outside. Shafts are counted.",
+                      "className":  "StructuralToolkit.Tools.ColumnsOutsideTool",
+                      "art":  "h:M3 4 H17 V28 H3 Z|t:M17 3 V29|W:M10 11 H17 V21 H10 Z|Y:M17 11 H27 V21 H17 Z",
+                      "source":  "05766227A955870372E08F9F151C314519D05A3A4458FA67A9601133AEE5F9A1",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/ColumnsOutside/1.0.1/2024/StructuralToolkit.ColumnsOutside.dll",
+                                        "sha256":  "D0DCA2F19C796470F4D57D023CA3A2E2919AEB8EF48B30A4144BCA1949361936"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/ColumnsOutside/1.0.1/2025/StructuralToolkit.ColumnsOutside.dll",
+                                        "sha256":  "BB7120298846BDC69B05BD3ED62BC340197D84240DB71734B473D61E77F7F9FB"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/ColumnsOutside/1.0.1/2026/StructuralToolkit.ColumnsOutside.dll",
+                                        "sha256":  "77B661E979D883D3DBE2BAB4A3DD2A354B0D8C15F13035436280CC67B3921051"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/ColumnsOutside/1.0.1/2027/StructuralToolkit.ColumnsOutside.dll",
+                                        "sha256":  "074873B433F528A68C3F076709E962682DB60945AE4E679894735980DAF9A2B7"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "SlabCompare",
+                      "name":  "Slabs and Openings",
+                      "panel":  "Architecture",
+                      "icon":  "SO",
+                      "color":  "#006E96",
+                      "description":  "Compares slab areas and openings, cuts missing openings, replaces boundaries.",
+                      "version":  "1.0.1",
+                      "notes":  "Separate slab parts are no longer listed as openings. Each opening is listed once, and one closed by another floor or not cut through is only reported. Replacing a boundary works on joined slabs.",
+                      "className":  "StructuralToolkit.Tools.SlabCompareTool",
+                      "art":  "W:M3 6 H29 V26 H3 Z M14 10 H25 V22 H14 Z|y:M15 11 L24 21 M24 11 L15 21",
+                      "source":  "AA75428250FD07BBA5D7A5034CBD26BDE81DD813FBCD9E2E28646CC2A656D18A",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/SlabCompare/1.0.1/2024/StructuralToolkit.SlabCompare.dll",
+                                        "sha256":  "707FDFAD170322D3425E3F166A2A389E4FE60E56EE5B0AD53E47DD5DDC27E25E"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/SlabCompare/1.0.1/2025/StructuralToolkit.SlabCompare.dll",
+                                        "sha256":  "68485AF9D4D3CD98FAAD4B2F732FB8D5092B5B51A26A888B1EDE07922393B1AC"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/SlabCompare/1.0.1/2026/StructuralToolkit.SlabCompare.dll",
+                                        "sha256":  "165078C378758E4661B49E156EA03D375C742F1BDFBE162FF7085A762937FA80"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/SlabCompare/1.0.1/2027/StructuralToolkit.SlabCompare.dll",
+                                        "sha256":  "1DD8E4912BF6116F5DF0433DD7866DCD61BFD3DB265CF874B6A31AE692D426AF"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Join",
+                      "name":  "Smart Join",
+                      "panel":  "Modelling",
+                      "icon":  "Jo",
+                      "color":  "#965014",
+                      "description":  "Joins overlaps in priority order: columns, walls, foundations, PCC, beams, slabs, drops, SOG.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.JoinTool",
+                      "art":  "W:M6 4 H14 V12 H28 V20 H14 V28 H6 Z|Y:M6 12 H14 V20 H6 Z",
+                      "source":  "9625F04138EFAC5D25FED4C18738806677EF2B90E8DDEDF2A1F1E3F101103E73",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Join/1.0.0/2024/StructuralToolkit.Join.dll",
+                                        "sha256":  "8974CDEC63EFE97F595800C33996DBE2BD994A6C22EDE9A9A70856911BAE9679"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Join/1.0.0/2025/StructuralToolkit.Join.dll",
+                                        "sha256":  "DD4BD89FEFF511BBA4BE74165E3ABC4225681E09B8926EB47356D6F07F756954"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Join/1.0.0/2026/StructuralToolkit.Join.dll",
+                                        "sha256":  "DBBC679871BD528F11CF17F041EE57E5276004381BF3AEDDB680A8388DC2E787"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Join/1.0.0/2027/StructuralToolkit.Join.dll",
+                                        "sha256":  "BCEC375E95EAEE46F01249CD2D150DD39F656CC5002896098764FB0494DD97AD"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "MergeColumns",
+                      "name":  "Merge Columns",
+                      "panel":  "Modelling",
+                      "icon":  "MC",
+                      "color":  "#965014",
+                      "description":  "Merges column pieces of the same section into one column.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.MergeColumnsTool",
+                      "art":  "W:M7 3 H16 V14.5 H7 Z M7 17.5 H16 V29 H7 Z|y:M23 4 V13 M19.5 9.5 L23 13 L26.5 9.5 M23 28 V19 M19.5 22.5 L23 19 L26.5 22.5",
+                      "source":  "51D804986105691DB06A3E3C12610059443F8574F205D21C24F79211F76801F9",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/MergeColumns/1.0.0/2024/StructuralToolkit.MergeColumns.dll",
+                                        "sha256":  "B911F46DDCBA29CC14C0033E5196C0D0A6483CB25978F458D870C91BE5404E95"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/MergeColumns/1.0.0/2025/StructuralToolkit.MergeColumns.dll",
+                                        "sha256":  "896DA43DE8BC2EA419B7952C96336A64AC42112E68A5265ECFF9E235591C5322"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/MergeColumns/1.0.0/2026/StructuralToolkit.MergeColumns.dll",
+                                        "sha256":  "F66B270FF8B2717A4601A4A455007BA0F595B76341E88D53DCD67C732A021C2C"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/MergeColumns/1.0.0/2027/StructuralToolkit.MergeColumns.dll",
+                                        "sha256":  "2EE6E7465CABD5676E7488B36309D1CA762C025ECB4C563592CF89A028BE0AAB"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Continuity",
+                      "name":  "Column Continuity",
+                      "panel":  "Modelling",
+                      "icon":  "CC",
+                      "color":  "#965014",
+                      "description":  "Finds columns on smaller columns and planted columns.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.ContinuityTool",
+                      "art":  "W:M8 3 H24 V14 H8 Z M13 18 H19 V29 H13 Z|y:M4 16 H28",
+                      "source":  "B0248FDCB8701C9B9BE92EAF7B164E05B6700A272A48FE6475E656E484C128A7",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Continuity/1.0.0/2024/StructuralToolkit.Continuity.dll",
+                                        "sha256":  "D3A14CBA5C4D86CDF3A8547BA694093EBF3E60B3B9629D70865E732DD304CDA3"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Continuity/1.0.0/2025/StructuralToolkit.Continuity.dll",
+                                        "sha256":  "15CECFF919E0E7059A7E8D8B8FB3019CE5B925CEA608AF254A42AFF74BF136FB"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Continuity/1.0.0/2026/StructuralToolkit.Continuity.dll",
+                                        "sha256":  "DF7445BE882C97819246AC19008029AAA59643810A0CECBDE76FCC387B3B7906"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Continuity/1.0.0/2027/StructuralToolkit.Continuity.dll",
+                                        "sha256":  "39B8D97C41673C881524A1E67289B073A8F172884764996E600035B1EF92110B"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Blinding",
+                      "name":  "Blinding (PCC)",
+                      "panel":  "Modelling",
+                      "icon":  "Bl",
+                      "color":  "#965014",
+                      "description":  "Creates or corrects plain concrete under footings.",
+                      "version":  "1.0.1",
+                      "notes":  "Reads every separate footing of one element. L-shaped and round footings are matched. Slab edges and joins are kept when a boundary changes.",
+                      "className":  "StructuralToolkit.Tools.BlindingTool",
+                      "art":  "W:M13 3 H19 V13 H26 V20 H6 V13 H13 Z|Y:M3 22 H29 V27 H3 Z",
+                      "source":  "12533808920373B599DC175572698F594B54049BA6D6E4AE307E41886EE07DD1",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Blinding/1.0.1/2024/StructuralToolkit.Blinding.dll",
+                                        "sha256":  "236A5842827BCFA976910E19900D192E414FF00BA24EF801BDCF9B1241B60B02"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Blinding/1.0.1/2025/StructuralToolkit.Blinding.dll",
+                                        "sha256":  "E98DA44693F38F26F9067F517A39FA862B99121763CF3F73694C1F87DDDF3E2B"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Blinding/1.0.1/2026/StructuralToolkit.Blinding.dll",
+                                        "sha256":  "758E5C56DA8A9FD903B7C65F5370363593BDD2E0E31A9B445CB64CF9E32FEEB9"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Blinding/1.0.1/2027/StructuralToolkit.Blinding.dll",
+                                        "sha256":  "078932114F71ACE64A5B3CA10C009B285BA5E19C553B32BC89958E9A6E315B4F"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Foundation",
+                      "name":  "Foundation Check",
+                      "panel":  "Modelling",
+                      "icon":  "Fo",
+                      "color":  "#965014",
+                      "description":  "Columns without footings, footings without blinding, eccentric pairs.",
+                      "version":  "1.0.1",
+                      "notes":  "Reads every separate footing of one element. Columns on a shifted lower column are Check, not Fail.",
+                      "className":  "StructuralToolkit.Tools.FoundationTool",
+                      "art":  "w:M4 4 H22 V22 H4 Z|W:M10 10 H16 V16 H10 Z|y:M16 24 L20 28 L29 18",
+                      "source":  "9F16C012A7123243685857B1AAC20DA2097D41AE2EF2DF0948232ADD71014085",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Foundation/1.0.1/2024/StructuralToolkit.Foundation.dll",
+                                        "sha256":  "093E2EE0DF0DBC0A0F907082BD80D1CE8898AB26CD14D84BA34E040F624AF7B5"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Foundation/1.0.1/2025/StructuralToolkit.Foundation.dll",
+                                        "sha256":  "EC21446F2601076940890D44E6374E8E9D7A03B8861B41EFB4F2928D1393C155"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Foundation/1.0.1/2026/StructuralToolkit.Foundation.dll",
+                                        "sha256":  "0ADD32FA41FA8809C7CCFE633F3F2F06AAD1145A2E16AC9F06A9646E80AD183C"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Foundation/1.0.1/2027/StructuralToolkit.Foundation.dll",
+                                        "sha256":  "EA6C1EB5126765EEBB40A1EF5B5E496903E1F5B1ADEA5FC0145536BC1EC4336C"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "WetDrop",
+                      "name":  "Wet Area Drops",
+                      "panel":  "Modelling",
+                      "icon":  "WD",
+                      "color":  "#965014",
+                      "description":  "Full-thickness dropped slabs for wet rooms, lapped under the main slab.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.WetDropTool",
+                      "art":  "W:M2 14 H11 V21 H21 V14 H30 V19 H26 V26 H6 V19 H2 Z|Y:M16 3 C16 3 20 8.5 20 11.5 A4 4 0 0 1 12 11.5 C12 8.5 16 3 16 3 Z",
+                      "source":  "9F2B853FE10F7B24D61045E939E48B2A741035DB34F58EA7FE407C4EEA414847",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/WetDrop/1.0.0/2024/StructuralToolkit.WetDrop.dll",
+                                        "sha256":  "303B641C7D9F668BF3A64C1DADFC2AB8BE3C49B4CE907667763F054F75D4116A"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/WetDrop/1.0.0/2025/StructuralToolkit.WetDrop.dll",
+                                        "sha256":  "9094D2B7A8E3E1E64EE8104DA174826C99DF5E3487E20EDAED300C10B9787850"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/WetDrop/1.0.0/2026/StructuralToolkit.WetDrop.dll",
+                                        "sha256":  "D4DC92E5ECF30BDFCDE7995A184B07291E9172ED0AEEDF83A0239DB815356C27"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/WetDrop/1.0.0/2027/StructuralToolkit.WetDrop.dll",
+                                        "sha256":  "3C101E548840D0622DE4D0A85FC5C065C580E46A9DC7ECA8E7FE4548BCB8D213"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Stairs",
+                      "name":  "Stairs from Arch",
+                      "panel":  "Modelling",
+                      "icon":  "St",
+                      "color":  "#965014",
+                      "description":  "Builds structural stairs on the architectural paths. Straight runs only.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.StairsTool",
+                      "art":  "W:M4 28 V23 H10 V17 H16 V11 H22 V5 H28 V13 L13 28 Z|y:M4 15 L13 6 M7 6 H13 V12",
+                      "source":  "F1060A7F280FCBAE562CDCD1DE55FB2696492418807EAFE0D1AD1381BD9250D4",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Stairs/1.0.0/2024/StructuralToolkit.Stairs.dll",
+                                        "sha256":  "5BED91D90589E303CA966BEDE8D931866BA72A5EBEE7999B9428D94304E8BAF2"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Stairs/1.0.0/2025/StructuralToolkit.Stairs.dll",
+                                        "sha256":  "166B4745E07F967A69B42390E8AD037225AA550838AF4C942666DBA46EC664E8"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Stairs/1.0.0/2026/StructuralToolkit.Stairs.dll",
+                                        "sha256":  "37ED6F9BA860E13FFC5A47C47E141008A6B29D7AE3AF090A919D69E774D9851B"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Stairs/1.0.0/2027/StructuralToolkit.Stairs.dll",
+                                        "sha256":  "A7055D13815F239D0292F06A80A743E08655459800C08A5F98D93359A3379D5D"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "LandingPosts",
+                      "name":  "Landing Posts",
+                      "panel":  "Modelling",
+                      "icon":  "LP",
+                      "color":  "#965014",
+                      "description":  "Up to two posts under each landing where nothing else carries it.",
+                      "version":  "1.0.1",
+                      "notes":  "Finds every separate footing of one element as a support.",
+                      "className":  "StructuralToolkit.Tools.LandingPostsTool",
+                      "art":  "W:M3 8 H19 V12 H3 Z|w:M19 10 H22 V15 H25 V20 H28 V25|Y:M4.5 12 H8 V28 H4.5 Z M14 12 H17.5 V28 H14 Z",
+                      "source":  "E1501E666088028295DDE6410F2C58F11D3E6DA239F4716CEB7EA9F818A5FA0C",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/LandingPosts/1.0.1/2024/StructuralToolkit.LandingPosts.dll",
+                                        "sha256":  "5036F6AB8D095CDFE0BBB45C31E7C283B900BB4EAFB69F74DB68AF5892243078"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/LandingPosts/1.0.1/2025/StructuralToolkit.LandingPosts.dll",
+                                        "sha256":  "ECD08914DBE9ED6122E513A6A510F8325C47A57923A46AE8677883C7B865DD05"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/LandingPosts/1.0.1/2026/StructuralToolkit.LandingPosts.dll",
+                                        "sha256":  "37CFC4DDA9ECB53E8B4E0A1DABFCC69C71304142459FC5481CD69E4133CB78F7"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/LandingPosts/1.0.1/2027/StructuralToolkit.LandingPosts.dll",
+                                        "sha256":  "C1D64891D654E266F780FB43C4C527C2401653E6EFA58A28387AC187C82FA48D"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Ramp",
+                      "name":  "Ramps",
+                      "panel":  "Modelling",
+                      "icon":  "Ra",
+                      "color":  "#965014",
+                      "description":  "Ramp slabs on the architectural outline and surface.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.RampTool",
+                      "art":  "W:M3 23 L29 13 V19 L3 29 Z|y:M5 15 L19 9 M13.5 6.5 L19 9 L17 14.5",
+                      "source":  "6D9E4AF73A8EAC0749A0AF9BEC70E821B870131F241AC60DBB20C6E05679A383",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Ramp/1.0.0/2024/StructuralToolkit.Ramp.dll",
+                                        "sha256":  "71732715B2CFAECAA9E60998A02BC959A77F138BB627BB676137B7E040F8899A"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Ramp/1.0.0/2025/StructuralToolkit.Ramp.dll",
+                                        "sha256":  "63E68901443BF12D6AE109F9C2989BA8133E668A10EB0979030C3D1E8FF1929F"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Ramp/1.0.0/2026/StructuralToolkit.Ramp.dll",
+                                        "sha256":  "EC0459F372951907601CD318D4629FCFE316B3D23CB17C0193EC8B7A5FAC28CF"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Ramp/1.0.0/2027/StructuralToolkit.Ramp.dll",
+                                        "sha256":  "F45D4D5EF58AED91BE0A3472EC67B299B0FDDEDECB7B8D0727AFB4403AA49A57"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Plans",
+                      "name":  "Framing Plans",
+                      "panel":  "Drawings",
+                      "icon":  "FP",
+                      "color":  "#3C783C",
+                      "description":  "One framing plan and sheet per level.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.PlansTool",
+                      "art":  "w:M3 5 H29 V27 H3 Z|h:M23 6 H28 V26 H23 Z|t:M8 10 H18 V22 H8 Z|Y:M6 8 H10 V12 H6 Z M16 8 H20 V12 H16 Z M6 20 H10 V24 H6 Z M16 20 H20 V24 H16 Z",
+                      "source":  "34205D031051DEFEB3426C6AF077686C0EBDC4DCA763C877FE91D7777AD3CA36",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Plans/1.0.0/2024/StructuralToolkit.Plans.dll",
+                                        "sha256":  "83EFAF97C1ADC4FE70A9603108FD097CF0E45A7CA1D4BC30950F60E7C439A557"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Plans/1.0.0/2025/StructuralToolkit.Plans.dll",
+                                        "sha256":  "8138627F1FE21F636E32AD79C4ACF892A6C218ED49ABEA9E8EA6EC7E0A51C123"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Plans/1.0.0/2026/StructuralToolkit.Plans.dll",
+                                        "sha256":  "6A1F191DE1B9889589566F9466CC51D600B36CD2C546B429150A06082FDDD1F9"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Plans/1.0.0/2027/StructuralToolkit.Plans.dll",
+                                        "sha256":  "20E171F13ED2B3625448D3BA4B2FA21FD11A0B568D1709C953B8B7D0FCEFC99B"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "ColumnDims",
+                      "name":  "Column Setting-out",
+                      "panel":  "Drawings",
+                      "icon":  "CD",
+                      "color":  "#3C783C",
+                      "description":  "One dimension per axis from the nearest grid to the nearest column face, in the active plan.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.ColumnDimsTool",
+                      "art":  "t:M6 4 V28 M17 4 V14|W:M17 15 H28 V26 H17 Z|y:M3 9 H20 M4 11.5 L8.5 6.5 M14.5 11.5 L19.5 6.5",
+                      "source":  "AC1FE7196E40BC6EEF209E291884C43ACED7A9EE0E2DC3A6B17ABCF4E88A1252",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/ColumnDims/1.0.0/2024/StructuralToolkit.ColumnDims.dll",
+                                        "sha256":  "EBD18753D835F48F030F52EF613BF01BBEE0A726A25279CF37BC4EC6E8A2E162"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/ColumnDims/1.0.0/2025/StructuralToolkit.ColumnDims.dll",
+                                        "sha256":  "710CEC24BBBBBD255C710ED5DE335C6200EC9FCA4114DA2AB326526D82057390"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/ColumnDims/1.0.0/2026/StructuralToolkit.ColumnDims.dll",
+                                        "sha256":  "AC6D64FD5AC2CAB7BB7A905477989C34AAFE7112DA509B85D885E78CEB4D9DD9"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/ColumnDims/1.0.0/2027/StructuralToolkit.ColumnDims.dll",
+                                        "sha256":  "3E8D353B3A2F47CE47828783CC529EBDCB76918383401818B2ECFE3F2EDFB39D"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "GridDims",
+                      "name":  "Grid Dimensions",
+                      "panel":  "Drawings",
+                      "icon":  "GD",
+                      "color":  "#3C783C",
+                      "description":  "Bay and overall dimensions on the top and left of the active plan.",
+                      "version":  "1.1.0",
+                      "notes":  "Dimensions always stand outside the building. Optional crop enlargement.",
+                      "className":  "StructuralToolkit.Tools.GridDimsTool",
+                      "art":  "t:M6 17 V29 M16 17 V29 M26 17 V29|W:M2.6 15 A3.4 3.4 0 1 1 9.4 15 A3.4 3.4 0 1 1 2.6 15 Z M12.6 15 A3.4 3.4 0 1 1 19.4 15 A3.4 3.4 0 1 1 12.6 15 Z M22.6 15 A3.4 3.4 0 1 1 29.4 15 A3.4 3.4 0 1 1 22.6 15 Z|y:M3 6 H29 M4 8.5 L8.5 3.5 M13.5 8.5 L18.5 3.5 M23.5 8.5 L28 3.5",
+                      "source":  "0CD44D06ED9304DDF7CACB760E85619693EE48488F3139FAEE5DC63B0E804620",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/GridDims/1.1.0/2024/StructuralToolkit.GridDims.dll",
+                                        "sha256":  "77CDFEB6FA2EB777D10F22D8FCDC6CA51B8F4C4C587D29CD45E2C4F29ECF21EB"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/GridDims/1.1.0/2025/StructuralToolkit.GridDims.dll",
+                                        "sha256":  "6B23746B0FBC8F2EA1F25414D021AE1A11C8A6FE81BE3AC1F88A1028553805D2"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/GridDims/1.1.0/2026/StructuralToolkit.GridDims.dll",
+                                        "sha256":  "3EAED478F965FEA2C4053E639071E480476C42411A1FD58A3FF39F1CACBB38BE"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/GridDims/1.1.0/2027/StructuralToolkit.GridDims.dll",
+                                        "sha256":  "673421776C8D165EFAB513F553C5B37EFCD33E6012864CF116CFA67105FCB99B"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "OpeningMarks",
+                      "name":  "Opening Marks",
+                      "panel":  "Drawings",
+                      "icon":  "OM",
+                      "color":  "#3C783C",
+                      "description":  "X marks and revision clouds on slab openings in the active plan.",
+                      "version":  "1.0.1",
+                      "notes":  "Separate slab parts are no longer marked as openings.",
+                      "className":  "StructuralToolkit.Tools.OpeningMarksTool",
+                      "art":  "w:M10 10 H22 V22 H10 Z M10 10 L22 22 M22 10 L10 22|y:M5 5 A3 3 0 0 1 10.5 5 A3 3 0 0 1 16 5 A3 3 0 0 1 21.5 5 A3 3 0 0 1 27 5 A3 3 0 0 1 27 10.5 A3 3 0 0 1 27 16 A3 3 0 0 1 27 21.5 A3 3 0 0 1 27 27 A3 3 0 0 1 21.5 27 A3 3 0 0 1 16 27 A3 3 0 0 1 10.5 27 A3 3 0 0 1 5 27 A3 3 0 0 1 5 21.5 A3 3 0 0 1 5 16 A3 3 0 0 1 5 10.5 A3 3 0 0 1 5 5",
+                      "source":  "F8FFDF0B7A61B2EC4090E5B4A30D33E08D52813D46EB9FE1D067EE65886AC57F",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/OpeningMarks/1.0.1/2024/StructuralToolkit.OpeningMarks.dll",
+                                        "sha256":  "96F0A81FFF71428891BE8721E6623D76A65980461D285AE66C31E1775CC55499"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/OpeningMarks/1.0.1/2025/StructuralToolkit.OpeningMarks.dll",
+                                        "sha256":  "5F74A88465D56CBF118514A4FB6A79F16A03902F37C02A39D49F0502E4204D24"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/OpeningMarks/1.0.1/2026/StructuralToolkit.OpeningMarks.dll",
+                                        "sha256":  "B41EDC1408300B78F32EE521C63F36094F613A3B6B0A5CBFF1377D941A7A75FE"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/OpeningMarks/1.0.1/2027/StructuralToolkit.OpeningMarks.dll",
+                                        "sha256":  "531024BBD5B52D1598203634FC3D0ADE4919B937225B1FA3B60093E7D48ACBFD"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Browser",
+                      "name":  "Browser Organization",
+                      "panel":  "Drawings",
+                      "icon":  "Br",
+                      "color":  "#3C783C",
+                      "description":  "Fills the empty parameters that put views under ???.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.BrowserTool",
+                      "art":  "W:M3 4 H13 V10 H3 Z M17 13 H29 V18 H17 Z|Y:M17 22 H29 V27 H17 Z|t:M7 10 V24.5 H17 M7 15.5 H17",
+                      "source":  "44349E0ECADB2D767DB67C5CD9E62521D62B6613EBC0D749AC9ADD4DB25F11F9",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Browser/1.0.0/2024/StructuralToolkit.Browser.dll",
+                                        "sha256":  "1DFA7485255406F7695C88CF7877BB89A8749C42DC7008695BFB0AA984E9D37F"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Browser/1.0.0/2025/StructuralToolkit.Browser.dll",
+                                        "sha256":  "678334D5EAFDB2519E19E405FCD5310CBBE92154296E99C9CEC069361ACAC47F"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Browser/1.0.0/2026/StructuralToolkit.Browser.dll",
+                                        "sha256":  "166A8FE4E594837A0FFE064F02E4791E6ADC340B4206EA42B147719D46A2A720"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Browser/1.0.0/2027/StructuralToolkit.Browser.dll",
+                                        "sha256":  "F466BA34F93589A44E6A1A300A61C48E83E0536643DCD6BF138A514A1875FC3A"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Unused",
+                      "name":  "Unused Views",
+                      "panel":  "Drawings",
+                      "icon":  "UV",
+                      "color":  "#3C783C",
+                      "description":  "Lists views, sheets and schedules that nothing uses.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.UnusedTool",
+                      "art":  "w:M13 28 H6 V4 H17 L23 10 V15|t:M10 12 H18 M10 17 H15|y:M18 19 L27 28 M27 19 L18 28",
+                      "source":  "7D81073055A42E3CD31D36351A1B9F15A3E3069801A0D6D92C28744C2243129B",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Unused/1.0.0/2024/StructuralToolkit.Unused.dll",
+                                        "sha256":  "9A27FC8D860DF5862EA3D96F34CFF14428D21A5A57295CA846F078C4DF2E5030"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Unused/1.0.0/2025/StructuralToolkit.Unused.dll",
+                                        "sha256":  "EAEBFB6BCE840B9CB76E480F7ABABC17D7DA12447B2F525C0BAFE7DD49928C35"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Unused/1.0.0/2026/StructuralToolkit.Unused.dll",
+                                        "sha256":  "0EC773488367149B6BCC8D00C1F95C9CFE74756F13EB44BBC5DAF21713FAB9CC"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Unused/1.0.0/2027/StructuralToolkit.Unused.dll",
+                                        "sha256":  "AF7488F81B022977FC65923B471545DDA494680B9108C22AD27231E44DB38F38"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "Analytical",
+                      "name":  "Analytical Check",
+                      "panel":  "Analysis",
+                      "icon":  "An",
+                      "color":  "#6E3C82",
+                      "description":  "Free analytical ends and missing analytical elements before export.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.AnalyticalTool",
+                      "art":  "w:M7 24 V8 H25 V24|W:M7 23 L11 29 H3 Z M25 23 L29 29 H21 Z|Y:M3.8 8 A3.2 3.2 0 1 1 10.2 8 A3.2 3.2 0 1 1 3.8 8 Z M21.8 8 A3.2 3.2 0 1 1 28.2 8 A3.2 3.2 0 1 1 21.8 8 Z M12.8 8 A3.2 3.2 0 1 1 19.2 8 A3.2 3.2 0 1 1 12.8 8 Z",
+                      "source":  "34AB6649807FAF2B514375E5BD22297B1EB4DD75205B604226EEEC5EF2B01D29",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/Analytical/1.0.0/2024/StructuralToolkit.Analytical.dll",
+                                        "sha256":  "A3EE16E2542501306C6711A8CF87251C7FC008848FDBE6D7871D9ED8B265DE32"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/Analytical/1.0.0/2025/StructuralToolkit.Analytical.dll",
+                                        "sha256":  "4FD8ADAAC2654E2B87B8CE430D48B6ADA12E62067596C4F9E73F6502D187F012"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/Analytical/1.0.0/2026/StructuralToolkit.Analytical.dll",
+                                        "sha256":  "FF99BD845FE6F8306F7237995BE992EC55D28CD73F8C245F13ACA6757850BEBB"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/Analytical/1.0.0/2027/StructuralToolkit.Analytical.dll",
+                                        "sha256":  "6BE569F4C65C04812D874DDF2A2FC379CB7F59F9B32850C7DE9967F3A924C68C"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "RebarSetup",
+                      "name":  "Rebar Setup",
+                      "panel":  "Rebar",
+                      "icon":  "RS",
+                      "color":  "#A52A3A",
+                      "description":  "Parameters, bar types with unit weights, hooks and shape pictures for rebar detailing.",
+                      "version":  "1.2.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.RebarSetupTool",
+                      "art":  "w:M4 5 H22 A4 4 0 0 1 22 13 H17|t:M4 20 H28 M4 27 H28|Y:M8.2 20 A2.8 2.8 0 1 1 13.8 20 A2.8 2.8 0 1 1 8.2 20 Z M18.2 27 A2.8 2.8 0 1 1 23.8 27 A2.8 2.8 0 1 1 18.2 27 Z",
+                      "source":  "D2FA4677733F92D519CF0329D14654BF553F8DBEA04A5FB984421135F1466E5B",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/RebarSetup/1.2.0/2024/StructuralToolkit.RebarSetup.dll",
+                                        "sha256":  "74FEAFA37ABB6EB61C95788632EA4E9C4710ECF79CE9B7B08763A7C59B0BDDEA"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/RebarSetup/1.2.0/2025/StructuralToolkit.RebarSetup.dll",
+                                        "sha256":  "AB8C2DB5FF129A36BB8F2D2712EE100C2E0F3E18C94401CEE1A50A6AF8382570"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/RebarSetup/1.2.0/2026/StructuralToolkit.RebarSetup.dll",
+                                        "sha256":  "938B83F565C3367AD8B86B73E7C632B743BA02A521788696BBD7AC89B086498A"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/RebarSetup/1.2.0/2027/StructuralToolkit.RebarSetup.dll",
+                                        "sha256":  "87655EF6F068DDC121168450E83A22BD1F0C3BEAD4D220B8CB149BE5C36446BF"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "DesignData",
+                      "name":  "Design Data",
+                      "panel":  "Rebar",
+                      "icon":  "DD",
+                      "color":  "#A52A3A",
+                      "description":  "The tables for columns, beams and footings: sizes and bars by mark. Fill them here, from Excel (CSV) or from the model, and check them.",
+                      "version":  "1.3.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.DesignDataTool",
+                      "art":  "Y:M4 5 H28 V11 H4 Z|w:M4 5 H28 V27 H4 Z|t:M4 16.5 H28 M4 22 H28 M12 11 V27 M20 11 V27",
+                      "source":  "C6E96C1FB6F948F58A9947A1C9E130946389B88DA221E7EDE568C670C28253F7",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/DesignData/1.3.0/2024/StructuralToolkit.DesignData.dll",
+                                        "sha256":  "10429268605FF942C066E4041A6379C173879B2484B3104849DE007DD4D6AF60"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/DesignData/1.3.0/2025/StructuralToolkit.DesignData.dll",
+                                        "sha256":  "34DAB821EBF1136616F3F1F5B556E4F4DCF7E6A2780E38A59ABB411B62AC9425"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/DesignData/1.3.0/2026/StructuralToolkit.DesignData.dll",
+                                        "sha256":  "8361601520A06B753EAA7CE6A8AB376C8FF0068A6CE90536456FFD9585B5D9A1"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/DesignData/1.3.0/2027/StructuralToolkit.DesignData.dll",
+                                        "sha256":  "7410C37DBC53EAD2E7CDDFDAF29EAD0944A8A0EB558148F02A7FA8F5E7EB2F13"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "ColumnRebar",
+                      "name":  "Column Rebar",
+                      "panel":  "Rebar",
+                      "icon":  "CR",
+                      "color":  "#A52A3A",
+                      "description":  "Vertical bars with laps or dowels, ties and cross-ties for columns, from the design data.",
+                      "version":  "1.3.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.ColumnRebarTool",
+                      "art":  "y:M8 5 H24 A3 3 0 0 1 27 8 V24 A3 3 0 0 1 24 27 H8 A3 3 0 0 1 5 24 V8 A3 3 0 0 1 8 5 Z M5 6 L12 13|W:M6.7 9 A2.3 2.3 0 1 1 11.3 9 A2.3 2.3 0 1 1 6.7 9 Z M13.7 8.6 A2.3 2.3 0 1 1 18.3 8.6 A2.3 2.3 0 1 1 13.7 8.6 Z M20.7 9 A2.3 2.3 0 1 1 25.3 9 A2.3 2.3 0 1 1 20.7 9 Z M6.7 23 A2.3 2.3 0 1 1 11.3 23 A2.3 2.3 0 1 1 6.7 23 Z M13.7 23.4 A2.3 2.3 0 1 1 18.3 23.4 A2.3 2.3 0 1 1 13.7 23.4 Z M20.7 23 A2.3 2.3 0 1 1 25.3 23 A2.3 2.3 0 1 1 20.7 23 Z M6.3 16 A2.3 2.3 0 1 1 10.899999999999999 16 A2.3 2.3 0 1 1 6.3 16 Z M21.099999999999998 16 A2.3 2.3 0 1 1 25.7 16 A2.3 2.3 0 1 1 21.099999999999998 16 Z",
+                      "source":  "74375023D6D3BD7C94C7CE2BDCE8C165808711D52BA14CBE0D52BFFC12B54DF9",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/ColumnRebar/1.3.0/2024/StructuralToolkit.ColumnRebar.dll",
+                                        "sha256":  "10737D1D709FFF5BDA7CCC754E8305351DAFD91B876E4D81444C44079775EE13"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/ColumnRebar/1.3.0/2025/StructuralToolkit.ColumnRebar.dll",
+                                        "sha256":  "3CC39ED2691DBAB792432716CB0B4FF9D4C7E576927194BEB1113160BE8250A8"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/ColumnRebar/1.3.0/2026/StructuralToolkit.ColumnRebar.dll",
+                                        "sha256":  "3C7AE3492908340E26838D803E6CA812C1874491D0463BEDCCD22F671FC97F02"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/ColumnRebar/1.3.0/2027/StructuralToolkit.ColumnRebar.dll",
+                                        "sha256":  "15D0B622EDE079C728CB664CD8F5FF360AAB37DDAC2A8BE9DF6A6E113E0FEF91"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "BeamRebar",
+                      "name":  "Beam Rebar",
+                      "panel":  "Rebar",
+                      "icon":  "BR",
+                      "color":  "#A52A3A",
+                      "description":  "Bottom, top and extra bars, side bars and stirrups for beams, span by span, from the design data.",
+                      "version":  "1.3.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.BeamRebarTool",
+                      "art":  "h:M2 7 H30 V25 H2 Z|w:M4 14 V10 H28 V14 M4 18 V22 H28 V18|g:M8 10 V22 M11.5 10 V22 M16 10 V22 M20.5 10 V22 M24 10 V22",
+                      "source":  "79C5A0E99090EDF6E288EE4FF97942DD1ADD45559B7935179089597C7874BDDD",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/BeamRebar/1.3.0/2024/StructuralToolkit.BeamRebar.dll",
+                                        "sha256":  "5986AEEC964FF3A8AFD3F815B837C59DCC39B19B5CF2B1ED05DD9D970075FB72"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/BeamRebar/1.3.0/2025/StructuralToolkit.BeamRebar.dll",
+                                        "sha256":  "E1AA833F3E8A16B96B968F51F1D18453D5207DE4381D53D659FB24C3808582FC"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/BeamRebar/1.3.0/2026/StructuralToolkit.BeamRebar.dll",
+                                        "sha256":  "3E377D1F6EDAF2984AA89FE9CFAB2565333742F15BAD6431BF5B1AEF07289E56"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/BeamRebar/1.3.0/2027/StructuralToolkit.BeamRebar.dll",
+                                        "sha256":  "E6596167618CD1F722AAD803308243B5EADE27F2AD2B5D47C1864AAE36462FBA"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "SlabRebar",
+                      "name":  "Slab Rebar",
+                      "panel":  "Rebar",
+                      "icon":  "SR",
+                      "color":  "#A52A3A",
+                      "description":  "Bottom and top meshes for slabs with laps at the right places, extra bars from filled regions, and trimmers around openings.",
+                      "version":  "1.3.1",
+                      "notes":  "Slabs with several separate parts are read in full.",
+                      "className":  "StructuralToolkit.Tools.SlabRebarTool",
+                      "art":  "w:M3 9 H29 M3 16 H29 M3 23 H29|y:M9 3 V29 M16 3 V29 M23 3 V29",
+                      "source":  "701352B2A821743E51A5410EA27A1115CAE85767ED8BAC4771B3B89C59D60D40",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/SlabRebar/1.3.1/2024/StructuralToolkit.SlabRebar.dll",
+                                        "sha256":  "AB4BB26E7F93A413613BADD2E4C87523435C4C346F3B65777E5DB51845156BDA"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/SlabRebar/1.3.1/2025/StructuralToolkit.SlabRebar.dll",
+                                        "sha256":  "BEDF4431AEA31CD64487CB8422F2B3280430D5529C9845BAAF92B26F42C479F7"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/SlabRebar/1.3.1/2026/StructuralToolkit.SlabRebar.dll",
+                                        "sha256":  "FC015E26D197D92ACB79C5193DFB3DCBFAB06CA1D76090129DAAF114C2301DB5"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/SlabRebar/1.3.1/2027/StructuralToolkit.SlabRebar.dll",
+                                        "sha256":  "7DF709D000A3EFCE787D8F414C41213C50DA5CE75EAD9917FC3E755A25DBB337"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "FoundationRebar",
+                      "name":  "Foundation Rebar",
+                      "panel":  "Rebar",
+                      "icon":  "FR",
+                      "color":  "#A52A3A",
+                      "description":  "Meshes, thickened parts and chairs for rafts, footings and slabs on grade.",
+                      "version":  "1.3.1",
+                      "notes":  "Every separate footing of one element gets its bars.",
+                      "className":  "StructuralToolkit.Tools.FoundationRebarTool",
+                      "art":  "h:M12 2 H20 V14 H29 V28 H3 V14 H12 Z|y:M6 17 V25 H26 V17|w:M14 4 V22 H9 M18 4 V22 H23",
+                      "source":  "6DB4B43A2EE62373A52EDC7BD2805E5E45BBD59E31A0D9AA6BF22D358C0E613F",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/FoundationRebar/1.3.1/2024/StructuralToolkit.FoundationRebar.dll",
+                                        "sha256":  "74C49DD4F8DD23BFFB062F66ECB95352B13A295CDD7B98F2FF174EC538DF1DD4"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/FoundationRebar/1.3.1/2025/StructuralToolkit.FoundationRebar.dll",
+                                        "sha256":  "1C00AA50DF419BF82400CA99E54F832C67A7A988C872A6A8879CE7039512CBD6"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/FoundationRebar/1.3.1/2026/StructuralToolkit.FoundationRebar.dll",
+                                        "sha256":  "FB9D0D008225ECCC7A1DA0407E04B17F9343266A7BF5E2F7095A78B6A4EAF272"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/FoundationRebar/1.3.1/2027/StructuralToolkit.FoundationRebar.dll",
+                                        "sha256":  "40FECE65B7AF1B2964FB292E4DF54012F6BE36B5CD18C2CDDFF4E658EAEEB2BE"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "StairRebar",
+                      "name":  "Stair Rebar",
+                      "panel":  "Rebar",
+                      "icon":  "SR",
+                      "color":  "#A52A3A",
+                      "description":  "Main, distribution, landing and dowel bars for concrete stairs.",
+                      "version":  "1.4.0",
+                      "notes":  "Step bars at landing edges. Bars move to avoid clashes.",
+                      "className":  "StructuralToolkit.Tools.StairRebarTool",
+                      "art":  "t:M4 26 V21 H10 V15.5 H16 V10 H22 V4.5 H28|y:M6 29 L28 9 V14|W:M11.3 27 A1.7 1.7 0 1 1 14.7 27 A1.7 1.7 0 1 1 11.3 27 Z M17.3 21.5 A1.7 1.7 0 1 1 20.7 21.5 A1.7 1.7 0 1 1 17.3 21.5 Z M23.3 16 A1.7 1.7 0 1 1 26.7 16 A1.7 1.7 0 1 1 23.3 16 Z",
+                      "source":  "0ADEF0A1055185F69C675BAD06582382D7AE20C94B342941A8F9A2A30614A8D4",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/StairRebar/1.4.0/2024/StructuralToolkit.StairRebar.dll",
+                                        "sha256":  "053BD3A99381B5BD7FAC6E1D9D8EB50233734220259709DFFD6470E7B1B78FCB"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/StairRebar/1.4.0/2025/StructuralToolkit.StairRebar.dll",
+                                        "sha256":  "0F6F1AFC3C59E855E5F05735A22188C0AE4E4C0B782FA0F5017E798216BE7043"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/StairRebar/1.4.0/2026/StructuralToolkit.StairRebar.dll",
+                                        "sha256":  "6F3D19A39B1F233292A6F7CA84BBB889D2A2F0C2A055BDF9C0F65C5BFDDA6B1F"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/StairRebar/1.4.0/2027/StructuralToolkit.StairRebar.dll",
+                                        "sha256":  "2984207C577E6A189E81D35A34203102014BBA0B3E604FD40F97E5235B62FC8F"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "SplitBars",
+                      "name":  "Split Long Bars",
+                      "panel":  "Rebar",
+                      "icon":  "SL",
+                      "color":  "#A52A3A",
+                      "description":  "Bars longer than the stock length become pieces with laps at supports, at mid-span or in equal parts.",
+                      "version":  "1.3.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.SplitBarsTool",
+                      "art":  "w:M3 13 H20|y:M12 18 H29|t:M12 5 V10 M20 5 V10 M12 7.5 H20 M12 22 V27 M20 22 V27",
+                      "source":  "9E00DD6BDB497A68B8CAF016140932F6223AA66A25CB27B2FE94FCF55B08F537",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/SplitBars/1.3.0/2024/StructuralToolkit.SplitBars.dll",
+                                        "sha256":  "C3E33D264EDB84014D2CBF6EBFF94F4D34DEDE7DC057EFEF948178BFA666D000"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/SplitBars/1.3.0/2025/StructuralToolkit.SplitBars.dll",
+                                        "sha256":  "123B1B941D923B717FAB19FFD3A955D7C40F3BA1D501C20B45A3AD5A57F4677D"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/SplitBars/1.3.0/2026/StructuralToolkit.SplitBars.dll",
+                                        "sha256":  "C657A49CC7F35212828BE986C44F0474885405173D19DBC96EB04D3C5C2986D9"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/SplitBars/1.3.0/2027/StructuralToolkit.SplitBars.dll",
+                                        "sha256":  "B4738AB769ECDF53F6FB43BFDCA1EEEE0600DE5A7BDE15C5F8CF67DA7A12F2BA"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "RebarAudit",
+                      "name":  "Rebar Audit",
+                      "panel":  "Rebar Check",
+                      "icon":  "RA",
+                      "color":  "#9B2D73",
+                      "description":  "Concrete without rebar, bars outside the concrete, cover, spacing, long and duplicate bars. Read-only.",
+                      "version":  "1.2.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.RebarAuditTool",
+                      "art":  "w:M4 13 A9 9 0 1 1 22 13 A9 9 0 1 1 4 13 Z|w:M20 20 L28 28|y:M8.5 13.5 L12 17 L18 9.5",
+                      "source":  "9D162CD5067DBC6E4147C1C939428A0DBADEF5D20F11A759BAAC9FC0309D71C7",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/RebarAudit/1.2.0/2024/StructuralToolkit.RebarAudit.dll",
+                                        "sha256":  "4BD36D4D8FF5027BF78962BB7AB6B1E6EF6F52167CD493E464598DA94DC410B5"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/RebarAudit/1.2.0/2025/StructuralToolkit.RebarAudit.dll",
+                                        "sha256":  "78E57B06E7F80C0A4B2DF661D54F79135F1EA6530C2D4C5B2242EEE410037065"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/RebarAudit/1.2.0/2026/StructuralToolkit.RebarAudit.dll",
+                                        "sha256":  "F68C73ED85C11CDF43D099826E2ACFE0047C389035E066D9B6B8D2512DB2C409"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/RebarAudit/1.2.0/2027/StructuralToolkit.RebarAudit.dll",
+                                        "sha256":  "12CCB6EEEF0910E5BDF851177AC070D8E7B0399313487FEEA8587176453B9AAC"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "RebarClashes",
+                      "name":  "Rebar Clashes",
+                      "panel":  "Rebar Check",
+                      "icon":  "RC",
+                      "color":  "#9B2D73",
+                      "description":  "Bars that go through each other, worst first. Read-only.",
+                      "version":  "1.2.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.RebarClashesTool",
+                      "art":  "w:M3 11 H29 M11 3 V29|Y:M11.00 3.50 L12.38 7.67 L16.30 5.70 L14.33 9.62 L18.50 11.00 L14.33 12.38 L16.30 16.30 L12.38 14.33 L11.00 18.50 L9.62 14.33 L5.70 16.30 L7.67 12.38 L3.50 11.00 L7.67 9.62 L5.70 5.70 L9.62 7.67 Z|t:M21 17 V29 M17 21 H29",
+                      "source":  "FD3A4BE01BD56E7A4251338C13835DA7A6F4EC838FD6B676574E529CD87CCFAB",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/RebarClashes/1.2.0/2024/StructuralToolkit.RebarClashes.dll",
+                                        "sha256":  "F0CDED1988FD3F773AE4842DD570367A1B008C09F38046DD9E309EE2614D7B35"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/RebarClashes/1.2.0/2025/StructuralToolkit.RebarClashes.dll",
+                                        "sha256":  "EA3C61A046B362024C9E6436554F137F308796C4E9A831B0252A6C01CFE23B4C"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/RebarClashes/1.2.0/2026/StructuralToolkit.RebarClashes.dll",
+                                        "sha256":  "67CDA804630A7BC1B858D8B201692FCB84A4CA54B106F6B3549FDFE6BED8E751"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/RebarClashes/1.2.0/2027/StructuralToolkit.RebarClashes.dll",
+                                        "sha256":  "93B96E1BD378682885EC80257A3E01C890CBD8A8B819BC0F01C4C65558FBB4B0"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "BbsSync",
+                      "name":  "BBS Sync",
+                      "panel":  "Rebar Check",
+                      "icon":  "BS",
+                      "color":  "#9B2D73",
+                      "description":  "Refreshes bar length, weight, shape picture and BBS package after edits.",
+                      "version":  "1.2.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.BbsSyncTool",
+                      "art":  "w:M26.5 13 A11 11 0 0 0 6 11.5 M5.5 5 V12 H12.5 M5.5 19 A11 11 0 0 0 26 20.5 M26.5 27 V20 H19.5|y:M11.5 14 H20.5 M11.5 18 H20.5",
+                      "source":  "2B0DA5D11C5585AECA7E876932F619652E135C88D529D0131B5C1F018BD61413",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/BbsSync/1.2.0/2024/StructuralToolkit.BbsSync.dll",
+                                        "sha256":  "F887C919C82C5722F38BAA72B0D664B184ACF4D6A6AFC9EA59F779AD5D02CA93"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/BbsSync/1.2.0/2025/StructuralToolkit.BbsSync.dll",
+                                        "sha256":  "64EE70B7B26F55745FE44233ADFA40E56B919EE368270BADD90EBCF1B4A03218"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/BbsSync/1.2.0/2026/StructuralToolkit.BbsSync.dll",
+                                        "sha256":  "068E6788C271F34056EFB6BBE07C638F59961E09A0405E4B9873FE1E808CCE26"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/BbsSync/1.2.0/2027/StructuralToolkit.BbsSync.dll",
+                                        "sha256":  "25317EEECF0DF33CF32B3700330F788AA0EDA3C6A0A2F811F230B949DB906F94"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "ElementViews",
+                      "name":  "Element Views",
+                      "panel":  "Shop Drawings",
+                      "icon":  "EV",
+                      "color":  "#1B7775",
+                      "description":  "Elevation and cross sections for each beam or column, square to the member even when it slopes.",
+                      "version":  "1.2.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.ElementViewsTool",
+                      "art":  "W:M13 3 H19 V29 H13 Z|y:M5 11 H27 M5 22 H27|Y:M2 11 H8 L5 5.5 Z M24 11 H30 L27 5.5 Z M2 22 H8 L5 16.5 Z M24 22 H30 L27 16.5 Z",
+                      "source":  "3BA924CAC7908AAA04E38B078442EC7A5101432EDF1171CE8060430A6185DFED",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/ElementViews/1.2.0/2024/StructuralToolkit.ElementViews.dll",
+                                        "sha256":  "618D532B8B894EFF7E1F74AEB82473672C86D13A6D5DF7D86DB89A31E3F190BC"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/ElementViews/1.2.0/2025/StructuralToolkit.ElementViews.dll",
+                                        "sha256":  "C44192E6FC089EB90A70EF1AE5D2DB0E8AD9E5AD289904D01CF79D65F98E7D6A"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/ElementViews/1.2.0/2026/StructuralToolkit.ElementViews.dll",
+                                        "sha256":  "38694D031515BDD8BC1FF1E788E164788642BECBBE40489C8FD7991AD462C826"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/ElementViews/1.2.0/2027/StructuralToolkit.ElementViews.dll",
+                                        "sha256":  "96B78A70053F8236041D45537CA5668C9EB5C0CFD64D83C0FA6BB83FA13EB59C"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "RebarPlans",
+                      "name":  "Rebar Plans",
+                      "panel":  "Shop Drawings",
+                      "icon":  "RP",
+                      "color":  "#1B7775",
+                      "description":  "A reinforcement plan for each level and layer. Filters hide the bars of the other layers.",
+                      "version":  "1.4.0",
+                      "notes":  "Leaves stair bars out of the slab plans.",
+                      "className":  "StructuralToolkit.Tools.RebarPlansTool",
+                      "art":  "w:M3 5 H29 V27 H3 Z|h:M23 6 H28 V26 H23 Z|y:M7 13 V10 H19 V13|t:M8 17 H11 V24 M15.5 17 H18.5 V24",
+                      "source":  "6BA94D1F19635B3F52BD91F2017CAD75F9B073C3FE66F22D72520A270B37714F",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/RebarPlans/1.4.0/2024/StructuralToolkit.RebarPlans.dll",
+                                        "sha256":  "C3DDAD5445E555E0C8B1187D8958ABACE8E64E60452EB6B44684B1F203AF8343"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/RebarPlans/1.4.0/2025/StructuralToolkit.RebarPlans.dll",
+                                        "sha256":  "F24F46EEDB96CE11478D5E1CD159677126C79BADB5B34833981F6AA3770359B6"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/RebarPlans/1.4.0/2026/StructuralToolkit.RebarPlans.dll",
+                                        "sha256":  "49AE7AF2256E9879AD110F6AA19733BA083F53F2A68D7856468EB1A3C01A4A8D"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/RebarPlans/1.4.0/2027/StructuralToolkit.RebarPlans.dll",
+                                        "sha256":  "A83ACAA0474D7998EE6F9732A6710298E77FD68A5BD10150C7B6ED71F3735C4B"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "BarTags",
+                      "name":  "Bar Tags",
+                      "panel":  "Shop Drawings",
+                      "icon":  "BT",
+                      "color":  "#1B7775",
+                      "description":  "Tags bars outside the concrete without overlaps, and puts leader ends back on the bars.",
+                      "version":  "1.4.0",
+                      "notes":  "Tags and distribution lines in reinforcement plans. Typed bar labels become tags.",
+                      "className":  "StructuralToolkit.Tools.BarTagsTool",
+                      "art":  "Y:M8 3 H29 V13 H8 Z M11.5 7 H25.5 V9 H11.5 Z|t:M16 13 V17 L9 25|w:M3 27 H29|W:M7 25.5 A2 2 0 1 1 11 25.5 A2 2 0 1 1 7 25.5 Z",
+                      "source":  "848A8C9333DE53AF7229F4CD222FD966ED3E4D29FB9C23FC1E63F21A0C2859CF",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/BarTags/1.4.0/2024/StructuralToolkit.BarTags.dll",
+                                        "sha256":  "63BA6A1602F376DFF9950F863EB9AAEBEF68F2F2B89ECC4111D514538F78C261"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/BarTags/1.4.0/2025/StructuralToolkit.BarTags.dll",
+                                        "sha256":  "DE073C3BEDFAA8EB75FB3F3194C2FC12C463A713BDE09804E3B2827F940BDAA7"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/BarTags/1.4.0/2026/StructuralToolkit.BarTags.dll",
+                                        "sha256":  "0E64826A898C8BFC567503204BEA5E5B055E2CC746D6F2701777744041ED2356"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/BarTags/1.4.0/2027/StructuralToolkit.BarTags.dll",
+                                        "sha256":  "119CEE37B5304BFE920A15967929D3897DB825B66997B9A5AF6DD8F802FFBBAF"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "BarBreakdown",
+                      "name":  "Bar Breakdown",
+                      "panel":  "Shop Drawings",
+                      "icon":  "BB",
+                      "color":  "#1B7775",
+                      "description":  "Draws the shape of every bar mark under the beam or beside the section.",
+                      "version":  "1.4.0",
+                      "notes":  "Labels are rebar tags that follow the bars, no longer typed text.",
+                      "className":  "StructuralToolkit.Tools.BarBreakdownTool",
+                      "art":  "W:M3 4 H29 V10 H3 Z|w:M5 19 V15 H27 V19|y:M5 23 V27 H27 V23",
+                      "source":  "F7EFD14615BE250384A61F9CB9969D5CA2606A69A8A4D4CE71DAF9A317896119",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/BarBreakdown/1.4.0/2024/StructuralToolkit.BarBreakdown.dll",
+                                        "sha256":  "4545F1E493D2CFEB71DD952A8E48B792D745B19C7B93E31EFD258ED99F7762C6"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/BarBreakdown/1.4.0/2025/StructuralToolkit.BarBreakdown.dll",
+                                        "sha256":  "24E9A0DE0E796630113232BD6034C12E2CE61C6876FF08F1EA30D4AD146F8A2F"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/BarBreakdown/1.4.0/2026/StructuralToolkit.BarBreakdown.dll",
+                                        "sha256":  "664751B8959A577E14262B8418EB5BB842C76F32C795B78D75AA7EDC439CB4A3"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/BarBreakdown/1.4.0/2027/StructuralToolkit.BarBreakdown.dll",
+                                        "sha256":  "196864E0EA761917AA383647A52A6D5E28D9FA0020B44622C493EC033404511E"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "RebarDims",
+                      "name":  "Rebar Dimensions",
+                      "panel":  "Shop Drawings",
+                      "icon":  "RD",
+                      "color":  "#1B7775",
+                      "description":  "Dimensions of stirrup zones, clear spans and laps in elevations.",
+                      "version":  "1.2.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.RebarDimsTool",
+                      "art":  "w:M4 4 V18 M8 4 V18 M12 4 V18 M20 4 V18 M24 4 V18 M28 4 V18|t:M4 11 H28|y:M2 25 H30 M2 27.5 L6 22.5 M10 27.5 L14 22.5 M18 27.5 L22 22.5 M26 27.5 L30 22.5",
+                      "source":  "8F473F1CD548ED6202528D59072932696555BFC09854B815E8679125AE218FCA",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/RebarDims/1.2.0/2024/StructuralToolkit.RebarDims.dll",
+                                        "sha256":  "D7DF850AC1029306A285B920B732DC7154EDB8580B1D4DADB5AD387413805B77"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/RebarDims/1.2.0/2025/StructuralToolkit.RebarDims.dll",
+                                        "sha256":  "7DB4E7B857142F47340B97834410B843BFCE7893075885EF12335704DC3B8A6D"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/RebarDims/1.2.0/2026/StructuralToolkit.RebarDims.dll",
+                                        "sha256":  "2E3FA5E3649973191973C1BDAFCD8C6DD6649858916FC441E2C19FF0503B098E"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/RebarDims/1.2.0/2027/StructuralToolkit.RebarDims.dll",
+                                        "sha256":  "8EEECAD43F7BC78261477CA030E7A763C4CA9392017B5CCDC8DCC144BC736727"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "CleanRebarViews",
+                      "name":  "Clean Rebar Views",
+                      "panel":  "Shop Drawings",
+                      "icon":  "CV",
+                      "color":  "#1B7775",
+                      "description":  "Hides section marks, tags and crop borders that belong to other drawings. Deletes nothing.",
+                      "version":  "1.4.0",
+                      "notes":  "Keeps the only tag of a bar, the other storeys of a column, and bars whose shape is drawn in the view.",
+                      "className":  "StructuralToolkit.Tools.CleanRebarViewsTool",
+                      "art":  "w:M3 16 C8 8 24 8 29 16 C24 24 8 24 3 16 Z|W:M12.4 16 A3.6 3.6 0 1 1 19.6 16 A3.6 3.6 0 1 1 12.4 16 Z|y:M6 27 L26 5",
+                      "source":  "82654FBF65CE8EE844E8F442948634A79C0A7A65D26E779E159777A28B73F6C7",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/CleanRebarViews/1.4.0/2024/StructuralToolkit.CleanRebarViews.dll",
+                                        "sha256":  "0D2BABCE3B5C330B9AC407D9C7C5986DAE5513F721323CE6BE9D95E716440682"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/CleanRebarViews/1.4.0/2025/StructuralToolkit.CleanRebarViews.dll",
+                                        "sha256":  "B7912B0B92F7DC2272708DAA59D0D89EF00DD94E15824A6F0645162A667C6B9D"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/CleanRebarViews/1.4.0/2026/StructuralToolkit.CleanRebarViews.dll",
+                                        "sha256":  "4E88FD9A31CCC443F2A6FAA2A29FBBE28F2B40AFF974ED94BD8BB7D3F5BEF5A4"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/CleanRebarViews/1.4.0/2027/StructuralToolkit.CleanRebarViews.dll",
+                                        "sha256":  "EE4FDF09658ED4C9CA7D914C9A49AC0C554EF4F74073E5746E2646F52151FFC0"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "BarSchedules",
+                      "name":  "Bar Bending Schedules",
+                      "panel":  "Shop Drawings",
+                      "icon":  "BD",
+                      "color":  "#1B7775",
+                      "description":  "One bar bending schedule per package, with weights and totals, placed on its sheet.",
+                      "version":  "1.2.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.BarSchedulesTool",
+                      "art":  "W:M4 4 H28 V9 H4 Z|w:M4 4 H28 V28 H4 Z|t:M4 18.5 H28 M12 9 V28|y:M16 12 V15.5 H24 V12 M16 25 V22 H24",
+                      "source":  "CC06C205AD0DB17514B237C4E9679D8491C2317D79A2F8EF57BFD86EBDD7F646",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/BarSchedules/1.2.0/2024/StructuralToolkit.BarSchedules.dll",
+                                        "sha256":  "D88BD09B3DB45F9A2B99AA8612C019046DB344FFA1791B0810765CB63A5BD966"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/BarSchedules/1.2.0/2025/StructuralToolkit.BarSchedules.dll",
+                                        "sha256":  "F03C1663E00030849C6DE6B9EBBE53691893067AC14230F8996CA12B99192954"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/BarSchedules/1.2.0/2026/StructuralToolkit.BarSchedules.dll",
+                                        "sha256":  "62E31C0A58F71E94B497F3786A24D7D07DE4DBD15AC1AFC144039D157118E787"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/BarSchedules/1.2.0/2027/StructuralToolkit.BarSchedules.dll",
+                                        "sha256":  "70763D06482472022B5072FDD45096B07CC5BF74CDA6C994BE74DD1E083D28C6"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "PackSheets",
+                      "name":  "Pack Sheets",
+                      "panel":  "Shop Drawings",
+                      "icon":  "PS",
+                      "color":  "#1B7775",
+                      "description":  "Puts views on as few sheets as possible, with room for the bar bending schedule.",
+                      "version":  "1.2.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.PackSheetsTool",
+                      "art":  "w:M3 4 H29 V28 H3 Z|W:M6 7 H15 V18 H6 Z M17 16 H26 V25 H17 Z|Y:M17 7 H26 V14 H17 Z|h:M6 20 H15 V25 H6 Z",
+                      "source":  "79AE8A91A614665FDCC5B7156798192EFCC7C7B0891B7DC303DF09136DD801DC",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/PackSheets/1.2.0/2024/StructuralToolkit.PackSheets.dll",
+                                        "sha256":  "1651A9ACAF5DF392D54E9D98C0F8717FC1FB65ED7A5B6DBE6EDDA008B0A0F5ED"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/PackSheets/1.2.0/2025/StructuralToolkit.PackSheets.dll",
+                                        "sha256":  "4CC33E17EB066F86B50F3F517031D2F95F01B342A9905997E95F1861FE561391"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/PackSheets/1.2.0/2026/StructuralToolkit.PackSheets.dll",
+                                        "sha256":  "49E836C67C4937D12992C7E020B7EB9E12D90C5037F9C88353AF2AC143C7C424"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/PackSheets/1.2.0/2027/StructuralToolkit.PackSheets.dll",
+                                        "sha256":  "64C9E8F820A0DAB3C2EBE5435C8473E561595BCC1E61E7E567E56274AE8BF0A0"
+                                    }
+                                ]
+                  },
+                  {
+                      "id":  "SheetAudit",
+                      "name":  "Sheet Audit",
+                      "panel":  "Shop Drawings",
+                      "icon":  "SA",
+                      "color":  "#1B7775",
+                      "description":  "Overlaps, drawings outside the frame, bars in no schedule and wrong weights. Read-only.",
+                      "version":  "1.4.0",
+                      "notes":  "Reports typed bar labels on sheets.",
+                      "className":  "StructuralToolkit.Tools.SheetAuditTool",
+                      "art":  "w:M14 27 H4 V4 H28 V14|h:M7 7 H15 V14 H7 Z M17 7 H25 V14 H17 Z|y:M16 22 L20.5 27 L29 17",
+                      "source":  "66A85B05A8D0043774105E17FBD1E5B9EF26B5D732F03AFDB193D4B6EC540122",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/SheetAudit/1.4.0/2024/StructuralToolkit.SheetAudit.dll",
+                                        "sha256":  "7B3B0D568C85B493209EDA8270C5CA30D5190BC73EAEDEF5BB2FDEE5447B9C13"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/SheetAudit/1.4.0/2025/StructuralToolkit.SheetAudit.dll",
+                                        "sha256":  "F496088E3A44467CEA33EE50A3869DAB4B188CFE881EF8EA6E3A1929E8D2E7DC"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/SheetAudit/1.4.0/2026/StructuralToolkit.SheetAudit.dll",
+                                        "sha256":  "CD56F8ABF706F523E248FF82BD9B628CFCA10C262102F73739F015588542ED02"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/SheetAudit/1.4.0/2027/StructuralToolkit.SheetAudit.dll",
+                                        "sha256":  "99619CF7A993B27804B46B80444E21F95A18F0430A604E62ABF371D0458ACCB3"
+                                    }
+                                ]
+                  }
+              ]
 }
