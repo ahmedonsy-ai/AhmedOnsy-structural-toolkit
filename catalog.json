@@ -800,6 +800,41 @@
                                 ]
                   },
                   {
+                      "id":  "RotateText",
+                      "name":  "Rotate Text",
+                      "panel":  "Drawings",
+                      "icon":  "RT",
+                      "color":  "#3C783C",
+                      "description":  "Turns the selected texts and tags about their own centre. Type the angle and press OK.",
+                      "version":  "1.0.0",
+                      "notes":  "First release",
+                      "className":  "StructuralToolkit.Tools.RotateTextTool",
+                      "art":  "W:M3 21 H16 V24 H3 Z M8 24 H11 V31 H8 Z|Y:M20 4 H23 V17 H20 Z M23 9 H30 V12 H23 Z|y:M5 16 A11 11 0 0 1 15 5 M11 3 L15.5 5 L13 9.5",
+                      "source":  "6174109253EA9F20951C7798A64C9B6E278C90FB60D2CC53C93FD571C05572B6",
+                      "files":  [
+                                    {
+                                        "revit":  "2024",
+                                        "path":  "files/RotateText/1.0.0/2024/StructuralToolkit.RotateText.dll",
+                                        "sha256":  "56D3909C97A079B36E92AD2782BBAE88FF7CC924B567E886F23A09AFD927E2CC"
+                                    },
+                                    {
+                                        "revit":  "2025",
+                                        "path":  "files/RotateText/1.0.0/2025/StructuralToolkit.RotateText.dll",
+                                        "sha256":  "F7760CC57B0E914A38C31A07E08DA4E4E211AAE578BED5493DA6E8AAA56F0718"
+                                    },
+                                    {
+                                        "revit":  "2026",
+                                        "path":  "files/RotateText/1.0.0/2026/StructuralToolkit.RotateText.dll",
+                                        "sha256":  "F73894E41C21277F115C7F4E82239AE2ECC6C360BBA6B57AB69952D43F726F3A"
+                                    },
+                                    {
+                                        "revit":  "2027",
+                                        "path":  "files/RotateText/1.0.0/2027/StructuralToolkit.RotateText.dll",
+                                        "sha256":  "4BFBB813A9A3ACD38D9A33F96AF7AE5FCA09F879C760B56785E6C2471F8D0C56"
+                                    }
+                                ]
+                  },
+                  {
                       "id":  "Analytical",
                       "name":  "Analytical Check",
                       "panel":  "Analysis",
